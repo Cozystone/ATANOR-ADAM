@@ -1,0 +1,223 @@
+{
+  "atanor_base_free": {
+    "cartridge_id": "atanor_base_free",
+    "entitlement_id": "ent_d3608674e93a2634a2",
+    "expires_at": null,
+    "granted_at": "2026-07-01T01:35:23Z",
+    "metadata": {
+      "billing_mode": "local_entitlement_simulation",
+      "real_payment": false
+    },
+    "pricing_model": "free",
+    "source": "local_entitlement_simulation",
+    "status": "free"
+  },
+  "cortex_surface_answer_demo": {
+    "cartridge_id": "cortex_surface_answer_demo",
+    "entitlement_id": "ent_76806847c0c1b1a2b2",
+    "expires_at": null,
+    "granted_at": "2026-07-01T04:47:43Z",
+    "metadata": {
+      "billing_mode": "local_entitlement_simulation",
+      "real_payment": false
+    },
+    "pricing_model": "free",
+    "source": "local_entitlement_simulation",
+    "status": "free"
+  },
+  "expert.anatomy.ko.v1": {
+    "cartridge_id": "expert.anatomy.ko.v1",
+    "entitlement_id": "ent_059b4bd411c82d07bb",
+    "expires_at": null,
+    "granted_at": "2026-07-01T10:56:15Z",
+    "metadata": {
+      "billing_mode": "local_entitlement_simulation",
+      "real_payment": false
+    },
+    "pricing_model": "free",
+    "source": "local_entitlement_simulation",
+    "status": "free"
+  },
+  "expert.astronomy.ko.v1": {
+    "cartridge_id": "expert.astronomy.ko.v1",
+    "entitlement_id": "ent_d25a3d52470919cb7f",
+    "expires_at": null,
+    "granted_at": "2026-07-01T10:56:15Z",
+    "metadata": {
+      "billing_mode": "local_entitlement_simulation",
+      "real_payment": false
+    },
+    "pricing_model": "free",
+    "source": "local_entitlement_simulation",
+    "status": "free"
+  },
+  "expert.chemistry.ko.v1": {
+    "cartridge_id": "expert.chemistry.ko.v1",
+    "entitlement_id": "ent_f76695de350ecef6ab",
+    "expires_at": null,
+    "granted_at": "2026-07-01T10:56:15Z",
+    "metadata": {
+      "billing_mode": "local_entitlement_simulation",
+      "real_payment": false
+    },
+    "pricing_model": "free",
+    "source": "local_entitlement_simulation",
+    "status": "free"
+  },
+  "expert.coffee.ko.v1": {
+    "cartridge_id": "expert.coffee.ko.v1",
+    "entitlement_id": "ent_6db90647860d9b1970",
+    "expires_at": null,
+    "granted_at": "2026-07-01T01:34:11Z",
+    "metadata": {
+      "billing_mode": "local_entitlement_simulation",
+      "real_payment": false
+    },
+    "pricing_model": "free",
+    "source": "local_entitlement_simulation",
+    "status": "free"
+  },
+  "expert.filmmaking.ko.v1": {
+    "cartridge_id": "expert.filmmaking.ko.v1",
+    "entitlement_id": "ent_d4308b701db47048d4",
+    "expires_at": null,
+    "granted_at": "2026-07-01T10:56:15Z",
+    "metadata": {
+      "billing_mode": "local_entitlement_simulation",
+      "real_payment": false
+    },
+    "pricing_model": "free",
+    "source": "local_entitlement_simulation",
+    "status": "free"
+  },
+  "expert.music_theory.ko.v1": {
+    "cartridge_id": "expert.music_theory.ko.v1",
+    "entitlement_id": "ent_c0314ca9a76e02010c",
+    "expires_at": null,
+    "granted_at": "2026-07-01T10:56:15Z",
+    "metadata": {
+      "billing_mode": "local_entitlement_simulation",
+      "real_payment": false
+    },
+    "pricing_model": "free",
+    "source": "local_entitlement_simulation",
+    "status": "free"
+  },
+  "graphrag_evidence_verification_demo": {
+    "cartridge_id": "graphrag_evidence_verification_demo",
+    "entitlement_id": "ent_8edaa7fdbccfd0134c",
+    "expires_at": null,
+    "granted_at": "2026-07-01T04:47:43Z",
+    "metadata": {
+      "billing_mode": "local_entitlement_simulation",
+      "real_payment": false
+    },
+    "pricing_model": "free",
+    "source": "local_entitlement_simulation",
+    "status": "free"
+  },
+  "korean_writing_demo": {
+    "cartridge_id": "korean_writing_demo",
+    "entitlement_id": "ent_67d9cd52dc28befea7",
+    "expires_at": null,
+    "granted_at": "2026-07-26T12:00:57Z",
+    "metadata": {
+      "billing_mode": "local_entitlement_simulation",
+      "real_payment": false
+    },
+    "pricing_model": "free",
+    "source": "local_entitlement_simulation",
+    "status": "free"
+  },
+  "local_cloud_boundary_demo": {
+    "cartridge_id": "local_cloud_boundary_demo",
+    "entitlement_id": "ent_73b8965170fdfc0bc0",
+    "expires_at": null,
+    "granted_at": "2026-07-01T04:47:43Z",
+    "metadata": {
+      "billing_mode": "local_entitlement_simulation",
+      "real_payment": false
+    },
+    "pricing_model": "free",
+    "source": "local_entitlement_simulation",
+    "status": "free"
+  },
+  "persona.analyst.ko.v1": {
+    "cartridge_id": "persona.analyst.ko.v1",
+    "entitlement_id": "ent_0526a02757bdca00b2",
+    "expires_at": null,
+    "granted_at": "2026-07-01T02:12:10Z",
+    "metadata": {
+      "billing_mode": "local_entitlement_simulation",
+      "real_payment": false
+    },
+    "pricing_model": "free",
+    "source": "local_entitlement_simulation",
+    "status": "free"
+  },
+  "persona.socratic.ko.v1": {
+    "cartridge_id": "persona.socratic.ko.v1",
+    "entitlement_id": "ent_c1ffee375c97a5ea1e",
+    "expires_at": null,
+    "granted_at": "2026-07-01T01:34:11Z",
+    "metadata": {
+      "billing_mode": "local_entitlement_simulation",
+      "real_payment": false
+    },
+    "pricing_model": "free",
+    "source": "local_entitlement_simulation",
+    "status": "free"
+  },
+  "semantic_cloud_kubernetes_demo": {
+    "cartridge_id": "semantic_cloud_kubernetes_demo",
+    "entitlement_id": "ent_2d9fb9e5582214ecc7",
+    "expires_at": null,
+    "granted_at": "2026-07-01T01:35:23Z",
+    "metadata": {
+      "billing_mode": "local_entitlement_simulation",
+      "real_payment": false
+    },
+    "pricing_model": "free",
+    "source": "local_entitlement_simulation",
+    "status": "free"
+  },
+  "semantic_cloud_kubernetes_demo_api": {
+    "cartridge_id": "semantic_cloud_kubernetes_demo_api",
+    "entitlement_id": "ent_0789536c996aac564e",
+    "expires_at": null,
+    "granted_at": "2026-07-26T12:00:56Z",
+    "metadata": {
+      "billing_mode": "local_entitlement_simulation",
+      "real_payment": false
+    },
+    "pricing_model": "free",
+    "source": "local_entitlement_simulation",
+    "status": "free"
+  },
+  "semantic_cloud_kubernetes_demo_test": {
+    "cartridge_id": "semantic_cloud_kubernetes_demo_test",
+    "entitlement_id": "ent_a40b35c640bba1ec1f",
+    "expires_at": null,
+    "granted_at": "2026-07-01T01:35:23Z",
+    "metadata": {
+      "billing_mode": "local_entitlement_simulation",
+      "real_payment": false
+    },
+    "pricing_model": "free",
+    "source": "local_entitlement_simulation",
+    "status": "free"
+  },
+  "software_architect_demo": {
+    "cartridge_id": "software_architect_demo",
+    "entitlement_id": "ent_118a9945efa3aa6c58",
+    "expires_at": null,
+    "granted_at": "2026-07-26T12:01:21Z",
+    "metadata": {
+      "billing_mode": "local_entitlement_simulation",
+      "real_payment": false
+    },
+    "pricing_model": "free",
+    "source": "local_entitlement_simulation",
+    "status": "free"
+  }
+}

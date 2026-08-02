@@ -1,0 +1,29 @@
+{
+  "is_a": {
+    "template": "{s} is {det} {o}",
+    "alts": [
+      "{s} is a {o}",
+      "{s} is the {o}",
+      "{s} is an {o}",
+      "{s} are {o}",
+      "{s} is a type of {o}",
+      "{s} as a {o}",
+      "{s} and other {o}"
+    ]
+  },
+  "alias": {
+    "template": "{s} is also called {o}",
+    "alts": [
+      "{s} or {o}",
+      "{s} symbol {o}",
+      "{s} also known as {o}",
+      "{s} the {o}",
+      "{s} also {o}",
+      "{s} also called {o}"
+    ]
+  },
+  "antonym": {
+    "template": "{s} and {o}",
+    "alts": []
+  }
+}

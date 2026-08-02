@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "C:\0.ASKIM ALL-VIN\27., ATANOR DEMO\scripts\arena_daemon.py", line 124, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "C:\0.ASKIM ALL-VIN\27., ATANOR DEMO\scripts\arena_daemon.py", line 114, in main
+    _log(f"arena daemon up \u2014 every {INTERVAL}s, pop 5 x {GENERATIONS} gens x {WORKERS} workers")
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\0.ASKIM ALL-VIN\27., ATANOR DEMO\scripts\arena_daemon.py", line 36, in _log
+    print(line, flush=True)
+    ~~~~~^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'cp949' codec can't encode character '\u2014' in position 36: illegal multibyte sequence

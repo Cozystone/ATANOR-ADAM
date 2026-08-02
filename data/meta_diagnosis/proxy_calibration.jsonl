@@ -1,0 +1,12 @@
+{"at": "2026-08-01T13:16:33", "label": "composed of -> used_for", "proxy": 0.0208, "sealed_b2": 0.1085, "proxy_slice": 600000, "gate_slice": 500000, "usable": true}
+{"at": "2026-08-01T13:16:53", "label": "composed of -> capable_of", "proxy": 0.0208, "sealed_b2": 0.1085, "proxy_slice": 600000, "gate_slice": 500000, "usable": true}
+{"at": "2026-08-01T13:17:12", "label": "composed of -> has_a", "proxy": 0.0208, "sealed_b2": 0.1085, "proxy_slice": 600000, "gate_slice": 500000, "usable": true}
+{"at": "2026-08-01T13:17:32", "label": "composed of -> made_of", "proxy": 0.0208, "sealed_b2": 0.1085, "proxy_slice": 600000, "gate_slice": 500000, "usable": true}
+{"at": "2026-08-01T13:17:51", "label": "a device -> used_for", "proxy": 0.0099, "sealed_b2": 0.0105, "proxy_slice": 600000, "gate_slice": 500000, "usable": true}
+{"at": "2026-08-01T13:18:11", "label": "a device -> capable_of", "proxy": 0.0099, "sealed_b2": 0.0105, "proxy_slice": 600000, "gate_slice": 500000, "usable": true}
+{"at": "2026-08-01T13:21:50", "label": "composed of", "proxy": 0.0208, "sealed_b2": 0.1085, "proxy_slice": 600000, "gate_slice": 500000, "usable": true}
+{"at": "2026-08-01T13:22:09", "label": "a device", "proxy": 0.0099, "sealed_b2": 0.0105, "proxy_slice": 600000, "gate_slice": 500000, "usable": true}
+{"at": "2026-08-01T13:22:28", "label": "a vessel", "proxy": 0.0017, "sealed_b2": 0.0053, "proxy_slice": 600000, "gate_slice": 500000, "usable": true}
+{"at": "2026-08-01T13:22:47", "label": "applied to", "proxy": 0.0137, "sealed_b2": 0.0095, "proxy_slice": 600000, "gate_slice": 500000, "usable": true}
+{"at": "2026-08-01T13:23:06", "label": "that is used", "proxy": 0.0006, "sealed_b2": 0.0015, "proxy_slice": 600000, "gate_slice": 500000, "usable": true}
+{"at": "2026-08-01T13:23:25", "label": "intended to", "proxy": 0.017, "sealed_b2": 0.0095, "proxy_slice": 600000, "gate_slice": 500000, "usable": true}

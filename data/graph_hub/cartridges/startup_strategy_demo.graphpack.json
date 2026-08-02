@@ -1,0 +1,134 @@
+{
+  "author": {
+    "id": "atanor",
+    "name": "ATANOR",
+    "verified": true
+  },
+  "cartridge_id": "startup_strategy_demo",
+  "category": "startup",
+  "contents": {
+    "evaluation_prompts": [],
+    "reasoning_patterns": [
+      {
+        "id": "problem_solution_moat",
+        "name": "Problem-solution-moat"
+      }
+    ],
+    "repair_rules": [],
+    "seed_extensions": [],
+    "semantic_graph": {
+      "edges": [
+        {
+          "id": "startup:market-informs-pricing",
+          "relation": "informs",
+          "source": "startup:market",
+          "target": "startup:pricing",
+          "weight": 0.72
+        },
+        {
+          "id": "startup:moat-protects-market",
+          "relation": "protects",
+          "source": "startup:moat",
+          "target": "startup:market",
+          "weight": 0.72
+        }
+      ],
+      "nodes": [
+        {
+          "id": "startup:market",
+          "label": "Market",
+          "source_scope": "cartridge",
+          "trust": 0.72
+        },
+        {
+          "id": "startup:moat",
+          "label": "Moat",
+          "source_scope": "cartridge",
+          "trust": 0.72
+        },
+        {
+          "id": "startup:pricing",
+          "label": "Pricing",
+          "source_scope": "cartridge",
+          "trust": 0.72
+        }
+      ]
+    },
+    "surface_graph": {
+      "constructions": [
+        {
+          "id": "investor_framing",
+          "language": "en",
+          "pattern_family": "investor_summary"
+        }
+      ],
+      "discourse_moves": [
+        {
+          "function": "objection",
+          "id": "objection_then_answer"
+        }
+      ],
+      "lemma_choices": [],
+      "style_profiles": [
+        {
+          "id": "boardroom_concise",
+          "tone": "strategic"
+        }
+      ]
+    }
+  },
+  "description": "A compact startup reasoning cartridge for strategy conversations and pitch critique.",
+  "license": {
+    "offline_allowed": true,
+    "redistribution_allowed": false,
+    "terms_url": null,
+    "type": "one_time"
+  },
+  "metadata": {
+    "checksum": "01e3f020a54577e7121ca53097a7458567f2d1c93c20217bc57bc67193effa6a",
+    "created_at": "2026-07-01T04:47:43Z",
+    "language": [
+      "ko",
+      "en"
+    ],
+    "size_bytes": 2371,
+    "source": "manual_sample",
+    "tags": [
+      "startup",
+      "strategy",
+      "pitch"
+    ],
+    "updated_at": "2026-07-01T04:47:43Z"
+  },
+  "name": "Startup Strategy Demo",
+  "permissions": {
+    "attach_to_working_memory": true,
+    "export_allowed": false,
+    "read_local_brain": false,
+    "use_cloud_context": true,
+    "write_local_brain": false
+  },
+  "pricing": {
+    "billing_period": "none",
+    "currency": "USD",
+    "model": "one_time",
+    "price": 19,
+    "trial_days": null
+  },
+  "provenance": {
+    "exported_from_run_id": null,
+    "old_mirror_snapshot_used": false,
+    "proof_store_only": true,
+    "source_paths": [],
+    "source_type": "manual_sample"
+  },
+  "safety": {
+    "default_read_only": true,
+    "pii_safe": true,
+    "requires_user_approval_for_local_write": true,
+    "risk_level": "low",
+    "trusted": true
+  },
+  "subtitle": "Market, customer, moat, pricing, and investor objection frames.",
+  "version": "0.1.0"
+}

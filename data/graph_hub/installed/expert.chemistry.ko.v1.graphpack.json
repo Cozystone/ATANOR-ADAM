@@ -1,0 +1,243 @@
+{
+  "author": {
+    "id": "atanor",
+    "name": "ATANOR",
+    "verified": true
+  },
+  "cartridge_id": "expert.chemistry.ko.v1",
+  "category": "science",
+  "contents": {
+    "evaluation_prompts": [],
+    "reasoning_patterns": [
+      {
+        "id": "domain_specialist_lookup",
+        "name": "chemistry 도메인 개념·관계 우선 조회"
+      }
+    ],
+    "repair_rules": [],
+    "seed_extensions": [],
+    "semantic_graph": {
+      "edges": [
+        {
+          "confidence": 0.9,
+          "relation": "made_of",
+          "source": "molecule",
+          "target": "atom"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "made_of",
+          "source": "compound",
+          "target": "element"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "contains",
+          "source": "atom",
+          "target": "electron"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "contains",
+          "source": "atom",
+          "target": "proton"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "contains",
+          "source": "atom",
+          "target": "neutron"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "forms",
+          "source": "bond",
+          "target": "molecule"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "is_a",
+          "source": "ion",
+          "target": "atom"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "reacts_with",
+          "source": "acid",
+          "target": "base"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "forms",
+          "source": "reaction",
+          "target": "compound"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "made_of",
+          "source": "element",
+          "target": "atom"
+        }
+      ],
+      "nodes": [
+        {
+          "aliases": [
+            "atom"
+          ],
+          "id": "atom",
+          "label": "원자",
+          "short_description": "물질을 이루는 가장 작은 단위."
+        },
+        {
+          "aliases": [
+            "molecule"
+          ],
+          "id": "molecule",
+          "label": "분자",
+          "short_description": "둘 이상의 원자가 결합한 입자."
+        },
+        {
+          "aliases": [
+            "element"
+          ],
+          "id": "element",
+          "label": "원소",
+          "short_description": "한 종류의 원자로 된 순물질."
+        },
+        {
+          "aliases": [
+            "compound"
+          ],
+          "id": "compound",
+          "label": "화합물",
+          "short_description": "둘 이상의 원소가 결합한 물질."
+        },
+        {
+          "aliases": [
+            "chemical bond"
+          ],
+          "id": "bond",
+          "label": "화학결합",
+          "short_description": "원자를 이어 붙이는 힘."
+        },
+        {
+          "aliases": [
+            "ion"
+          ],
+          "id": "ion",
+          "label": "이온",
+          "short_description": "전자를 얻거나 잃어 전하를 띤 입자."
+        },
+        {
+          "aliases": [
+            "electron"
+          ],
+          "id": "electron",
+          "label": "전자",
+          "short_description": "원자핵 주위를 도는 음전하 입자."
+        },
+        {
+          "aliases": [
+            "proton"
+          ],
+          "id": "proton",
+          "label": "양성자",
+          "short_description": "원자핵의 양전하 입자."
+        },
+        {
+          "aliases": [
+            "neutron"
+          ],
+          "id": "neutron",
+          "label": "중성자",
+          "short_description": "원자핵의 전하 없는 입자."
+        },
+        {
+          "aliases": [
+            "acid"
+          ],
+          "id": "acid",
+          "label": "산",
+          "short_description": "수소 이온을 내는 물질."
+        },
+        {
+          "aliases": [
+            "base"
+          ],
+          "id": "base",
+          "label": "염기",
+          "short_description": "수소 이온을 받는 물질."
+        },
+        {
+          "aliases": [
+            "reaction"
+          ],
+          "id": "reaction",
+          "label": "화학반응",
+          "short_description": "물질이 다른 물질로 바뀌는 과정."
+        }
+      ]
+    },
+    "surface_graph": {
+      "constructions": [],
+      "discourse_moves": [],
+      "lemma_choices": [],
+      "style_profiles": []
+    }
+  },
+  "description": "원자·분자·원소·화합물, 화학결합·이온, 전자/양성자/중성자, 산·염기·반응 등 화학 기초 개념과 관계.",
+  "license": {
+    "offline_allowed": true,
+    "redistribution_allowed": false,
+    "terms_url": null,
+    "type": "free"
+  },
+  "metadata": {
+    "checksum": "31e5c6c45c846141fc0c19caf01fec945b9e2280664017abf5daeb174b3e7de0",
+    "created_at": "2026-07-01T10:59:05Z",
+    "language": [
+      "ko",
+      "en"
+    ],
+    "size_bytes": 4082,
+    "source": "authored_expert_graph",
+    "tags": [
+      "chemistry",
+      "science",
+      "expert",
+      "ko"
+    ],
+    "updated_at": "2026-07-01T10:59:05Z"
+  },
+  "name": "화학 기초 그래프",
+  "permissions": {
+    "attach_to_working_memory": true,
+    "export_allowed": true,
+    "read_local_brain": false,
+    "use_cloud_context": true,
+    "write_local_brain": false
+  },
+  "pricing": {
+    "billing_period": "none",
+    "currency": "none",
+    "model": "free",
+    "price": null,
+    "trial_days": null
+  },
+  "provenance": {
+    "exported_from_run_id": null,
+    "old_mirror_snapshot_used": false,
+    "proof_store_only": true,
+    "source_paths": [],
+    "source_type": "authored_expert_graph"
+  },
+  "safety": {
+    "default_read_only": true,
+    "pii_safe": true,
+    "requires_user_approval_for_local_write": true,
+    "risk_level": "low",
+    "trusted": true
+  },
+  "subtitle": "원자·분자·결합·반응의 전문 지식 그래프",
+  "version": "0.1.0"
+}

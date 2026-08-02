@@ -1,0 +1,277 @@
+{
+  "author": {
+    "id": "atanor",
+    "name": "ATANOR",
+    "verified": true
+  },
+  "cartridge_id": "expert.astronomy.ko.v1",
+  "category": "science",
+  "contents": {
+    "evaluation_prompts": [],
+    "reasoning_patterns": [
+      {
+        "id": "domain_specialist_lookup",
+        "name": "astronomy 도메인 개념·관계 우선 조회"
+      }
+    ],
+    "repair_rules": [],
+    "seed_extensions": [],
+    "semantic_graph": {
+      "edges": [
+        {
+          "confidence": 0.9,
+          "relation": "is_a",
+          "source": "earth",
+          "target": "planet"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "is_a",
+          "source": "mars",
+          "target": "planet"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "is_a",
+          "source": "jupiter",
+          "target": "planet"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "is_a",
+          "source": "sun",
+          "target": "star"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "orbits",
+          "source": "planet",
+          "target": "sun"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "orbits",
+          "source": "moon",
+          "target": "earth"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "contains",
+          "source": "solar_system",
+          "target": "sun"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "contains",
+          "source": "solar_system",
+          "target": "planet"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "contains",
+          "source": "galaxy",
+          "target": "star"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "has",
+          "source": "blackhole",
+          "target": "gravity"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "causes",
+          "source": "gravity",
+          "target": "orbit"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "orbits",
+          "source": "comet",
+          "target": "sun"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "orbits",
+          "source": "asteroid",
+          "target": "sun"
+        }
+      ],
+      "nodes": [
+        {
+          "aliases": [
+            "solar system"
+          ],
+          "id": "solar_system",
+          "label": "태양계",
+          "short_description": "태양과 그 중력에 묶인 천체들의 계."
+        },
+        {
+          "aliases": [
+            "sun"
+          ],
+          "id": "sun",
+          "label": "태양",
+          "short_description": "태양계 중심의 항성."
+        },
+        {
+          "aliases": [
+            "star"
+          ],
+          "id": "star",
+          "label": "항성",
+          "short_description": "핵융합으로 스스로 빛을 내는 천체."
+        },
+        {
+          "aliases": [
+            "planet"
+          ],
+          "id": "planet",
+          "label": "행성",
+          "short_description": "항성을 도는 큰 천체."
+        },
+        {
+          "aliases": [
+            "earth"
+          ],
+          "id": "earth",
+          "label": "지구",
+          "short_description": "생명이 사는 세 번째 행성."
+        },
+        {
+          "aliases": [
+            "mars"
+          ],
+          "id": "mars",
+          "label": "화성",
+          "short_description": "붉은 네 번째 행성."
+        },
+        {
+          "aliases": [
+            "jupiter"
+          ],
+          "id": "jupiter",
+          "label": "목성",
+          "short_description": "가장 큰 가스 행성."
+        },
+        {
+          "aliases": [
+            "moon"
+          ],
+          "id": "moon",
+          "label": "달",
+          "short_description": "지구의 자연 위성."
+        },
+        {
+          "aliases": [
+            "galaxy"
+          ],
+          "id": "galaxy",
+          "label": "은하",
+          "short_description": "수많은 항성이 중력으로 묶인 집단."
+        },
+        {
+          "aliases": [
+            "black hole"
+          ],
+          "id": "blackhole",
+          "label": "블랙홀",
+          "short_description": "빛도 빠져나오지 못하는 강한 중력의 천체."
+        },
+        {
+          "aliases": [
+            "gravity"
+          ],
+          "id": "gravity",
+          "label": "중력",
+          "short_description": "질량이 서로 끌어당기는 힘."
+        },
+        {
+          "aliases": [
+            "orbit"
+          ],
+          "id": "orbit",
+          "label": "궤도",
+          "short_description": "천체가 다른 천체 주위를 도는 경로."
+        },
+        {
+          "aliases": [
+            "comet"
+          ],
+          "id": "comet",
+          "label": "혜성",
+          "short_description": "얼음과 먼지로 된, 긴 꼬리를 가진 천체."
+        },
+        {
+          "aliases": [
+            "asteroid"
+          ],
+          "id": "asteroid",
+          "label": "소행성",
+          "short_description": "행성보다 작은 암석 천체."
+        }
+      ]
+    },
+    "surface_graph": {
+      "constructions": [],
+      "discourse_moves": [],
+      "lemma_choices": [],
+      "style_profiles": []
+    }
+  },
+  "description": "태양계와 행성, 항성·은하·블랙홀, 중력과 궤도 등 천문 도메인 개념과 관계.",
+  "license": {
+    "offline_allowed": true,
+    "redistribution_allowed": false,
+    "terms_url": null,
+    "type": "free"
+  },
+  "metadata": {
+    "checksum": "9e484176d5114b1abc75065e35321d920a2dc135127a6146835f2e52ab36291c",
+    "created_at": "2026-07-01T10:59:05Z",
+    "language": [
+      "ko",
+      "en"
+    ],
+    "size_bytes": 4515,
+    "source": "authored_expert_graph",
+    "tags": [
+      "astronomy",
+      "space",
+      "expert",
+      "ko"
+    ],
+    "updated_at": "2026-07-01T10:59:05Z"
+  },
+  "name": "천문·우주 그래프",
+  "permissions": {
+    "attach_to_working_memory": true,
+    "export_allowed": true,
+    "read_local_brain": false,
+    "use_cloud_context": true,
+    "write_local_brain": false
+  },
+  "pricing": {
+    "billing_period": "none",
+    "currency": "none",
+    "model": "free",
+    "price": null,
+    "trial_days": null
+  },
+  "provenance": {
+    "exported_from_run_id": null,
+    "old_mirror_snapshot_used": false,
+    "proof_store_only": true,
+    "source_paths": [],
+    "source_type": "authored_expert_graph"
+  },
+  "safety": {
+    "default_read_only": true,
+    "pii_safe": true,
+    "requires_user_approval_for_local_write": true,
+    "risk_level": "low",
+    "trusted": true
+  },
+  "subtitle": "태양계·항성·궤도·중력의 전문 지식 그래프",
+  "version": "0.1.0"
+}

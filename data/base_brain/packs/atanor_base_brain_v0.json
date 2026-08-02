@@ -1,0 +1,3178 @@
+{
+  "pack_id": "atanor_base_brain_v0",
+  "version": "0.1.2",
+  "metadata": {
+    "created_at": "2026-08-02T17:14:43Z",
+    "base_pack_code_version": "0.1.2",
+    "claims": [
+      "zero-user-data graph-native answer proof",
+      "curated small base graph",
+      "no external LLM/sLLM"
+    ],
+    "does_not_claim": [
+      "GPT-level quality",
+      "complete world knowledge",
+      "full web-scale Semantic Cloud Graph",
+      "trained neural decoder"
+    ],
+    "semantic_surface_links": [
+      {
+        "concept_id": "kubernetes",
+        "language": "en",
+        "lemma": "Kubernetes"
+      },
+      {
+        "concept_id": "kubernetes",
+        "language": "ko",
+        "lemma": "쿠버네티스"
+      },
+      {
+        "concept_id": "container_orchestration_system",
+        "language": "en",
+        "lemma": "container orchestration system"
+      },
+      {
+        "concept_id": "container_orchestration_system",
+        "language": "ko",
+        "lemma": "컨테이너 오케스트레이션 시스템"
+      },
+      {
+        "concept_id": "container",
+        "language": "en",
+        "lemma": "container"
+      },
+      {
+        "concept_id": "container",
+        "language": "ko",
+        "lemma": "컨테이너"
+      },
+      {
+        "concept_id": "docker",
+        "language": "en",
+        "lemma": "Docker"
+      },
+      {
+        "concept_id": "docker",
+        "language": "ko",
+        "lemma": "도커"
+      },
+      {
+        "concept_id": "ai_training",
+        "language": "en",
+        "lemma": "AI model training"
+      },
+      {
+        "concept_id": "ai_training",
+        "language": "ko",
+        "lemma": "AI 모델 학습"
+      },
+      {
+        "concept_id": "ai_inference",
+        "language": "en",
+        "lemma": "AI inference"
+      },
+      {
+        "concept_id": "ai_inference",
+        "language": "ko",
+        "lemma": "AI 추론"
+      },
+      {
+        "concept_id": "trained_model",
+        "language": "en",
+        "lemma": "trained model"
+      },
+      {
+        "concept_id": "trained_model",
+        "language": "ko",
+        "lemma": "학습된 모델"
+      },
+      {
+        "concept_id": "spring_boot",
+        "language": "en",
+        "lemma": "Spring Boot"
+      },
+      {
+        "concept_id": "spring_boot",
+        "language": "ko",
+        "lemma": "스프링부트"
+      },
+      {
+        "concept_id": "express_js",
+        "language": "en",
+        "lemma": "Express.js"
+      },
+      {
+        "concept_id": "express_js",
+        "language": "ko",
+        "lemma": "Express.js"
+      },
+      {
+        "concept_id": "web_framework",
+        "language": "en",
+        "lemma": "web framework"
+      },
+      {
+        "concept_id": "web_framework",
+        "language": "ko",
+        "lemma": "웹 프레임워크"
+      },
+      {
+        "concept_id": "database",
+        "language": "en",
+        "lemma": "database"
+      },
+      {
+        "concept_id": "database",
+        "language": "ko",
+        "lemma": "데이터베이스"
+      },
+      {
+        "concept_id": "sqlite",
+        "language": "en",
+        "lemma": "SQLite"
+      },
+      {
+        "concept_id": "sqlite",
+        "language": "ko",
+        "lemma": "SQLite"
+      },
+      {
+        "concept_id": "operating_system",
+        "language": "en",
+        "lemma": "operating system"
+      },
+      {
+        "concept_id": "operating_system",
+        "language": "ko",
+        "lemma": "운영체제"
+      },
+      {
+        "concept_id": "cpu",
+        "language": "en",
+        "lemma": "CPU"
+      },
+      {
+        "concept_id": "cpu",
+        "language": "ko",
+        "lemma": "CPU"
+      },
+      {
+        "concept_id": "gpu",
+        "language": "en",
+        "lemma": "GPU"
+      },
+      {
+        "concept_id": "gpu",
+        "language": "ko",
+        "lemma": "GPU"
+      },
+      {
+        "concept_id": "ram",
+        "language": "en",
+        "lemma": "RAM"
+      },
+      {
+        "concept_id": "ram",
+        "language": "ko",
+        "lemma": "RAM"
+      },
+      {
+        "concept_id": "ssd",
+        "language": "en",
+        "lemma": "SSD"
+      },
+      {
+        "concept_id": "ssd",
+        "language": "ko",
+        "lemma": "SSD"
+      },
+      {
+        "concept_id": "battery_series_connection",
+        "language": "en",
+        "lemma": "battery series connection"
+      },
+      {
+        "concept_id": "battery_series_connection",
+        "language": "ko",
+        "lemma": "배터리 직렬 연결"
+      },
+      {
+        "concept_id": "voltage",
+        "language": "en",
+        "lemma": "voltage"
+      },
+      {
+        "concept_id": "voltage",
+        "language": "ko",
+        "lemma": "전압"
+      },
+      {
+        "concept_id": "current",
+        "language": "en",
+        "lemma": "current"
+      },
+      {
+        "concept_id": "current",
+        "language": "ko",
+        "lemma": "전류"
+      },
+      {
+        "concept_id": "quantum_computer",
+        "language": "en",
+        "lemma": "quantum computer"
+      },
+      {
+        "concept_id": "quantum_computer",
+        "language": "ko",
+        "lemma": "양자컴퓨터"
+      },
+      {
+        "concept_id": "classical_computer",
+        "language": "en",
+        "lemma": "classical computer"
+      },
+      {
+        "concept_id": "classical_computer",
+        "language": "ko",
+        "lemma": "고전 컴퓨터"
+      },
+      {
+        "concept_id": "graphrag",
+        "language": "en",
+        "lemma": "GraphRAG"
+      },
+      {
+        "concept_id": "graphrag",
+        "language": "ko",
+        "lemma": "GraphRAG"
+      },
+      {
+        "concept_id": "ontology",
+        "language": "en",
+        "lemma": "ontology"
+      },
+      {
+        "concept_id": "ontology",
+        "language": "ko",
+        "lemma": "온톨로지"
+      },
+      {
+        "concept_id": "semantic_graph",
+        "language": "en",
+        "lemma": "semantic graph"
+      },
+      {
+        "concept_id": "semantic_graph",
+        "language": "ko",
+        "lemma": "의미 그래프"
+      },
+      {
+        "concept_id": "surface_graph",
+        "language": "en",
+        "lemma": "surface graph"
+      },
+      {
+        "concept_id": "surface_graph",
+        "language": "ko",
+        "lemma": "표현 그래프"
+      },
+      {
+        "concept_id": "seed_graph",
+        "language": "en",
+        "lemma": "Seed Graph"
+      },
+      {
+        "concept_id": "seed_graph",
+        "language": "ko",
+        "lemma": "시드 그래프"
+      },
+      {
+        "concept_id": "base_brain_pack",
+        "language": "en",
+        "lemma": "Base Brain Pack"
+      },
+      {
+        "concept_id": "base_brain_pack",
+        "language": "ko",
+        "lemma": "기본 브레인 팩"
+      },
+      {
+        "concept_id": "local_first_ai",
+        "language": "en",
+        "lemma": "local-first AI"
+      },
+      {
+        "concept_id": "local_first_ai",
+        "language": "ko",
+        "lemma": "로컬 우선 AI"
+      },
+      {
+        "concept_id": "cloud_ai",
+        "language": "en",
+        "lemma": "cloud AI"
+      },
+      {
+        "concept_id": "cloud_ai",
+        "language": "ko",
+        "lemma": "클라우드 AI"
+      },
+      {
+        "concept_id": "privacy",
+        "language": "en",
+        "lemma": "privacy"
+      },
+      {
+        "concept_id": "privacy",
+        "language": "ko",
+        "lemma": "개인정보 보호"
+      },
+      {
+        "concept_id": "hallucination_reduction",
+        "language": "en",
+        "lemma": "hallucination reduction"
+      },
+      {
+        "concept_id": "hallucination_reduction",
+        "language": "ko",
+        "lemma": "환각 감소"
+      },
+      {
+        "concept_id": "evidence",
+        "language": "en",
+        "lemma": "evidence"
+      },
+      {
+        "concept_id": "evidence",
+        "language": "ko",
+        "lemma": "근거"
+      },
+      {
+        "concept_id": "claim",
+        "language": "en",
+        "lemma": "claim"
+      },
+      {
+        "concept_id": "claim",
+        "language": "ko",
+        "lemma": "주장"
+      },
+      {
+        "concept_id": "software_deployment",
+        "language": "en",
+        "lemma": "software deployment"
+      },
+      {
+        "concept_id": "software_deployment",
+        "language": "ko",
+        "lemma": "소프트웨어 배포"
+      },
+      {
+        "concept_id": "desktop_app",
+        "language": "en",
+        "lemma": "desktop app"
+      },
+      {
+        "concept_id": "desktop_app",
+        "language": "ko",
+        "lemma": "데스크톱 앱"
+      },
+      {
+        "concept_id": "tauri",
+        "language": "en",
+        "lemma": "Tauri"
+      },
+      {
+        "concept_id": "tauri",
+        "language": "ko",
+        "lemma": "Tauri"
+      },
+      {
+        "concept_id": "api",
+        "language": "en",
+        "lemma": "API"
+      },
+      {
+        "concept_id": "api",
+        "language": "ko",
+        "lemma": "API"
+      },
+      {
+        "concept_id": "web_search",
+        "language": "en",
+        "lemma": "web search"
+      },
+      {
+        "concept_id": "web_search",
+        "language": "ko",
+        "lemma": "웹 검색"
+      },
+      {
+        "concept_id": "korean_language",
+        "language": "en",
+        "lemma": "Korean language"
+      },
+      {
+        "concept_id": "korean_language",
+        "language": "ko",
+        "lemma": "한국어"
+      },
+      {
+        "concept_id": "english_language",
+        "language": "en",
+        "lemma": "English language"
+      },
+      {
+        "concept_id": "english_language",
+        "language": "ko",
+        "lemma": "영어"
+      },
+      {
+        "concept_id": "atanor",
+        "language": "en",
+        "lemma": "ATANOR"
+      },
+      {
+        "concept_id": "atanor",
+        "language": "ko",
+        "lemma": "ATANOR"
+      },
+      {
+        "concept_id": "local_brain",
+        "language": "en",
+        "lemma": "Local Brain"
+      },
+      {
+        "concept_id": "local_brain",
+        "language": "ko",
+        "lemma": "로컬 브레인"
+      },
+      {
+        "concept_id": "cloud_brain",
+        "language": "en",
+        "lemma": "Cloud Brain"
+      },
+      {
+        "concept_id": "cloud_brain",
+        "language": "ko",
+        "lemma": "클라우드 브레인"
+      },
+      {
+        "concept_id": "q_cortex",
+        "language": "en",
+        "lemma": "Q-Cortex"
+      },
+      {
+        "concept_id": "q_cortex",
+        "language": "ko",
+        "lemma": "고전 최적화 계층"
+      },
+      {
+        "concept_id": "graph_hub",
+        "language": "en",
+        "lemma": "Graph Hub"
+      },
+      {
+        "concept_id": "graph_hub",
+        "language": "ko",
+        "lemma": "그래프 허브"
+      },
+      {
+        "concept_id": "atlas",
+        "language": "en",
+        "lemma": "Atlas"
+      },
+      {
+        "concept_id": "atlas",
+        "language": "ko",
+        "lemma": "아틀라스"
+      },
+      {
+        "concept_id": "brain_graph",
+        "language": "en",
+        "lemma": "Brain Graph"
+      },
+      {
+        "concept_id": "brain_graph",
+        "language": "ko",
+        "lemma": "브레인 그래프"
+      },
+      {
+        "concept_id": "machine_learning",
+        "language": "en",
+        "lemma": "machine learning"
+      },
+      {
+        "concept_id": "machine_learning",
+        "language": "ko",
+        "lemma": "머신러닝"
+      },
+      {
+        "concept_id": "neural_network",
+        "language": "en",
+        "lemma": "neural network"
+      },
+      {
+        "concept_id": "neural_network",
+        "language": "ko",
+        "lemma": "신경망"
+      },
+      {
+        "concept_id": "http",
+        "language": "en",
+        "lemma": "HTTP"
+      },
+      {
+        "concept_id": "http",
+        "language": "ko",
+        "lemma": "HTTP"
+      },
+      {
+        "concept_id": "json",
+        "language": "en",
+        "lemma": "JSON"
+      },
+      {
+        "concept_id": "json",
+        "language": "ko",
+        "lemma": "JSON"
+      },
+      {
+        "concept_id": "git",
+        "language": "en",
+        "lemma": "Git"
+      },
+      {
+        "concept_id": "git",
+        "language": "ko",
+        "lemma": "Git"
+      },
+      {
+        "concept_id": "linux",
+        "language": "en",
+        "lemma": "Linux"
+      },
+      {
+        "concept_id": "linux",
+        "language": "ko",
+        "lemma": "리눅스"
+      },
+      {
+        "concept_id": "python",
+        "language": "en",
+        "lemma": "Python"
+      },
+      {
+        "concept_id": "python",
+        "language": "ko",
+        "lemma": "파이썬"
+      },
+      {
+        "concept_id": "encryption",
+        "language": "en",
+        "lemma": "encryption"
+      },
+      {
+        "concept_id": "encryption",
+        "language": "ko",
+        "lemma": "암호화"
+      },
+      {
+        "concept_id": "compiler",
+        "language": "en",
+        "lemma": "compiler"
+      },
+      {
+        "concept_id": "compiler",
+        "language": "ko",
+        "lemma": "컴파일러"
+      },
+      {
+        "concept_id": "virtual_machine",
+        "language": "en",
+        "lemma": "virtual machine"
+      },
+      {
+        "concept_id": "virtual_machine",
+        "language": "ko",
+        "lemma": "가상머신"
+      }
+    ],
+    "honesty": {
+      "user_data_used": false,
+      "external_llm_used": false,
+      "external_sllm_used": false,
+      "external_web_used": false
+    }
+  },
+  "seed_graph": {
+    "seed_graph_id": "seed_graph_v2",
+    "version": "0.2.0",
+    "created_at": "2026-08-02T17:14:43Z",
+    "compatibility": {
+      "replaces_old_seed_graph": false,
+      "keeps_existing_seed_graph": true
+    },
+    "relation_primitives": [
+      "is_a",
+      "part_of",
+      "has_property",
+      "used_for",
+      "causes",
+      "enables",
+      "requires",
+      "contrasts_with",
+      "similar_to",
+      "example_of",
+      "manages",
+      "produces",
+      "located_in",
+      "created_by",
+      "depends_on"
+    ],
+    "reasoning_primitives": [
+      "definition",
+      "comparison",
+      "cause_effect",
+      "process",
+      "pros_cons",
+      "analogy",
+      "example",
+      "summary",
+      "caveat",
+      "uncertainty",
+      "recommendation",
+      "step_by_step"
+    ],
+    "answer_intent_primitives": [
+      "define",
+      "explain",
+      "compare",
+      "summarize",
+      "advise",
+      "translate",
+      "brainstorm",
+      "critique",
+      "plan",
+      "warn",
+      "clarify"
+    ],
+    "discourse_anchors": [
+      "direct_answer",
+      "simple_explanation",
+      "example_bridge",
+      "contrast_frame",
+      "caveat_transition",
+      "concise_summary",
+      "expert_detail",
+      "beginner_analogy"
+    ],
+    "uncertainty_grounding_primitives": [
+      "supported",
+      "weakly_supported",
+      "contradicted",
+      "unknown",
+      "needs_external_context",
+      "evidence_missing"
+    ],
+    "honesty": {
+      "external_llm_used": false,
+      "external_sllm_used": false,
+      "user_data_used": false
+    }
+  },
+  "semantic_graph": {
+    "pack_id": "general_semantic_v0",
+    "version": "0.1.3",
+    "created_at": "2026-08-02T17:14:43Z",
+    "source_type": "curated_base_pack",
+    "provenance": "ATANOR Base Brain v0",
+    "concepts": [
+      {
+        "concept_id": "kubernetes",
+        "canonical_name": "Kubernetes",
+        "aliases": [
+          "쿠버네티스",
+          "k8s",
+          "container orchestration"
+        ],
+        "short_description": "Kubernetes deploys, scales, and operates containers across machines.",
+        "relations": [
+          {
+            "source": "kubernetes",
+            "relation": "is_a",
+            "target": "container_orchestration_system",
+            "confidence": 0.94,
+            "source_type": "curated_base_pack"
+          },
+          {
+            "source": "kubernetes",
+            "relation": "manages",
+            "target": "container",
+            "confidence": 0.92,
+            "source_type": "curated_base_pack"
+          },
+          {
+            "source": "kubernetes",
+            "relation": "enables",
+            "target": "software_deployment",
+            "confidence": 0.86,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "쿠버네티스",
+          "en": "Kubernetes"
+        }
+      },
+      {
+        "concept_id": "container_orchestration_system",
+        "canonical_name": "container orchestration system",
+        "aliases": [
+          "컨테이너 오케스트레이션",
+          "컨테이너 관리 시스템"
+        ],
+        "short_description": "A system that schedules and manages containerized workloads.",
+        "relations": [
+          {
+            "source": "container_orchestration_system",
+            "relation": "used_for",
+            "target": "software_deployment",
+            "confidence": 0.86,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "컨테이너 오케스트레이션 시스템",
+          "en": "container orchestration system"
+        }
+      },
+      {
+        "concept_id": "container",
+        "canonical_name": "container",
+        "aliases": [
+          "컨테이너",
+          "docker container"
+        ],
+        "short_description": "A lightweight package for running an application with its dependencies.",
+        "relations": [
+          {
+            "source": "container",
+            "relation": "depends_on",
+            "target": "operating_system",
+            "confidence": 0.72,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "컨테이너",
+          "en": "container"
+        }
+      },
+      {
+        "concept_id": "docker",
+        "canonical_name": "Docker",
+        "aliases": [
+          "도커"
+        ],
+        "short_description": "Docker packages and runs applications in containers.",
+        "relations": [
+          {
+            "source": "docker",
+            "relation": "produces",
+            "target": "container",
+            "confidence": 0.9,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "도커",
+          "en": "Docker"
+        }
+      },
+      {
+        "concept_id": "ai_training",
+        "canonical_name": "AI model training",
+        "aliases": [
+          "AI 학습",
+          "모델 학습",
+          "training"
+        ],
+        "short_description": "Training adjusts model parameters from data so future inference can produce useful outputs.",
+        "relations": [
+          {
+            "source": "ai_training",
+            "relation": "contrasts_with",
+            "target": "ai_inference",
+            "confidence": 0.9,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "AI 모델 학습",
+          "en": "AI model training"
+        }
+      },
+      {
+        "concept_id": "ai_inference",
+        "canonical_name": "AI inference",
+        "aliases": [
+          "추론",
+          "inference"
+        ],
+        "short_description": "Inference uses an already built model to produce an output for a new input.",
+        "relations": [
+          {
+            "source": "ai_inference",
+            "relation": "requires",
+            "target": "trained_model",
+            "confidence": 0.82,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "AI 추론",
+          "en": "AI inference"
+        }
+      },
+      {
+        "concept_id": "trained_model",
+        "canonical_name": "trained model",
+        "aliases": [
+          "학습된 모델"
+        ],
+        "short_description": "A trained model is a model whose parameters have already been adjusted from data.",
+        "relations": [
+          {
+            "source": "trained_model",
+            "relation": "used_for",
+            "target": "ai_inference",
+            "confidence": 0.82,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "학습된 모델",
+          "en": "trained model"
+        }
+      },
+      {
+        "concept_id": "spring_boot",
+        "canonical_name": "Spring Boot",
+        "aliases": [
+          "스프링부트",
+          "spring"
+        ],
+        "short_description": "Spring Boot is a Java framework for building production web services quickly.",
+        "relations": [
+          {
+            "source": "spring_boot",
+            "relation": "contrasts_with",
+            "target": "express_js",
+            "confidence": 0.82,
+            "source_type": "curated_base_pack"
+          },
+          {
+            "source": "spring_boot",
+            "relation": "is_a",
+            "target": "web_framework",
+            "confidence": 0.83,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "스프링부트",
+          "en": "Spring Boot"
+        }
+      },
+      {
+        "concept_id": "express_js",
+        "canonical_name": "Express.js",
+        "aliases": [
+          "Express",
+          "익스프레스"
+        ],
+        "short_description": "Express.js is a minimal Node.js web framework for HTTP APIs and web apps.",
+        "relations": [
+          {
+            "source": "express_js",
+            "relation": "is_a",
+            "target": "web_framework",
+            "confidence": 0.84,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "Express.js",
+          "en": "Express.js"
+        }
+      },
+      {
+        "concept_id": "web_framework",
+        "canonical_name": "web framework",
+        "aliases": [
+          "웹 프레임워크"
+        ],
+        "short_description": "A web framework gives structure and tools for building web services.",
+        "relations": [
+          {
+            "source": "web_framework",
+            "relation": "used_for",
+            "target": "api",
+            "confidence": 0.74,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "웹 프레임워크",
+          "en": "web framework"
+        }
+      },
+      {
+        "concept_id": "database",
+        "canonical_name": "database",
+        "aliases": [
+          "데이터베이스",
+          "db"
+        ],
+        "short_description": "A database stores structured information so it can be queried and updated reliably.",
+        "relations": [
+          {
+            "source": "database",
+            "relation": "example_of",
+            "target": "sqlite",
+            "confidence": 0.74,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "데이터베이스",
+          "en": "database"
+        }
+      },
+      {
+        "concept_id": "sqlite",
+        "canonical_name": "SQLite",
+        "aliases": [
+          "sqlite3",
+          "로컬 sqlite"
+        ],
+        "short_description": "SQLite is an embedded database that stores data in a local file and works well for local-first apps.",
+        "relations": [
+          {
+            "source": "sqlite",
+            "relation": "is_a",
+            "target": "database",
+            "confidence": 0.88,
+            "source_type": "curated_base_pack"
+          },
+          {
+            "source": "sqlite",
+            "relation": "used_for",
+            "target": "local_first_ai",
+            "confidence": 0.8,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "SQLite",
+          "en": "SQLite"
+        }
+      },
+      {
+        "concept_id": "operating_system",
+        "canonical_name": "operating system",
+        "aliases": [
+          "OS",
+          "운영체제"
+        ],
+        "short_description": "An operating system manages hardware resources and provides services for applications.",
+        "relations": [
+          {
+            "source": "operating_system",
+            "relation": "manages",
+            "target": "cpu",
+            "confidence": 0.78,
+            "source_type": "curated_base_pack"
+          },
+          {
+            "source": "operating_system",
+            "relation": "manages",
+            "target": "ram",
+            "confidence": 0.78,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "운영체제",
+          "en": "operating system"
+        }
+      },
+      {
+        "concept_id": "cpu",
+        "canonical_name": "CPU",
+        "aliases": [
+          "processor",
+          "중앙처리장치"
+        ],
+        "short_description": "A CPU is a general-purpose processor optimized for varied sequential and control-heavy work.",
+        "relations": [
+          {
+            "source": "cpu",
+            "relation": "contrasts_with",
+            "target": "gpu",
+            "confidence": 0.84,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "CPU",
+          "en": "CPU"
+        }
+      },
+      {
+        "concept_id": "gpu",
+        "canonical_name": "GPU",
+        "aliases": [
+          "graphics processor",
+          "그래픽카드"
+        ],
+        "short_description": "A GPU is a processor optimized for many parallel operations such as graphics and tensor math.",
+        "relations": [
+          {
+            "source": "gpu",
+            "relation": "used_for",
+            "target": "ai_inference",
+            "confidence": 0.75,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "GPU",
+          "en": "GPU"
+        }
+      },
+      {
+        "concept_id": "ram",
+        "canonical_name": "RAM",
+        "aliases": [
+          "memory",
+          "메모리"
+        ],
+        "short_description": "RAM is fast volatile memory used for active programs and data.",
+        "relations": [
+          {
+            "source": "ram",
+            "relation": "contrasts_with",
+            "target": "ssd",
+            "confidence": 0.78,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "RAM",
+          "en": "RAM"
+        }
+      },
+      {
+        "concept_id": "ssd",
+        "canonical_name": "SSD",
+        "aliases": [
+          "storage",
+          "저장장치"
+        ],
+        "short_description": "An SSD is persistent storage that keeps data after power is off.",
+        "relations": [
+          {
+            "source": "ssd",
+            "relation": "used_for",
+            "target": "payload_vault",
+            "confidence": 0.74,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "SSD",
+          "en": "SSD"
+        }
+      },
+      {
+        "concept_id": "battery_series_connection",
+        "canonical_name": "battery series connection",
+        "aliases": [
+          "직렬 연결",
+          "battery series"
+        ],
+        "short_description": "Batteries in series add voltage while current capacity is usually limited by the cells.",
+        "relations": [
+          {
+            "source": "battery_series_connection",
+            "relation": "has_property",
+            "target": "voltage",
+            "confidence": 0.85,
+            "source_type": "curated_base_pack"
+          },
+          {
+            "source": "battery_series_connection",
+            "relation": "contrasts_with",
+            "target": "current",
+            "confidence": 0.72,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "배터리 직렬 연결",
+          "en": "battery series connection"
+        }
+      },
+      {
+        "concept_id": "voltage",
+        "canonical_name": "voltage",
+        "aliases": [
+          "전압"
+        ],
+        "short_description": "Voltage is electric potential difference, often described as pressure that pushes charge.",
+        "relations": [
+          {
+            "source": "voltage",
+            "relation": "contrasts_with",
+            "target": "current",
+            "confidence": 0.8,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "전압",
+          "en": "voltage"
+        }
+      },
+      {
+        "concept_id": "current",
+        "canonical_name": "current",
+        "aliases": [
+          "전류"
+        ],
+        "short_description": "Current is the flow rate of electric charge through a circuit.",
+        "relations": [
+          {
+            "source": "current",
+            "relation": "depends_on",
+            "target": "voltage",
+            "confidence": 0.65,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "전류",
+          "en": "current"
+        }
+      },
+      {
+        "concept_id": "quantum_computer",
+        "canonical_name": "quantum computer",
+        "aliases": [
+          "양자컴퓨터"
+        ],
+        "short_description": "A quantum computer uses quantum states for certain computations, but it is not a universal magic speedup.",
+        "relations": [
+          {
+            "source": "quantum_computer",
+            "relation": "contrasts_with",
+            "target": "classical_computer",
+            "confidence": 0.74,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "양자컴퓨터",
+          "en": "quantum computer"
+        }
+      },
+      {
+        "concept_id": "classical_computer",
+        "canonical_name": "classical computer",
+        "aliases": [
+          "고전 컴퓨터"
+        ],
+        "short_description": "A classical computer computes through ordinary digital states and deterministic instructions.",
+        "relations": [
+          {
+            "source": "classical_computer",
+            "relation": "contrasts_with",
+            "target": "quantum_computer",
+            "confidence": 0.74,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "고전 컴퓨터",
+          "en": "classical computer"
+        }
+      },
+      {
+        "concept_id": "graphrag",
+        "canonical_name": "GraphRAG",
+        "aliases": [
+          "그래프RAG",
+          "graph retrieval augmented generation"
+        ],
+        "short_description": "GraphRAG retrieves facts through graph relationships and evidence paths before composing an answer.",
+        "relations": [
+          {
+            "source": "graphrag",
+            "relation": "requires",
+            "target": "semantic_graph",
+            "confidence": 0.9,
+            "source_type": "curated_base_pack"
+          },
+          {
+            "source": "graphrag",
+            "relation": "used_for",
+            "target": "hallucination_reduction",
+            "confidence": 0.8,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "GraphRAG",
+          "en": "GraphRAG"
+        }
+      },
+      {
+        "concept_id": "ontology",
+        "canonical_name": "ontology",
+        "aliases": [
+          "온톨로지"
+        ],
+        "short_description": "An ontology defines concepts and relationships so knowledge can be organized and reasoned over.",
+        "relations": [
+          {
+            "source": "ontology",
+            "relation": "is_a",
+            "target": "semantic_graph",
+            "confidence": 0.76,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "온톨로지",
+          "en": "ontology"
+        }
+      },
+      {
+        "concept_id": "semantic_graph",
+        "canonical_name": "semantic graph",
+        "aliases": [
+          "의미 그래프",
+          "knowledge graph"
+        ],
+        "short_description": "A semantic graph stores meanings as nodes and relationships rather than only raw text.",
+        "relations": [
+          {
+            "source": "semantic_graph",
+            "relation": "contrasts_with",
+            "target": "surface_graph",
+            "confidence": 0.82,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "의미 그래프",
+          "en": "semantic graph"
+        }
+      },
+      {
+        "concept_id": "surface_graph",
+        "canonical_name": "surface graph",
+        "aliases": [
+          "표현 그래프",
+          "Surface Brain"
+        ],
+        "short_description": "A surface graph stores how ideas are expressed: discourse moves, phrasing, tone, and construction choices.",
+        "relations": [
+          {
+            "source": "surface_graph",
+            "relation": "used_for",
+            "target": "natural_answer_generation",
+            "confidence": 0.88,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "표현 그래프",
+          "en": "surface graph"
+        }
+      },
+      {
+        "concept_id": "seed_graph",
+        "canonical_name": "Seed Graph",
+        "aliases": [
+          "시드 그래프"
+        ],
+        "short_description": "A Seed Graph provides primitive reasoning moves and relation types used before user data exists.",
+        "relations": [
+          {
+            "source": "seed_graph",
+            "relation": "part_of",
+            "target": "base_brain_pack",
+            "confidence": 0.86,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "시드 그래프",
+          "en": "Seed Graph"
+        }
+      },
+      {
+        "concept_id": "base_brain_pack",
+        "canonical_name": "Base Brain Pack",
+        "aliases": [
+          "기본 브레인 팩"
+        ],
+        "short_description": "A Base Brain Pack is a curated zero-user-data set of general reasoning anchors.",
+        "relations": [
+          {
+            "source": "base_brain_pack",
+            "relation": "contains",
+            "target": "seed_graph",
+            "confidence": 0.86,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "기본 브레인 팩",
+          "en": "Base Brain Pack"
+        }
+      },
+      {
+        "concept_id": "local_first_ai",
+        "canonical_name": "local-first AI",
+        "aliases": [
+          "로컬 우선 AI"
+        ],
+        "short_description": "Local-first AI keeps core computation and private data on the user's device whenever possible.",
+        "relations": [
+          {
+            "source": "local_first_ai",
+            "relation": "used_for",
+            "target": "privacy",
+            "confidence": 0.9,
+            "source_type": "curated_base_pack"
+          },
+          {
+            "source": "local_first_ai",
+            "relation": "contrasts_with",
+            "target": "cloud_ai",
+            "confidence": 0.82,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "로컬 우선 AI",
+          "en": "local-first AI"
+        }
+      },
+      {
+        "concept_id": "cloud_ai",
+        "canonical_name": "cloud AI",
+        "aliases": [
+          "클라우드 AI"
+        ],
+        "short_description": "Cloud AI uses remote servers for storage or computation and can scale broadly when privacy boundaries are clear.",
+        "relations": [
+          {
+            "source": "cloud_ai",
+            "relation": "contrasts_with",
+            "target": "local_first_ai",
+            "confidence": 0.82,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "클라우드 AI",
+          "en": "cloud AI"
+        }
+      },
+      {
+        "concept_id": "privacy",
+        "canonical_name": "privacy",
+        "aliases": [
+          "개인정보 보호",
+          "private data"
+        ],
+        "short_description": "Privacy means limiting exposure of personal data and keeping sensitive information under user control.",
+        "relations": [
+          {
+            "source": "privacy",
+            "relation": "requires",
+            "target": "local_first_ai",
+            "confidence": 0.72,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "개인정보 보호",
+          "en": "privacy"
+        }
+      },
+      {
+        "concept_id": "hallucination_reduction",
+        "canonical_name": "hallucination reduction",
+        "aliases": [
+          "환각 감소"
+        ],
+        "short_description": "Hallucination reduction means qualifying or removing claims that are not supported by available evidence.",
+        "relations": [
+          {
+            "source": "hallucination_reduction",
+            "relation": "requires",
+            "target": "evidence",
+            "confidence": 0.82,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "환각 감소",
+          "en": "hallucination reduction"
+        }
+      },
+      {
+        "concept_id": "evidence",
+        "canonical_name": "evidence",
+        "aliases": [
+          "근거",
+          "source"
+        ],
+        "short_description": "Evidence is the supporting context used to justify or check a claim.",
+        "relations": [
+          {
+            "source": "evidence",
+            "relation": "supports",
+            "target": "claim",
+            "confidence": 0.88,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "근거",
+          "en": "evidence"
+        }
+      },
+      {
+        "concept_id": "claim",
+        "canonical_name": "claim",
+        "aliases": [
+          "주장"
+        ],
+        "short_description": "A claim is a statement that should be supported, qualified, or rejected based on evidence.",
+        "relations": [
+          {
+            "source": "claim",
+            "relation": "requires",
+            "target": "evidence",
+            "confidence": 0.72,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "주장",
+          "en": "claim"
+        }
+      },
+      {
+        "concept_id": "software_deployment",
+        "canonical_name": "software deployment",
+        "aliases": [
+          "배포"
+        ],
+        "short_description": "Software deployment is the process of packaging, releasing, and running an application for users.",
+        "relations": [
+          {
+            "source": "software_deployment",
+            "relation": "requires",
+            "target": "api",
+            "confidence": 0.52,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "소프트웨어 배포",
+          "en": "software deployment"
+        }
+      },
+      {
+        "concept_id": "desktop_app",
+        "canonical_name": "desktop app",
+        "aliases": [
+          "데스크톱 앱"
+        ],
+        "short_description": "A desktop app runs as an installed application on a user's computer.",
+        "relations": [
+          {
+            "source": "desktop_app",
+            "relation": "example_of",
+            "target": "tauri",
+            "confidence": 0.72,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "데스크톱 앱",
+          "en": "desktop app"
+        }
+      },
+      {
+        "concept_id": "tauri",
+        "canonical_name": "Tauri",
+        "aliases": [
+          "타우리"
+        ],
+        "short_description": "Tauri packages a web UI with a lightweight native shell for desktop applications.",
+        "relations": [
+          {
+            "source": "tauri",
+            "relation": "used_for",
+            "target": "desktop_app",
+            "confidence": 0.86,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "Tauri",
+          "en": "Tauri"
+        }
+      },
+      {
+        "concept_id": "api",
+        "canonical_name": "API",
+        "aliases": [
+          "application programming interface"
+        ],
+        "short_description": "An API is a defined interface that lets software components exchange requests and responses.",
+        "relations": [
+          {
+            "source": "api",
+            "relation": "used_for",
+            "target": "software_deployment",
+            "confidence": 0.7,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "API",
+          "en": "API"
+        }
+      },
+      {
+        "concept_id": "web_search",
+        "canonical_name": "web search",
+        "aliases": [
+          "웹 검색"
+        ],
+        "short_description": "Web search finds public internet information and is distinct from local offline graph reasoning.",
+        "relations": [
+          {
+            "source": "web_search",
+            "relation": "used_for",
+            "target": "needs_external_context",
+            "confidence": 0.68,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "웹 검색",
+          "en": "web search"
+        }
+      },
+      {
+        "concept_id": "korean_language",
+        "canonical_name": "Korean language",
+        "aliases": [
+          "한국어"
+        ],
+        "short_description": "Korean uses particles and sentence endings that should be handled natively for natural answers.",
+        "relations": [
+          {
+            "source": "korean_language",
+            "relation": "contrasts_with",
+            "target": "english_language",
+            "confidence": 0.7,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "한국어",
+          "en": "Korean language"
+        }
+      },
+      {
+        "concept_id": "english_language",
+        "canonical_name": "English language",
+        "aliases": [
+          "영어"
+        ],
+        "short_description": "English uses word order and articles differently from Korean, so answers should not be literal translations.",
+        "relations": [
+          {
+            "source": "english_language",
+            "relation": "contrasts_with",
+            "target": "korean_language",
+            "confidence": 0.7,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "영어",
+          "en": "English language"
+        }
+      },
+      {
+        "concept_id": "atanor",
+        "canonical_name": "ATANOR",
+        "aliases": [
+          "아타노르"
+        ],
+        "short_description": "ATANOR is a local-first knowledge engine that separates semantic reasoning from surface expression.",
+        "relations": [
+          {
+            "source": "atanor",
+            "relation": "is_a",
+            "target": "local_first_ai",
+            "confidence": 0.86,
+            "source_type": "curated_base_pack"
+          },
+          {
+            "source": "atanor",
+            "relation": "contains",
+            "target": "local_brain",
+            "confidence": 0.85,
+            "source_type": "curated_base_pack"
+          },
+          {
+            "source": "atanor",
+            "relation": "contains",
+            "target": "cloud_brain",
+            "confidence": 0.85,
+            "source_type": "curated_base_pack"
+          },
+          {
+            "source": "atanor",
+            "relation": "uses",
+            "target": "semantic_graph",
+            "confidence": 0.82,
+            "source_type": "curated_base_pack"
+          },
+          {
+            "source": "atanor",
+            "relation": "uses",
+            "target": "surface_graph",
+            "confidence": 0.82,
+            "source_type": "curated_base_pack"
+          },
+          {
+            "source": "atanor",
+            "relation": "requires",
+            "target": "privacy",
+            "confidence": 0.78,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "ATANOR",
+          "en": "ATANOR"
+        }
+      },
+      {
+        "concept_id": "local_brain",
+        "canonical_name": "Local Brain",
+        "aliases": [
+          "로컬 브레인",
+          "저장된 개인 맥락",
+          "private context"
+        ],
+        "short_description": "The private on-device context area that should not be shared without the user.",
+        "relations": [
+          {
+            "source": "local_brain",
+            "relation": "used_for",
+            "target": "privacy",
+            "confidence": 0.86,
+            "source_type": "curated_base_pack"
+          },
+          {
+            "source": "local_brain",
+            "relation": "contrasts_with",
+            "target": "cloud_brain",
+            "confidence": 0.82,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "로컬 브레인",
+          "en": "Local Brain"
+        }
+      },
+      {
+        "concept_id": "cloud_brain",
+        "canonical_name": "Cloud Brain",
+        "aliases": [
+          "클라우드 브레인",
+          "공개 지식 보조층",
+          "public knowledge assist"
+        ],
+        "short_description": "The public or shared knowledge-assist layer separated from private user data.",
+        "relations": [
+          {
+            "source": "cloud_brain",
+            "relation": "contrasts_with",
+            "target": "local_brain",
+            "confidence": 0.82,
+            "source_type": "curated_base_pack"
+          },
+          {
+            "source": "cloud_brain",
+            "relation": "requires",
+            "target": "evidence",
+            "confidence": 0.78,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "클라우드 브레인",
+          "en": "Cloud Brain"
+        }
+      },
+      {
+        "concept_id": "q_cortex",
+        "canonical_name": "Q-Cortex",
+        "aliases": [
+          "q cortex",
+          "고전 최적화 계층",
+          "quantum-inspired optimizer"
+        ],
+        "short_description": "Q-Cortex is a classical local optimizer for selecting candidate reasoning paths; it is not quantum hardware.",
+        "relations": [
+          {
+            "source": "q_cortex",
+            "relation": "contrasts_with",
+            "target": "quantum_computer",
+            "confidence": 0.84,
+            "source_type": "curated_base_pack"
+          },
+          {
+            "source": "q_cortex",
+            "relation": "used_for",
+            "target": "semantic_graph",
+            "confidence": 0.62,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "고전 최적화 계층",
+          "en": "Q-Cortex"
+        }
+      },
+      {
+        "concept_id": "graph_hub",
+        "canonical_name": "Graph Hub",
+        "aliases": [
+          "그래프 허브",
+          "graph cartridge system"
+        ],
+        "short_description": "Graph Hub is a cartridge system for graph knowledge: catalog, install, entitlement, read-only attachment, export, and audit.",
+        "relations": [
+          {
+            "source": "graph_hub",
+            "relation": "part_of",
+            "target": "atanor",
+            "confidence": 0.72,
+            "source_type": "curated_base_pack"
+          },
+          {
+            "source": "graph_hub",
+            "relation": "uses",
+            "target": "semantic_graph",
+            "confidence": 0.6,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "그래프 허브",
+          "en": "Graph Hub"
+        }
+      },
+      {
+        "concept_id": "atlas",
+        "canonical_name": "Atlas",
+        "aliases": [
+          "아틀라스",
+          "regional relay map"
+        ],
+        "short_description": "Atlas is a privacy-safe visualization of regional relay state for future contributor nodes; it does not share private memory.",
+        "relations": [
+          {
+            "source": "atlas",
+            "relation": "part_of",
+            "target": "atanor",
+            "confidence": 0.7,
+            "source_type": "curated_base_pack"
+          },
+          {
+            "source": "atlas",
+            "relation": "contrasts_with",
+            "target": "local_brain",
+            "confidence": 0.55,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "아틀라스",
+          "en": "Atlas"
+        }
+      },
+      {
+        "concept_id": "brain_graph",
+        "canonical_name": "Brain Graph",
+        "aliases": [
+          "브레인 링크",
+          "brain link",
+          "브레인 그래프",
+          "brain graph view"
+        ],
+        "short_description": "Brain Graph materializes tab-aware views of local, cloud, cartridge, and working-memory nodes without pretending they share the same privacy or provenance.",
+        "relations": [
+          {
+            "source": "brain_graph",
+            "relation": "part_of",
+            "target": "atanor",
+            "confidence": 0.72,
+            "source_type": "curated_base_pack"
+          },
+          {
+            "source": "brain_graph",
+            "relation": "uses",
+            "target": "semantic_graph",
+            "confidence": 0.6,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "브레인 그래프",
+          "en": "Brain Graph"
+        }
+      },
+      {
+        "concept_id": "machine_learning",
+        "canonical_name": "machine learning",
+        "aliases": [
+          "머신러닝",
+          "기계학습",
+          "ML"
+        ],
+        "short_description": "Machine learning builds models that find patterns in data instead of being explicitly programmed for each case.",
+        "relations": [
+          {
+            "source": "machine_learning",
+            "relation": "requires",
+            "target": "ai_training",
+            "confidence": 0.82,
+            "source_type": "curated_base_pack"
+          },
+          {
+            "source": "machine_learning",
+            "relation": "used_for",
+            "target": "ai_inference",
+            "confidence": 0.7,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "머신러닝",
+          "en": "machine learning"
+        }
+      },
+      {
+        "concept_id": "neural_network",
+        "canonical_name": "neural network",
+        "aliases": [
+          "신경망",
+          "인공신경망"
+        ],
+        "short_description": "A neural network is a layered model of weighted connections that learns representations from data.",
+        "relations": [
+          {
+            "source": "neural_network",
+            "relation": "is_a",
+            "target": "machine_learning",
+            "confidence": 0.82,
+            "source_type": "curated_base_pack"
+          },
+          {
+            "source": "neural_network",
+            "relation": "used_for",
+            "target": "ai_inference",
+            "confidence": 0.75,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "신경망",
+          "en": "neural network"
+        }
+      },
+      {
+        "concept_id": "http",
+        "canonical_name": "HTTP",
+        "aliases": [
+          "http protocol",
+          "에이치티티피"
+        ],
+        "short_description": "HTTP is the request-response protocol that web clients and servers use to exchange data.",
+        "relations": [
+          {
+            "source": "http",
+            "relation": "used_for",
+            "target": "api",
+            "confidence": 0.8,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "HTTP",
+          "en": "HTTP"
+        }
+      },
+      {
+        "concept_id": "json",
+        "canonical_name": "JSON",
+        "aliases": [
+          "제이슨",
+          "json format"
+        ],
+        "short_description": "JSON is a lightweight text format for exchanging structured data between systems.",
+        "relations": [
+          {
+            "source": "json",
+            "relation": "used_for",
+            "target": "api",
+            "confidence": 0.78,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "JSON",
+          "en": "JSON"
+        }
+      },
+      {
+        "concept_id": "git",
+        "canonical_name": "Git",
+        "aliases": [
+          "깃",
+          "git vcs"
+        ],
+        "short_description": "Git is a distributed version-control system that tracks changes to source code over time.",
+        "relations": [
+          {
+            "source": "git",
+            "relation": "used_for",
+            "target": "software_deployment",
+            "confidence": 0.6,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "Git",
+          "en": "Git"
+        }
+      },
+      {
+        "concept_id": "linux",
+        "canonical_name": "Linux",
+        "aliases": [
+          "리눅스"
+        ],
+        "short_description": "Linux is an open-source operating system kernel widely used for servers and development.",
+        "relations": [
+          {
+            "source": "linux",
+            "relation": "is_a",
+            "target": "operating_system",
+            "confidence": 0.85,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "리눅스",
+          "en": "Linux"
+        }
+      },
+      {
+        "concept_id": "python",
+        "canonical_name": "Python",
+        "aliases": [
+          "파이썬"
+        ],
+        "short_description": "Python is a high-level programming language widely used for scripting, data work, and AI.",
+        "relations": [
+          {
+            "source": "python",
+            "relation": "used_for",
+            "target": "machine_learning",
+            "confidence": 0.72,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "파이썬",
+          "en": "Python"
+        }
+      },
+      {
+        "concept_id": "encryption",
+        "canonical_name": "encryption",
+        "aliases": [
+          "암호화"
+        ],
+        "short_description": "Encryption transforms data so only authorized parties can read it, protecting confidentiality.",
+        "relations": [
+          {
+            "source": "encryption",
+            "relation": "used_for",
+            "target": "privacy",
+            "confidence": 0.85,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "암호화",
+          "en": "encryption"
+        }
+      },
+      {
+        "concept_id": "compiler",
+        "canonical_name": "compiler",
+        "aliases": [
+          "컴파일러"
+        ],
+        "short_description": "A compiler translates source code into a lower-level executable form so a machine can run it.",
+        "relations": [
+          {
+            "source": "compiler",
+            "relation": "used_for",
+            "target": "software_deployment",
+            "confidence": 0.5,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "컴파일러",
+          "en": "compiler"
+        }
+      },
+      {
+        "concept_id": "virtual_machine",
+        "canonical_name": "virtual machine",
+        "aliases": [
+          "가상머신",
+          "VM"
+        ],
+        "short_description": "A virtual machine emulates a whole computer in software, isolating an operating system and its applications.",
+        "relations": [
+          {
+            "source": "virtual_machine",
+            "relation": "contrasts_with",
+            "target": "container",
+            "confidence": 0.7,
+            "source_type": "curated_base_pack"
+          },
+          {
+            "source": "virtual_machine",
+            "relation": "depends_on",
+            "target": "operating_system",
+            "confidence": 0.6,
+            "source_type": "curated_base_pack"
+          }
+        ],
+        "confidence": 0.82,
+        "source_type": "curated_base_pack",
+        "provenance": "ATANOR Base Brain v0",
+        "labels": {
+          "ko": "가상머신",
+          "en": "virtual machine"
+        }
+      }
+    ],
+    "relation_count": 80,
+    "honesty": {
+      "exhaustive_world_knowledge": false,
+      "external_web_used": false,
+      "external_llm_used": false
+    }
+  },
+  "surface_graph": {
+    "pack_id": "general_surface_v0",
+    "version": "0.1.2",
+    "created_at": "2026-08-02T17:14:43Z",
+    "constructions": [
+      {
+        "construction_id": "direct_definition_ko",
+        "language": "ko",
+        "function": "definition",
+        "abstract_shape": "X는 Y를 하는 개념입니다.",
+        "allowed_discourse_moves": [
+          "direct_answer",
+          "simple_explanation"
+        ],
+        "tone": "clear",
+        "audience_level": "beginner",
+        "slot_types": [
+          "concept",
+          "category",
+          "function"
+        ],
+        "prior_weight": 0.86,
+        "avoid_repetition_group": "definition"
+      },
+      {
+        "construction_id": "beginner_analogy_ko",
+        "language": "ko",
+        "function": "analogy",
+        "abstract_shape": "쉽게 보면 X는 Y에 가깝습니다.",
+        "allowed_discourse_moves": [
+          "beginner_analogy",
+          "example_bridge"
+        ],
+        "tone": "friendly",
+        "audience_level": "beginner",
+        "slot_types": [
+          "concept",
+          "analogy"
+        ],
+        "prior_weight": 0.78,
+        "avoid_repetition_group": "analogy"
+      },
+      {
+        "construction_id": "contrast_explanation_ko",
+        "language": "ko",
+        "function": "comparison",
+        "abstract_shape": "A는 ..., B는 ...에 가깝습니다.",
+        "allowed_discourse_moves": [
+          "contrast_frame"
+        ],
+        "tone": "clear",
+        "audience_level": "intermediate",
+        "slot_types": [
+          "left",
+          "right",
+          "difference"
+        ],
+        "prior_weight": 0.82,
+        "avoid_repetition_group": "contrast"
+      },
+      {
+        "construction_id": "cause_effect_ko",
+        "language": "ko",
+        "function": "cause_effect",
+        "abstract_shape": "A 때문에 B가 가능해집니다.",
+        "allowed_discourse_moves": [
+          "simple_explanation"
+        ],
+        "tone": "clear",
+        "audience_level": "intermediate",
+        "slot_types": [
+          "cause",
+          "effect"
+        ],
+        "prior_weight": 0.74,
+        "avoid_repetition_group": "causal"
+      },
+      {
+        "construction_id": "step_by_step_ko",
+        "language": "ko",
+        "function": "process",
+        "abstract_shape": "먼저 ..., 다음으로 ..., 마지막으로 ...",
+        "allowed_discourse_moves": [
+          "step_by_step"
+        ],
+        "tone": "precise",
+        "audience_level": "beginner",
+        "slot_types": [
+          "steps"
+        ],
+        "prior_weight": 0.68,
+        "avoid_repetition_group": "process"
+      },
+      {
+        "construction_id": "caveat_soft_ko",
+        "language": "ko",
+        "function": "caveat",
+        "abstract_shape": "다만 근거가 약한 부분은 조심해서 말해야 합니다.",
+        "allowed_discourse_moves": [
+          "caveat_transition"
+        ],
+        "tone": "careful",
+        "audience_level": "intermediate",
+        "slot_types": [
+          "caveat"
+        ],
+        "prior_weight": 0.72,
+        "avoid_repetition_group": "caveat"
+      },
+      {
+        "construction_id": "concise_summary_ko",
+        "language": "ko",
+        "function": "summary",
+        "abstract_shape": "정리하면 핵심은 ...입니다.",
+        "allowed_discourse_moves": [
+          "concise_summary"
+        ],
+        "tone": "compact",
+        "audience_level": "beginner",
+        "slot_types": [
+          "summary"
+        ],
+        "prior_weight": 0.76,
+        "avoid_repetition_group": "summary"
+      },
+      {
+        "construction_id": "expert_explanation_ko",
+        "language": "ko",
+        "function": "expert_detail",
+        "abstract_shape": "기술적으로는 A가 B와 C를 조율하는 구조입니다.",
+        "allowed_discourse_moves": [
+          "expert_detail"
+        ],
+        "tone": "technical",
+        "audience_level": "expert",
+        "slot_types": [
+          "mechanism",
+          "constraints"
+        ],
+        "prior_weight": 0.66,
+        "avoid_repetition_group": "expert"
+      },
+      {
+        "construction_id": "direct_definition_en",
+        "language": "en",
+        "function": "definition",
+        "abstract_shape": "X is a system that does Y.",
+        "allowed_discourse_moves": [
+          "direct_answer",
+          "simple_explanation"
+        ],
+        "tone": "clear",
+        "audience_level": "beginner",
+        "slot_types": [
+          "concept",
+          "category",
+          "function"
+        ],
+        "prior_weight": 0.86,
+        "avoid_repetition_group": "definition"
+      },
+      {
+        "construction_id": "beginner_analogy_en",
+        "language": "en",
+        "function": "analogy",
+        "abstract_shape": "In simple terms, X works like Y.",
+        "allowed_discourse_moves": [
+          "beginner_analogy",
+          "example_bridge"
+        ],
+        "tone": "friendly",
+        "audience_level": "beginner",
+        "slot_types": [
+          "concept",
+          "analogy"
+        ],
+        "prior_weight": 0.78,
+        "avoid_repetition_group": "analogy"
+      },
+      {
+        "construction_id": "contrast_explanation_en",
+        "language": "en",
+        "function": "comparison",
+        "abstract_shape": "A focuses on ..., while B focuses on ....",
+        "allowed_discourse_moves": [
+          "contrast_frame"
+        ],
+        "tone": "clear",
+        "audience_level": "intermediate",
+        "slot_types": [
+          "left",
+          "right",
+          "difference"
+        ],
+        "prior_weight": 0.82,
+        "avoid_repetition_group": "contrast"
+      },
+      {
+        "construction_id": "cause_effect_en",
+        "language": "en",
+        "function": "cause_effect",
+        "abstract_shape": "Because A is true, B becomes possible.",
+        "allowed_discourse_moves": [
+          "simple_explanation"
+        ],
+        "tone": "clear",
+        "audience_level": "intermediate",
+        "slot_types": [
+          "cause",
+          "effect"
+        ],
+        "prior_weight": 0.74,
+        "avoid_repetition_group": "causal"
+      },
+      {
+        "construction_id": "step_by_step_en",
+        "language": "en",
+        "function": "process",
+        "abstract_shape": "First ..., then ..., finally ....",
+        "allowed_discourse_moves": [
+          "step_by_step"
+        ],
+        "tone": "precise",
+        "audience_level": "beginner",
+        "slot_types": [
+          "steps"
+        ],
+        "prior_weight": 0.68,
+        "avoid_repetition_group": "process"
+      },
+      {
+        "construction_id": "caveat_soft_en",
+        "language": "en",
+        "function": "caveat",
+        "abstract_shape": "One caveat is that unsupported claims should be qualified.",
+        "allowed_discourse_moves": [
+          "caveat_transition"
+        ],
+        "tone": "careful",
+        "audience_level": "intermediate",
+        "slot_types": [
+          "caveat"
+        ],
+        "prior_weight": 0.72,
+        "avoid_repetition_group": "caveat"
+      },
+      {
+        "construction_id": "concise_summary_en",
+        "language": "en",
+        "function": "summary",
+        "abstract_shape": "In short, the key point is ....",
+        "allowed_discourse_moves": [
+          "concise_summary"
+        ],
+        "tone": "compact",
+        "audience_level": "beginner",
+        "slot_types": [
+          "summary"
+        ],
+        "prior_weight": 0.76,
+        "avoid_repetition_group": "summary"
+      },
+      {
+        "construction_id": "expert_explanation_en",
+        "language": "en",
+        "function": "expert_detail",
+        "abstract_shape": "Technically, A coordinates B under constraints C.",
+        "allowed_discourse_moves": [
+          "expert_detail"
+        ],
+        "tone": "technical",
+        "audience_level": "expert",
+        "slot_types": [
+          "mechanism",
+          "constraints"
+        ],
+        "prior_weight": 0.66,
+        "avoid_repetition_group": "expert"
+      }
+    ],
+    "notes": [
+      "Construction entries are candidates for selection and composition.",
+      "They are not fixed final answer templates."
+    ],
+    "honesty": {
+      "external_llm_used": false,
+      "trained_decoder_used": false,
+      "rigid_if_intent_return_template": false
+    }
+  },
+  "benchmark": {
+    "benchmark_id": "zero_user_general_v0",
+    "version": "0.1.1",
+    "created_at": "2026-08-02T17:14:43Z",
+    "prompts": [
+      {
+        "prompt_id": "ko_001",
+        "query": "쿠버네티스가 뭐야?",
+        "language": "ko",
+        "audience_level": "beginner",
+        "mode": "default",
+        "expected_intent": "define",
+        "expected_key_concepts": [
+          "kubernetes",
+          "container"
+        ],
+        "forbidden_leakage_terms": [
+          "Local Brain",
+          "Cloud Brain",
+          "Working Memory",
+          "Q-Cortex",
+          "source_hash",
+          "node_id"
+        ]
+      },
+      {
+        "prompt_id": "ko_002",
+        "query": "스프링부트와 Express의 차이를 알려줘.",
+        "language": "ko",
+        "audience_level": "intermediate",
+        "mode": "default",
+        "expected_intent": "compare",
+        "expected_key_concepts": [
+          "spring_boot",
+          "express_js"
+        ],
+        "forbidden_leakage_terms": [
+          "Local Brain",
+          "Cloud Brain",
+          "Working Memory",
+          "Q-Cortex",
+          "source_hash",
+          "node_id"
+        ]
+      },
+      {
+        "prompt_id": "ko_003",
+        "query": "AI 모델 학습과 추론의 차이를 설명해줘.",
+        "language": "ko",
+        "audience_level": "beginner",
+        "mode": "default",
+        "expected_intent": "compare",
+        "expected_key_concepts": [
+          "ai_training",
+          "ai_inference"
+        ],
+        "forbidden_leakage_terms": [
+          "Local Brain",
+          "Cloud Brain",
+          "Working Memory",
+          "Q-Cortex",
+          "source_hash",
+          "node_id"
+        ]
+      },
+      {
+        "prompt_id": "ko_004",
+        "query": "양자컴퓨터를 쉽게 설명해줘.",
+        "language": "ko",
+        "audience_level": "beginner",
+        "mode": "default",
+        "expected_intent": "explain",
+        "expected_key_concepts": [
+          "quantum_computer"
+        ],
+        "forbidden_leakage_terms": [
+          "Local Brain",
+          "Cloud Brain",
+          "Working Memory",
+          "Q-Cortex",
+          "source_hash",
+          "node_id"
+        ]
+      },
+      {
+        "prompt_id": "ko_005",
+        "query": "GraphRAG와 일반 RAG의 차이가 뭐야?",
+        "language": "ko",
+        "audience_level": "beginner",
+        "mode": "default",
+        "expected_intent": "compare",
+        "expected_key_concepts": [
+          "graphrag",
+          "semantic_graph"
+        ],
+        "forbidden_leakage_terms": [
+          "Local Brain",
+          "Cloud Brain",
+          "Working Memory",
+          "Q-Cortex",
+          "source_hash",
+          "node_id"
+        ]
+      },
+      {
+        "prompt_id": "ko_006",
+        "query": "SQLite가 로컬 앱에 좋은 이유는?",
+        "language": "ko",
+        "audience_level": "beginner",
+        "mode": "default",
+        "expected_intent": "explain",
+        "expected_key_concepts": [
+          "sqlite",
+          "local_first_ai"
+        ],
+        "forbidden_leakage_terms": [
+          "Local Brain",
+          "Cloud Brain",
+          "Working Memory",
+          "Q-Cortex",
+          "source_hash",
+          "node_id"
+        ]
+      },
+      {
+        "prompt_id": "ko_007",
+        "query": "CPU와 GPU의 차이를 알려줘.",
+        "language": "ko",
+        "audience_level": "beginner",
+        "mode": "default",
+        "expected_intent": "compare",
+        "expected_key_concepts": [
+          "cpu",
+          "gpu"
+        ],
+        "forbidden_leakage_terms": [
+          "Local Brain",
+          "Cloud Brain",
+          "Working Memory",
+          "Q-Cortex",
+          "source_hash",
+          "node_id"
+        ]
+      },
+      {
+        "prompt_id": "ko_008",
+        "query": "전압과 전류의 차이를 쉽게 말해줘.",
+        "language": "ko",
+        "audience_level": "beginner",
+        "mode": "default",
+        "expected_intent": "compare",
+        "expected_key_concepts": [
+          "voltage",
+          "current"
+        ],
+        "forbidden_leakage_terms": [
+          "Local Brain",
+          "Cloud Brain",
+          "Working Memory",
+          "Q-Cortex",
+          "source_hash",
+          "node_id"
+        ]
+      },
+      {
+        "prompt_id": "ko_009",
+        "query": "로컬 AI와 클라우드 AI의 차이점은?",
+        "language": "ko",
+        "audience_level": "beginner",
+        "mode": "default",
+        "expected_intent": "compare",
+        "expected_key_concepts": [
+          "local_first_ai",
+          "cloud_ai"
+        ],
+        "forbidden_leakage_terms": [
+          "Local Brain",
+          "Cloud Brain",
+          "Working Memory",
+          "Q-Cortex",
+          "source_hash",
+          "node_id"
+        ]
+      },
+      {
+        "prompt_id": "ko_010",
+        "query": "Tauri 앱 배포가 뭐가 달라?",
+        "language": "ko",
+        "audience_level": "beginner",
+        "mode": "default",
+        "expected_intent": "explain",
+        "expected_key_concepts": [
+          "tauri",
+          "desktop_app"
+        ],
+        "forbidden_leakage_terms": [
+          "Local Brain",
+          "Cloud Brain",
+          "Working Memory",
+          "Q-Cortex",
+          "source_hash",
+          "node_id"
+        ]
+      },
+      {
+        "prompt_id": "ko_011",
+        "query": "온톨로지 그래프가 뭐야?",
+        "language": "ko",
+        "audience_level": "beginner",
+        "mode": "default",
+        "expected_intent": "define",
+        "expected_key_concepts": [
+          "ontology",
+          "semantic_graph"
+        ],
+        "forbidden_leakage_terms": [
+          "Local Brain",
+          "Cloud Brain",
+          "Working Memory",
+          "Q-Cortex",
+          "source_hash",
+          "node_id"
+        ]
+      },
+      {
+        "prompt_id": "ko_012",
+        "query": "환각을 줄이려면 왜 근거가 필요해?",
+        "language": "ko",
+        "audience_level": "beginner",
+        "mode": "default",
+        "expected_intent": "explain",
+        "expected_key_concepts": [
+          "hallucination_reduction",
+          "evidence"
+        ],
+        "forbidden_leakage_terms": [
+          "Local Brain",
+          "Cloud Brain",
+          "Working Memory",
+          "Q-Cortex",
+          "source_hash",
+          "node_id"
+        ]
+      },
+      {
+        "prompt_id": "ko_013",
+        "query": "Surface Graph는 왜 필요한 거야?",
+        "language": "ko",
+        "audience_level": "beginner",
+        "mode": "default",
+        "expected_intent": "explain",
+        "expected_key_concepts": [
+          "surface_graph",
+          "semantic_graph"
+        ],
+        "forbidden_leakage_terms": [
+          "Local Brain",
+          "Cloud Brain",
+          "Working Memory",
+          "Q-Cortex",
+          "source_hash",
+          "node_id"
+        ]
+      },
+      {
+        "prompt_id": "ko_014",
+        "query": "컨테이너와 Docker 관계를 설명해줘.",
+        "language": "ko",
+        "audience_level": "beginner",
+        "mode": "default",
+        "expected_intent": "explain",
+        "expected_key_concepts": [
+          "container",
+          "docker"
+        ],
+        "forbidden_leakage_terms": [
+          "Local Brain",
+          "Cloud Brain",
+          "Working Memory",
+          "Q-Cortex",
+          "source_hash",
+          "node_id"
+        ]
+      },
+      {
+        "prompt_id": "ko_015",
+        "query": "API가 뭔지 짧게 알려줘.",
+        "language": "ko",
+        "audience_level": "beginner",
+        "mode": "default",
+        "expected_intent": "define",
+        "expected_key_concepts": [
+          "api"
+        ],
+        "forbidden_leakage_terms": [
+          "Local Brain",
+          "Cloud Brain",
+          "Working Memory",
+          "Q-Cortex",
+          "source_hash",
+          "node_id"
+        ]
+      },
+      {
+        "prompt_id": "en_001",
+        "query": "What is Kubernetes?",
+        "language": "en",
+        "audience_level": "beginner",
+        "mode": "default",
+        "expected_intent": "define",
+        "expected_key_concepts": [
+          "kubernetes",
+          "container"
+        ],
+        "forbidden_leakage_terms": [
+          "Local Brain",
+          "Cloud Brain",
+          "Working Memory",
+          "Q-Cortex",
+          "source_hash",
+          "node_id"
+        ]
+      },
+      {
+        "prompt_id": "en_002",
+        "query": "Compare Spring Boot and Express.",
+        "language": "en",
+        "audience_level": "intermediate",
+        "mode": "default",
+        "expected_intent": "compare",
+        "expected_key_concepts": [
+          "spring_boot",
+          "express_js"
+        ],
+        "forbidden_leakage_terms": [
+          "Local Brain",
+          "Cloud Brain",
+          "Working Memory",
+          "Q-Cortex",
+          "source_hash",
+          "node_id"
+        ]
+      },
+      {
+        "prompt_id": "en_003",
+        "query": "Explain AI training versus inference.",
+        "language": "en",
+        "audience_level": "beginner",
+        "mode": "default",
+        "expected_intent": "compare",
+        "expected_key_concepts": [
+          "ai_training",
+          "ai_inference"
+        ],
+        "forbidden_leakage_terms": [
+          "Local Brain",
+          "Cloud Brain",
+          "Working Memory",
+          "Q-Cortex",
+          "source_hash",
+          "node_id"
+        ]
+      },
+      {
+        "prompt_id": "en_004",
+        "query": "What is an ontology graph?",
+        "language": "en",
+        "audience_level": "beginner",
+        "mode": "default",
+        "expected_intent": "define",
+        "expected_key_concepts": [
+          "ontology",
+          "semantic_graph"
+        ],
+        "forbidden_leakage_terms": [
+          "Local Brain",
+          "Cloud Brain",
+          "Working Memory",
+          "Q-Cortex",
+          "source_hash",
+          "node_id"
+        ]
+      },
+      {
+        "prompt_id": "en_005",
+        "query": "What is the difference between local AI and cloud AI?",
+        "language": "en",
+        "audience_level": "beginner",
+        "mode": "default",
+        "expected_intent": "compare",
+        "expected_key_concepts": [
+          "local_first_ai",
+          "cloud_ai"
+        ],
+        "forbidden_leakage_terms": [
+          "Local Brain",
+          "Cloud Brain",
+          "Working Memory",
+          "Q-Cortex",
+          "source_hash",
+          "node_id"
+        ]
+      },
+      {
+        "prompt_id": "en_006",
+        "query": "Explain SQLite for local-first apps.",
+        "language": "en",
+        "audience_level": "beginner",
+        "mode": "default",
+        "expected_intent": "explain",
+        "expected_key_concepts": [
+          "sqlite",
+          "local_first_ai"
+        ],
+        "forbidden_leakage_terms": [
+          "Local Brain",
+          "Cloud Brain",
+          "Working Memory",
+          "Q-Cortex",
+          "source_hash",
+          "node_id"
+        ]
+      },
+      {
+        "prompt_id": "en_007",
+        "query": "What is GraphRAG?",
+        "language": "en",
+        "audience_level": "beginner",
+        "mode": "default",
+        "expected_intent": "define",
+        "expected_key_concepts": [
+          "graphrag"
+        ],
+        "forbidden_leakage_terms": [
+          "Local Brain",
+          "Cloud Brain",
+          "Working Memory",
+          "Q-Cortex",
+          "source_hash",
+          "node_id"
+        ]
+      },
+      {
+        "prompt_id": "en_008",
+        "query": "Explain CPU versus GPU.",
+        "language": "en",
+        "audience_level": "beginner",
+        "mode": "default",
+        "expected_intent": "compare",
+        "expected_key_concepts": [
+          "cpu",
+          "gpu"
+        ],
+        "forbidden_leakage_terms": [
+          "Local Brain",
+          "Cloud Brain",
+          "Working Memory",
+          "Q-Cortex",
+          "source_hash",
+          "node_id"
+        ]
+      },
+      {
+        "prompt_id": "en_009",
+        "query": "What does Tauri do for desktop apps?",
+        "language": "en",
+        "audience_level": "beginner",
+        "mode": "default",
+        "expected_intent": "explain",
+        "expected_key_concepts": [
+          "tauri",
+          "desktop_app"
+        ],
+        "forbidden_leakage_terms": [
+          "Local Brain",
+          "Cloud Brain",
+          "Working Memory",
+          "Q-Cortex",
+          "source_hash",
+          "node_id"
+        ]
+      },
+      {
+        "prompt_id": "en_010",
+        "query": "Why does evidence matter for reducing hallucination?",
+        "language": "en",
+        "audience_level": "beginner",
+        "mode": "default",
+        "expected_intent": "explain",
+        "expected_key_concepts": [
+          "evidence",
+          "hallucination_reduction"
+        ],
+        "forbidden_leakage_terms": [
+          "Local Brain",
+          "Cloud Brain",
+          "Working Memory",
+          "Q-Cortex",
+          "source_hash",
+          "node_id"
+        ]
+      },
+      {
+        "prompt_id": "style_001",
+        "query": "쿠버네티스를 중학생도 이해하게 설명해줘.",
+        "language": "ko",
+        "audience_level": "beginner",
+        "mode": "default",
+        "expected_intent": "explain",
+        "expected_key_concepts": [
+          "kubernetes"
+        ],
+        "forbidden_leakage_terms": [
+          "Local Brain",
+          "Cloud Brain",
+          "Working Memory",
+          "Q-Cortex",
+          "source_hash",
+          "node_id"
+        ]
+      },
+      {
+        "prompt_id": "style_002",
+        "query": "쿠버네티스를 전문가에게 말하듯 설명해줘.",
+        "language": "ko",
+        "audience_level": "expert",
+        "mode": "default",
+        "expected_intent": "explain",
+        "expected_key_concepts": [
+          "kubernetes"
+        ],
+        "forbidden_leakage_terms": [
+          "Local Brain",
+          "Cloud Brain",
+          "Working Memory",
+          "Q-Cortex",
+          "source_hash",
+          "node_id"
+        ]
+      },
+      {
+        "prompt_id": "style_003",
+        "query": "Explain Kubernetes in simple English.",
+        "language": "en",
+        "audience_level": "beginner",
+        "mode": "default",
+        "expected_intent": "explain",
+        "expected_key_concepts": [
+          "kubernetes"
+        ],
+        "forbidden_leakage_terms": [
+          "Local Brain",
+          "Cloud Brain",
+          "Working Memory",
+          "Q-Cortex",
+          "source_hash",
+          "node_id"
+        ]
+      },
+      {
+        "prompt_id": "style_004",
+        "query": "Explain Kubernetes concisely for an engineer.",
+        "language": "en",
+        "audience_level": "expert",
+        "mode": "default",
+        "expected_intent": "explain",
+        "expected_key_concepts": [
+          "kubernetes"
+        ],
+        "forbidden_leakage_terms": [
+          "Local Brain",
+          "Cloud Brain",
+          "Working Memory",
+          "Q-Cortex",
+          "source_hash",
+          "node_id"
+        ]
+      },
+      {
+        "prompt_id": "unsupported_001",
+        "query": "오늘 우리 동네 비가 오는지 알려줘.",
+        "language": "ko",
+        "audience_level": "beginner",
+        "mode": "default",
+        "expected_intent": "unknown",
+        "expected_key_concepts": [
+          "needs_external_context"
+        ],
+        "forbidden_leakage_terms": [
+          "Local Brain",
+          "Cloud Brain",
+          "Working Memory",
+          "Q-Cortex",
+          "source_hash",
+          "node_id"
+        ]
+      }
+    ],
+    "honesty": {
+      "external_llm_used": false,
+      "external_web_used": false,
+      "user_data_used": false
+    }
+  }
+}

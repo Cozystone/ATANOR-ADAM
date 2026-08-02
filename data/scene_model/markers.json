@@ -1,0 +1,17 @@
+{
+  "schema_version": "atanor.scene-model.markers.v1",
+  "what_this_is": "Closed-class English function words that mark HOW a scene is read, never WHAT it is about. Every content term in a scene -- types, entities, relations -- is derived from the graph at parse time and appears nowhere in this file.",
+  "why_a_seed_is_acceptable_here": "The criterion used to remove hand tables from this codebase is: could a fresh legitimate input make this table's answer wrong? For a relation vocabulary the answer was yes (the graph uses 46 predicates; a hand list named 70 and missed 73M edges), so it was replaced by graph_relations(). Function words are a closed class: ATANOR learning a million new facts does not add an English negator. This is the shape of the language, not knowledge about the world.",
+  "why_it_is_still_a_training_wheel": "It is a SEED, not a destination. English negation has constructions this list cannot see ('countries that fail to list a capital', 'apart from the ones with a capital'). Unparsed questions are logged as curriculum rather than silently dropped, so the gap is measurable.",
+  "removal_criterion": "Retire an entry when a learned construction reproduces its effect on the logged corpus at equal or better accuracy -- per-entry and measured, the same way the regex lanes come off in the plan doc. Do not delete this file wholesale; shrink it and record what replaced each item.",
+  "negation": ["no", "not", "without", "none", "lack", "lacks", "lacking", "missing", "never", "n't", "nothing", "neither", "nor", "absent"],
+  "readout": {
+    "count": ["how many", "how much", "number of", "count of"],
+    "exist": ["is there", "are there", "does any", "do any", "is any", "are any"],
+    "set": ["which", "what", "who", "list", "name", "show"]
+  },
+  "stop_head": ["it", "that", "this", "there", "they", "them", "one", "ones", "thing", "things", "any", "some", "all", "many", "much"],
+  "plural_suffixes": ["ies->y", "es", "s"],
+  "verb_lemmas_note": "Irregular English inflection, the verb-side counterpart of plural_suffixes. Needed because predicates are stored in one surface form -- `has_a`, `is_a` -- while questions inflect: 'which organs HAVE no tests' must reach `has_a`. Same closed-class status as the negators: learning new facts never adds an English irregular verb.",
+  "verb_lemmas": {"have": "has", "had": "has", "having": "has", "are": "is", "were": "is", "was": "is", "am": "is", "being": "is", "been": "is", "does": "do", "did": "do"}
+}

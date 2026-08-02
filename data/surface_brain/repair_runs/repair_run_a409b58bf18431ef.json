@@ -1,0 +1,20 @@
+{
+  "original_answer": "Local Brain → Cloud Brain → Contributor Node path. answer answer repeats repeats.",
+  "repaired_answer": "answer answer repeats repeats.",
+  "applied_rules": [
+    "remove_internal_route_arrow"
+  ],
+  "moved_to_trace": [
+    {
+      "text": "Local Brain → Cloud Brain → Contributor Node path.",
+      "reason": "remove_internal_route_arrow",
+      "action": "move_to_trace"
+    }
+  ],
+  "changed": true,
+  "warnings": [],
+  "built_in_rules_used": [
+    "remove_internal_route_arrow"
+  ],
+  "production_rules_used": []
+}

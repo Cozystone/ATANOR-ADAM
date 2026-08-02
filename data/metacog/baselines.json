@@ -1,0 +1,118 @@
+{
+"version": 1,
+"component": "metacog.baselines",
+"spans": {
+"base_brain.answer_with_base_brain": {
+"n": 7591,
+"mean": 259.3668508760372,
+"m2": 10504468296.12911,
+"ok_n": 6272,
+"last_ms": 0.352,
+"updated": 1785690891.05
+},
+"deliberator.step.mechanism": {
+"n": 1702,
+"mean": 0.045146886016451275,
+"m2": 2.251165278495883,
+"ok_n": 1692,
+"last_ms": 0.109,
+"updated": 1785566477.06
+},
+"deliberator.step.relational": {
+"n": 2314,
+"mean": 2.182918755401907,
+"m2": 274021.2949087252,
+"ok_n": 1494,
+"last_ms": 0.155,
+"updated": 1785566477.28
+},
+"deliberator.step.arithmetic": {
+"n": 1134,
+"mean": 0.0667072310405643,
+"m2": 0.834846800705467,
+"ok_n": 1124,
+"last_ms": 0.052,
+"updated": 1785566476.09
+},
+"deliberator.deliberation": {
+"n": 1083,
+"mean": 190.23140350877185,
+"m2": 5691446.859414675,
+"ok_n": 653,
+"last_ms": 153.176,
+"updated": 1785566477.35
+},
+"deliberator.step.belief": {
+"n": 162,
+"mean": 3.23653086419753,
+"m2": 6298.457972345682,
+"ok_n": 152,
+"last_ms": 0.262,
+"updated": 1785566477.2
+},
+"deliberator.step.predicate": {
+"n": 50,
+"mean": 83.7278,
+"m2": 517899.9177360001,
+"ok_n": 40,
+"last_ms": 279.146,
+"updated": 1784686168.7
+},
+"repo_deliberation.step.file_scan": {
+"n": 6,
+"mean": 0.0,
+"m2": 0.0,
+"ok_n": 6,
+"last_ms": 0.0,
+"updated": 1784701044.21
+},
+"repo_deliberation.step.callgraph": {
+"n": 6,
+"mean": 0.0,
+"m2": 0.0,
+"ok_n": 6,
+"last_ms": 0.0,
+"updated": 1784701045.17
+},
+"repo_deliberation.step.function_target": {
+"n": 6,
+"mean": 0.0,
+"m2": 0.0,
+"ok_n": 6,
+"last_ms": 0.0,
+"updated": 1784701045.2
+},
+"repo_deliberation.localization": {
+"n": 6,
+"mean": 1380.4959999999999,
+"m2": 1238126.2714379998,
+"ok_n": 6,
+"last_ms": 1484.409,
+"updated": 1784701045.21
+},
+"repo_deliberation.step.test_proximity": {
+"n": 5,
+"mean": 0.0,
+"m2": 0.0,
+"ok_n": 5,
+"last_ms": 0.0,
+"updated": 1784701044.96
+},
+"repo_pipeline.verify_candidate": {
+"n": 223,
+"mean": 1308.0239192825097,
+"m2": 37524300.5391905,
+"ok_n": 1,
+"last_ms": 0.006,
+"updated": 1785191756.5
+},
+"repo_pipeline.instance": {
+"n": 1,
+"mean": 681867.645,
+"m2": 0.0,
+"ok_n": 1,
+"last_ms": 681867.645,
+"updated": 1784701725.52
+}
+}
+}

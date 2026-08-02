@@ -1,0 +1,290 @@
+{
+  "pack_id": "general_surface_v0",
+  "version": "0.1.2",
+  "created_at": "2026-08-02T17:14:51Z",
+  "constructions": [
+    {
+      "construction_id": "direct_definition_ko",
+      "language": "ko",
+      "function": "definition",
+      "abstract_shape": "X는 Y를 하는 개념입니다.",
+      "allowed_discourse_moves": [
+        "direct_answer",
+        "simple_explanation"
+      ],
+      "tone": "clear",
+      "audience_level": "beginner",
+      "slot_types": [
+        "concept",
+        "category",
+        "function"
+      ],
+      "prior_weight": 0.86,
+      "avoid_repetition_group": "definition"
+    },
+    {
+      "construction_id": "beginner_analogy_ko",
+      "language": "ko",
+      "function": "analogy",
+      "abstract_shape": "쉽게 보면 X는 Y에 가깝습니다.",
+      "allowed_discourse_moves": [
+        "beginner_analogy",
+        "example_bridge"
+      ],
+      "tone": "friendly",
+      "audience_level": "beginner",
+      "slot_types": [
+        "concept",
+        "analogy"
+      ],
+      "prior_weight": 0.78,
+      "avoid_repetition_group": "analogy"
+    },
+    {
+      "construction_id": "contrast_explanation_ko",
+      "language": "ko",
+      "function": "comparison",
+      "abstract_shape": "A는 ..., B는 ...에 가깝습니다.",
+      "allowed_discourse_moves": [
+        "contrast_frame"
+      ],
+      "tone": "clear",
+      "audience_level": "intermediate",
+      "slot_types": [
+        "left",
+        "right",
+        "difference"
+      ],
+      "prior_weight": 0.82,
+      "avoid_repetition_group": "contrast"
+    },
+    {
+      "construction_id": "cause_effect_ko",
+      "language": "ko",
+      "function": "cause_effect",
+      "abstract_shape": "A 때문에 B가 가능해집니다.",
+      "allowed_discourse_moves": [
+        "simple_explanation"
+      ],
+      "tone": "clear",
+      "audience_level": "intermediate",
+      "slot_types": [
+        "cause",
+        "effect"
+      ],
+      "prior_weight": 0.74,
+      "avoid_repetition_group": "causal"
+    },
+    {
+      "construction_id": "step_by_step_ko",
+      "language": "ko",
+      "function": "process",
+      "abstract_shape": "먼저 ..., 다음으로 ..., 마지막으로 ...",
+      "allowed_discourse_moves": [
+        "step_by_step"
+      ],
+      "tone": "precise",
+      "audience_level": "beginner",
+      "slot_types": [
+        "steps"
+      ],
+      "prior_weight": 0.68,
+      "avoid_repetition_group": "process"
+    },
+    {
+      "construction_id": "caveat_soft_ko",
+      "language": "ko",
+      "function": "caveat",
+      "abstract_shape": "다만 근거가 약한 부분은 조심해서 말해야 합니다.",
+      "allowed_discourse_moves": [
+        "caveat_transition"
+      ],
+      "tone": "careful",
+      "audience_level": "intermediate",
+      "slot_types": [
+        "caveat"
+      ],
+      "prior_weight": 0.72,
+      "avoid_repetition_group": "caveat"
+    },
+    {
+      "construction_id": "concise_summary_ko",
+      "language": "ko",
+      "function": "summary",
+      "abstract_shape": "정리하면 핵심은 ...입니다.",
+      "allowed_discourse_moves": [
+        "concise_summary"
+      ],
+      "tone": "compact",
+      "audience_level": "beginner",
+      "slot_types": [
+        "summary"
+      ],
+      "prior_weight": 0.76,
+      "avoid_repetition_group": "summary"
+    },
+    {
+      "construction_id": "expert_explanation_ko",
+      "language": "ko",
+      "function": "expert_detail",
+      "abstract_shape": "기술적으로는 A가 B와 C를 조율하는 구조입니다.",
+      "allowed_discourse_moves": [
+        "expert_detail"
+      ],
+      "tone": "technical",
+      "audience_level": "expert",
+      "slot_types": [
+        "mechanism",
+        "constraints"
+      ],
+      "prior_weight": 0.66,
+      "avoid_repetition_group": "expert"
+    },
+    {
+      "construction_id": "direct_definition_en",
+      "language": "en",
+      "function": "definition",
+      "abstract_shape": "X is a system that does Y.",
+      "allowed_discourse_moves": [
+        "direct_answer",
+        "simple_explanation"
+      ],
+      "tone": "clear",
+      "audience_level": "beginner",
+      "slot_types": [
+        "concept",
+        "category",
+        "function"
+      ],
+      "prior_weight": 0.86,
+      "avoid_repetition_group": "definition"
+    },
+    {
+      "construction_id": "beginner_analogy_en",
+      "language": "en",
+      "function": "analogy",
+      "abstract_shape": "In simple terms, X works like Y.",
+      "allowed_discourse_moves": [
+        "beginner_analogy",
+        "example_bridge"
+      ],
+      "tone": "friendly",
+      "audience_level": "beginner",
+      "slot_types": [
+        "concept",
+        "analogy"
+      ],
+      "prior_weight": 0.78,
+      "avoid_repetition_group": "analogy"
+    },
+    {
+      "construction_id": "contrast_explanation_en",
+      "language": "en",
+      "function": "comparison",
+      "abstract_shape": "A focuses on ..., while B focuses on ....",
+      "allowed_discourse_moves": [
+        "contrast_frame"
+      ],
+      "tone": "clear",
+      "audience_level": "intermediate",
+      "slot_types": [
+        "left",
+        "right",
+        "difference"
+      ],
+      "prior_weight": 0.82,
+      "avoid_repetition_group": "contrast"
+    },
+    {
+      "construction_id": "cause_effect_en",
+      "language": "en",
+      "function": "cause_effect",
+      "abstract_shape": "Because A is true, B becomes possible.",
+      "allowed_discourse_moves": [
+        "simple_explanation"
+      ],
+      "tone": "clear",
+      "audience_level": "intermediate",
+      "slot_types": [
+        "cause",
+        "effect"
+      ],
+      "prior_weight": 0.74,
+      "avoid_repetition_group": "causal"
+    },
+    {
+      "construction_id": "step_by_step_en",
+      "language": "en",
+      "function": "process",
+      "abstract_shape": "First ..., then ..., finally ....",
+      "allowed_discourse_moves": [
+        "step_by_step"
+      ],
+      "tone": "precise",
+      "audience_level": "beginner",
+      "slot_types": [
+        "steps"
+      ],
+      "prior_weight": 0.68,
+      "avoid_repetition_group": "process"
+    },
+    {
+      "construction_id": "caveat_soft_en",
+      "language": "en",
+      "function": "caveat",
+      "abstract_shape": "One caveat is that unsupported claims should be qualified.",
+      "allowed_discourse_moves": [
+        "caveat_transition"
+      ],
+      "tone": "careful",
+      "audience_level": "intermediate",
+      "slot_types": [
+        "caveat"
+      ],
+      "prior_weight": 0.72,
+      "avoid_repetition_group": "caveat"
+    },
+    {
+      "construction_id": "concise_summary_en",
+      "language": "en",
+      "function": "summary",
+      "abstract_shape": "In short, the key point is ....",
+      "allowed_discourse_moves": [
+        "concise_summary"
+      ],
+      "tone": "compact",
+      "audience_level": "beginner",
+      "slot_types": [
+        "summary"
+      ],
+      "prior_weight": 0.76,
+      "avoid_repetition_group": "summary"
+    },
+    {
+      "construction_id": "expert_explanation_en",
+      "language": "en",
+      "function": "expert_detail",
+      "abstract_shape": "Technically, A coordinates B under constraints C.",
+      "allowed_discourse_moves": [
+        "expert_detail"
+      ],
+      "tone": "technical",
+      "audience_level": "expert",
+      "slot_types": [
+        "mechanism",
+        "constraints"
+      ],
+      "prior_weight": 0.66,
+      "avoid_repetition_group": "expert"
+    }
+  ],
+  "notes": [
+    "Construction entries are candidates for selection and composition.",
+    "They are not fixed final answer templates."
+  ],
+  "honesty": {
+    "external_llm_used": false,
+    "trained_decoder_used": false,
+    "rigid_if_intent_return_template": false
+  }
+}

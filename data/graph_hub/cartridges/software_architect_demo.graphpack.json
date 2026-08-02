@@ -1,0 +1,134 @@
+{
+  "author": {
+    "id": "atanor",
+    "name": "ATANOR",
+    "verified": true
+  },
+  "cartridge_id": "software_architect_demo",
+  "category": "software",
+  "contents": {
+    "evaluation_prompts": [],
+    "reasoning_patterns": [
+      {
+        "id": "risk_tradeoff_mitigation",
+        "name": "Risk-tradeoff-mitigation"
+      }
+    ],
+    "repair_rules": [],
+    "seed_extensions": [],
+    "semantic_graph": {
+      "edges": [
+        {
+          "id": "sw:api-requires-test",
+          "relation": "requires",
+          "source": "sw:api",
+          "target": "sw:test",
+          "weight": 0.72
+        },
+        {
+          "id": "sw:test-supports-deployment",
+          "relation": "supports",
+          "source": "sw:test",
+          "target": "sw:deployment",
+          "weight": 0.72
+        }
+      ],
+      "nodes": [
+        {
+          "id": "sw:api",
+          "label": "API",
+          "source_scope": "cartridge",
+          "trust": 0.72
+        },
+        {
+          "id": "sw:test",
+          "label": "Testing",
+          "source_scope": "cartridge",
+          "trust": 0.72
+        },
+        {
+          "id": "sw:deployment",
+          "label": "Deployment",
+          "source_scope": "cartridge",
+          "trust": 0.72
+        }
+      ]
+    },
+    "surface_graph": {
+      "constructions": [
+        {
+          "id": "tradeoff_frame",
+          "language": "en",
+          "pattern_family": "architecture_tradeoff"
+        }
+      ],
+      "discourse_moves": [
+        {
+          "function": "warning",
+          "id": "risk_then_mitigation"
+        }
+      ],
+      "lemma_choices": [],
+      "style_profiles": [
+        {
+          "id": "senior_engineer",
+          "tone": "precise"
+        }
+      ]
+    }
+  },
+  "description": "A practical software architecture cartridge for technical planning and review.",
+  "license": {
+    "offline_allowed": true,
+    "redistribution_allowed": false,
+    "terms_url": null,
+    "type": "free"
+  },
+  "metadata": {
+    "checksum": "da2e773508da691190ddaecef2532791096a1e8bd538a2455ea05c9310f1fcbc",
+    "created_at": "2026-07-01T04:47:43Z",
+    "language": [
+      "ko",
+      "en"
+    ],
+    "size_bytes": 2332,
+    "source": "manual_sample",
+    "tags": [
+      "software",
+      "architecture",
+      "testing"
+    ],
+    "updated_at": "2026-07-01T04:47:43Z"
+  },
+  "name": "Software Architect Demo",
+  "permissions": {
+    "attach_to_working_memory": true,
+    "export_allowed": false,
+    "read_local_brain": false,
+    "use_cloud_context": true,
+    "write_local_brain": false
+  },
+  "pricing": {
+    "billing_period": "none",
+    "currency": "none",
+    "model": "free",
+    "price": null,
+    "trial_days": null
+  },
+  "provenance": {
+    "exported_from_run_id": null,
+    "old_mirror_snapshot_used": false,
+    "proof_store_only": true,
+    "source_paths": [],
+    "source_type": "manual_sample"
+  },
+  "safety": {
+    "default_read_only": true,
+    "pii_safe": true,
+    "requires_user_approval_for_local_write": true,
+    "risk_level": "low",
+    "trusted": true
+  },
+  "subtitle": "API, backend, frontend, deployment, testing, and tradeoff frames.",
+  "version": "0.1.0"
+}

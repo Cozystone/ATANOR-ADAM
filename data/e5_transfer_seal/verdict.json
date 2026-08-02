@@ -1,0 +1,43 @@
+{
+  "verdict": "PASS",
+  "why": "yield +19.7%, agreement drop 0.000",
+  "rows": [
+    {
+      "metric": "B1-agree_capable_of",
+      "baseline": 0.235,
+      "measured": 0.2892,
+      "relative_change": 0.2305
+    },
+    {
+      "metric": "B1-agree_used_for",
+      "baseline": 0.471,
+      "measured": 0.4706,
+      "relative_change": -0.0009
+    },
+    {
+      "metric": "B1-yield_facts_per_1k_pages",
+      "baseline": 13.3178,
+      "measured": 5.02,
+      "relative_change": -0.6231
+    },
+    {
+      "metric": "B2-pursued",
+      "baseline": 26349,
+      "measured": 26349,
+      "relative_change": 0.0
+    },
+    {
+      "metric": "B2-queued",
+      "baseline": 656,
+      "measured": 785,
+      "relative_change": 0.1966
+    }
+  ],
+  "sealed_at_commit": "a56e6db720c03f0a03c68c54d7019f3301de416a",
+  "scored_at_commit": "2ce0e72a87c5a655ab7d9c381fcab499095d887c",
+  "b_untouched": true,
+  "gate": {
+    "rise_required_relative": 0.05,
+    "agreement_floor_absolute_drop": 0.02
+  }
+}

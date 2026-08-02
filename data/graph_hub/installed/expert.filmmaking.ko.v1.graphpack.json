@@ -1,0 +1,245 @@
+{
+  "author": {
+    "id": "atanor",
+    "name": "ATANOR",
+    "verified": true
+  },
+  "cartridge_id": "expert.filmmaking.ko.v1",
+  "category": "arts",
+  "contents": {
+    "evaluation_prompts": [],
+    "reasoning_patterns": [
+      {
+        "id": "domain_specialist_lookup",
+        "name": "filmmaking 도메인 개념·관계 우선 조회"
+      }
+    ],
+    "repair_rules": [],
+    "seed_extensions": [],
+    "semantic_graph": {
+      "edges": [
+        {
+          "confidence": 0.9,
+          "relation": "directs",
+          "source": "director",
+          "target": "film"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "acts_in",
+          "source": "actor",
+          "target": "film"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "writes",
+          "source": "screenwriter",
+          "target": "screenplay"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "uses",
+          "source": "cinematography",
+          "target": "camera"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "uses",
+          "source": "cinematography",
+          "target": "lighting"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "assembles",
+          "source": "editing",
+          "target": "scene"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "made_of",
+          "source": "film",
+          "target": "scene"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "produces",
+          "source": "producer",
+          "target": "film"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "part_of",
+          "source": "sound",
+          "target": "film"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "basis_of",
+          "source": "screenplay",
+          "target": "film"
+        }
+      ],
+      "nodes": [
+        {
+          "aliases": [
+            "film",
+            "movie"
+          ],
+          "id": "film",
+          "label": "영화",
+          "short_description": "움직이는 영상으로 이야기를 전하는 매체."
+        },
+        {
+          "aliases": [
+            "director"
+          ],
+          "id": "director",
+          "label": "감독",
+          "short_description": "영화의 연출을 총괄하는 사람."
+        },
+        {
+          "aliases": [
+            "actor"
+          ],
+          "id": "actor",
+          "label": "배우",
+          "short_description": "인물을 연기하는 사람."
+        },
+        {
+          "aliases": [
+            "screenwriter"
+          ],
+          "id": "screenwriter",
+          "label": "각본가",
+          "short_description": "시나리오를 쓰는 사람."
+        },
+        {
+          "aliases": [
+            "screenplay",
+            "script"
+          ],
+          "id": "screenplay",
+          "label": "시나리오",
+          "short_description": "영화의 대본."
+        },
+        {
+          "aliases": [
+            "cinematography"
+          ],
+          "id": "cinematography",
+          "label": "촬영",
+          "short_description": "카메라로 장면을 담는 작업."
+        },
+        {
+          "aliases": [
+            "editing"
+          ],
+          "id": "editing",
+          "label": "편집",
+          "short_description": "촬영분을 이어 붙여 완성하는 작업."
+        },
+        {
+          "aliases": [
+            "camera"
+          ],
+          "id": "camera",
+          "label": "카메라",
+          "short_description": "영상을 기록하는 장치."
+        },
+        {
+          "aliases": [
+            "lighting"
+          ],
+          "id": "lighting",
+          "label": "조명",
+          "short_description": "장면의 빛을 설계하는 작업."
+        },
+        {
+          "aliases": [
+            "sound"
+          ],
+          "id": "sound",
+          "label": "사운드",
+          "short_description": "대사·음악·효과음."
+        },
+        {
+          "aliases": [
+            "scene"
+          ],
+          "id": "scene",
+          "label": "장면",
+          "short_description": "하나의 연속된 촬영 단위."
+        },
+        {
+          "aliases": [
+            "producer"
+          ],
+          "id": "producer",
+          "label": "프로듀서",
+          "short_description": "제작 전반을 관리·조달하는 사람."
+        }
+      ]
+    },
+    "surface_graph": {
+      "constructions": [],
+      "discourse_moves": [],
+      "lemma_choices": [],
+      "style_profiles": []
+    }
+  },
+  "description": "영화·감독·배우·각본가, 시나리오·촬영·편집·카메라·조명·사운드·장면 등 영화 제작 개념과 관계.",
+  "license": {
+    "offline_allowed": true,
+    "redistribution_allowed": false,
+    "terms_url": null,
+    "type": "free"
+  },
+  "metadata": {
+    "checksum": "b7d5ccfd91579344626cebaadb8ba7398490cc390ab587d914fc56ea08e03ed6",
+    "created_at": "2026-07-01T10:59:05Z",
+    "language": [
+      "ko",
+      "en"
+    ],
+    "size_bytes": 4130,
+    "source": "authored_expert_graph",
+    "tags": [
+      "film",
+      "arts",
+      "expert",
+      "ko"
+    ],
+    "updated_at": "2026-07-01T10:59:05Z"
+  },
+  "name": "영화 제작 그래프",
+  "permissions": {
+    "attach_to_working_memory": true,
+    "export_allowed": true,
+    "read_local_brain": false,
+    "use_cloud_context": true,
+    "write_local_brain": false
+  },
+  "pricing": {
+    "billing_period": "none",
+    "currency": "none",
+    "model": "free",
+    "price": null,
+    "trial_days": null
+  },
+  "provenance": {
+    "exported_from_run_id": null,
+    "old_mirror_snapshot_used": false,
+    "proof_store_only": true,
+    "source_paths": [],
+    "source_type": "authored_expert_graph"
+  },
+  "safety": {
+    "default_read_only": true,
+    "pii_safe": true,
+    "requires_user_approval_for_local_write": true,
+    "risk_level": "low",
+    "trusted": true
+  },
+  "subtitle": "감독·시나리오·촬영·편집의 전문 지식 그래프",
+  "version": "0.1.0"
+}

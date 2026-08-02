@@ -1,0 +1,14 @@
+{
+  "genome": {
+    "window": 2,
+    "decay": 0.9,
+    "coherence": 0.3524,
+    "rep_penalty": 0.9245,
+    "top_k": 16,
+    "temp": 8.7558
+  },
+  "fitness": 0.6783,
+  "mean_quality": 0.6503,
+  "generation": 6,
+  "ts": 1783904994.1340961
+}

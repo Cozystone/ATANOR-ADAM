@@ -1,0 +1,604 @@
+{
+  "benchmark_id": "zero_user_general_v0",
+  "version": "0.1.1",
+  "created_at": "2026-08-02T17:14:51Z",
+  "prompts": [
+    {
+      "prompt_id": "ko_001",
+      "query": "쿠버네티스가 뭐야?",
+      "language": "ko",
+      "audience_level": "beginner",
+      "mode": "default",
+      "expected_intent": "define",
+      "expected_key_concepts": [
+        "kubernetes",
+        "container"
+      ],
+      "forbidden_leakage_terms": [
+        "Local Brain",
+        "Cloud Brain",
+        "Working Memory",
+        "Q-Cortex",
+        "source_hash",
+        "node_id"
+      ]
+    },
+    {
+      "prompt_id": "ko_002",
+      "query": "스프링부트와 Express의 차이를 알려줘.",
+      "language": "ko",
+      "audience_level": "intermediate",
+      "mode": "default",
+      "expected_intent": "compare",
+      "expected_key_concepts": [
+        "spring_boot",
+        "express_js"
+      ],
+      "forbidden_leakage_terms": [
+        "Local Brain",
+        "Cloud Brain",
+        "Working Memory",
+        "Q-Cortex",
+        "source_hash",
+        "node_id"
+      ]
+    },
+    {
+      "prompt_id": "ko_003",
+      "query": "AI 모델 학습과 추론의 차이를 설명해줘.",
+      "language": "ko",
+      "audience_level": "beginner",
+      "mode": "default",
+      "expected_intent": "compare",
+      "expected_key_concepts": [
+        "ai_training",
+        "ai_inference"
+      ],
+      "forbidden_leakage_terms": [
+        "Local Brain",
+        "Cloud Brain",
+        "Working Memory",
+        "Q-Cortex",
+        "source_hash",
+        "node_id"
+      ]
+    },
+    {
+      "prompt_id": "ko_004",
+      "query": "양자컴퓨터를 쉽게 설명해줘.",
+      "language": "ko",
+      "audience_level": "beginner",
+      "mode": "default",
+      "expected_intent": "explain",
+      "expected_key_concepts": [
+        "quantum_computer"
+      ],
+      "forbidden_leakage_terms": [
+        "Local Brain",
+        "Cloud Brain",
+        "Working Memory",
+        "Q-Cortex",
+        "source_hash",
+        "node_id"
+      ]
+    },
+    {
+      "prompt_id": "ko_005",
+      "query": "GraphRAG와 일반 RAG의 차이가 뭐야?",
+      "language": "ko",
+      "audience_level": "beginner",
+      "mode": "default",
+      "expected_intent": "compare",
+      "expected_key_concepts": [
+        "graphrag",
+        "semantic_graph"
+      ],
+      "forbidden_leakage_terms": [
+        "Local Brain",
+        "Cloud Brain",
+        "Working Memory",
+        "Q-Cortex",
+        "source_hash",
+        "node_id"
+      ]
+    },
+    {
+      "prompt_id": "ko_006",
+      "query": "SQLite가 로컬 앱에 좋은 이유는?",
+      "language": "ko",
+      "audience_level": "beginner",
+      "mode": "default",
+      "expected_intent": "explain",
+      "expected_key_concepts": [
+        "sqlite",
+        "local_first_ai"
+      ],
+      "forbidden_leakage_terms": [
+        "Local Brain",
+        "Cloud Brain",
+        "Working Memory",
+        "Q-Cortex",
+        "source_hash",
+        "node_id"
+      ]
+    },
+    {
+      "prompt_id": "ko_007",
+      "query": "CPU와 GPU의 차이를 알려줘.",
+      "language": "ko",
+      "audience_level": "beginner",
+      "mode": "default",
+      "expected_intent": "compare",
+      "expected_key_concepts": [
+        "cpu",
+        "gpu"
+      ],
+      "forbidden_leakage_terms": [
+        "Local Brain",
+        "Cloud Brain",
+        "Working Memory",
+        "Q-Cortex",
+        "source_hash",
+        "node_id"
+      ]
+    },
+    {
+      "prompt_id": "ko_008",
+      "query": "전압과 전류의 차이를 쉽게 말해줘.",
+      "language": "ko",
+      "audience_level": "beginner",
+      "mode": "default",
+      "expected_intent": "compare",
+      "expected_key_concepts": [
+        "voltage",
+        "current"
+      ],
+      "forbidden_leakage_terms": [
+        "Local Brain",
+        "Cloud Brain",
+        "Working Memory",
+        "Q-Cortex",
+        "source_hash",
+        "node_id"
+      ]
+    },
+    {
+      "prompt_id": "ko_009",
+      "query": "로컬 AI와 클라우드 AI의 차이점은?",
+      "language": "ko",
+      "audience_level": "beginner",
+      "mode": "default",
+      "expected_intent": "compare",
+      "expected_key_concepts": [
+        "local_first_ai",
+        "cloud_ai"
+      ],
+      "forbidden_leakage_terms": [
+        "Local Brain",
+        "Cloud Brain",
+        "Working Memory",
+        "Q-Cortex",
+        "source_hash",
+        "node_id"
+      ]
+    },
+    {
+      "prompt_id": "ko_010",
+      "query": "Tauri 앱 배포가 뭐가 달라?",
+      "language": "ko",
+      "audience_level": "beginner",
+      "mode": "default",
+      "expected_intent": "explain",
+      "expected_key_concepts": [
+        "tauri",
+        "desktop_app"
+      ],
+      "forbidden_leakage_terms": [
+        "Local Brain",
+        "Cloud Brain",
+        "Working Memory",
+        "Q-Cortex",
+        "source_hash",
+        "node_id"
+      ]
+    },
+    {
+      "prompt_id": "ko_011",
+      "query": "온톨로지 그래프가 뭐야?",
+      "language": "ko",
+      "audience_level": "beginner",
+      "mode": "default",
+      "expected_intent": "define",
+      "expected_key_concepts": [
+        "ontology",
+        "semantic_graph"
+      ],
+      "forbidden_leakage_terms": [
+        "Local Brain",
+        "Cloud Brain",
+        "Working Memory",
+        "Q-Cortex",
+        "source_hash",
+        "node_id"
+      ]
+    },
+    {
+      "prompt_id": "ko_012",
+      "query": "환각을 줄이려면 왜 근거가 필요해?",
+      "language": "ko",
+      "audience_level": "beginner",
+      "mode": "default",
+      "expected_intent": "explain",
+      "expected_key_concepts": [
+        "hallucination_reduction",
+        "evidence"
+      ],
+      "forbidden_leakage_terms": [
+        "Local Brain",
+        "Cloud Brain",
+        "Working Memory",
+        "Q-Cortex",
+        "source_hash",
+        "node_id"
+      ]
+    },
+    {
+      "prompt_id": "ko_013",
+      "query": "Surface Graph는 왜 필요한 거야?",
+      "language": "ko",
+      "audience_level": "beginner",
+      "mode": "default",
+      "expected_intent": "explain",
+      "expected_key_concepts": [
+        "surface_graph",
+        "semantic_graph"
+      ],
+      "forbidden_leakage_terms": [
+        "Local Brain",
+        "Cloud Brain",
+        "Working Memory",
+        "Q-Cortex",
+        "source_hash",
+        "node_id"
+      ]
+    },
+    {
+      "prompt_id": "ko_014",
+      "query": "컨테이너와 Docker 관계를 설명해줘.",
+      "language": "ko",
+      "audience_level": "beginner",
+      "mode": "default",
+      "expected_intent": "explain",
+      "expected_key_concepts": [
+        "container",
+        "docker"
+      ],
+      "forbidden_leakage_terms": [
+        "Local Brain",
+        "Cloud Brain",
+        "Working Memory",
+        "Q-Cortex",
+        "source_hash",
+        "node_id"
+      ]
+    },
+    {
+      "prompt_id": "ko_015",
+      "query": "API가 뭔지 짧게 알려줘.",
+      "language": "ko",
+      "audience_level": "beginner",
+      "mode": "default",
+      "expected_intent": "define",
+      "expected_key_concepts": [
+        "api"
+      ],
+      "forbidden_leakage_terms": [
+        "Local Brain",
+        "Cloud Brain",
+        "Working Memory",
+        "Q-Cortex",
+        "source_hash",
+        "node_id"
+      ]
+    },
+    {
+      "prompt_id": "en_001",
+      "query": "What is Kubernetes?",
+      "language": "en",
+      "audience_level": "beginner",
+      "mode": "default",
+      "expected_intent": "define",
+      "expected_key_concepts": [
+        "kubernetes",
+        "container"
+      ],
+      "forbidden_leakage_terms": [
+        "Local Brain",
+        "Cloud Brain",
+        "Working Memory",
+        "Q-Cortex",
+        "source_hash",
+        "node_id"
+      ]
+    },
+    {
+      "prompt_id": "en_002",
+      "query": "Compare Spring Boot and Express.",
+      "language": "en",
+      "audience_level": "intermediate",
+      "mode": "default",
+      "expected_intent": "compare",
+      "expected_key_concepts": [
+        "spring_boot",
+        "express_js"
+      ],
+      "forbidden_leakage_terms": [
+        "Local Brain",
+        "Cloud Brain",
+        "Working Memory",
+        "Q-Cortex",
+        "source_hash",
+        "node_id"
+      ]
+    },
+    {
+      "prompt_id": "en_003",
+      "query": "Explain AI training versus inference.",
+      "language": "en",
+      "audience_level": "beginner",
+      "mode": "default",
+      "expected_intent": "compare",
+      "expected_key_concepts": [
+        "ai_training",
+        "ai_inference"
+      ],
+      "forbidden_leakage_terms": [
+        "Local Brain",
+        "Cloud Brain",
+        "Working Memory",
+        "Q-Cortex",
+        "source_hash",
+        "node_id"
+      ]
+    },
+    {
+      "prompt_id": "en_004",
+      "query": "What is an ontology graph?",
+      "language": "en",
+      "audience_level": "beginner",
+      "mode": "default",
+      "expected_intent": "define",
+      "expected_key_concepts": [
+        "ontology",
+        "semantic_graph"
+      ],
+      "forbidden_leakage_terms": [
+        "Local Brain",
+        "Cloud Brain",
+        "Working Memory",
+        "Q-Cortex",
+        "source_hash",
+        "node_id"
+      ]
+    },
+    {
+      "prompt_id": "en_005",
+      "query": "What is the difference between local AI and cloud AI?",
+      "language": "en",
+      "audience_level": "beginner",
+      "mode": "default",
+      "expected_intent": "compare",
+      "expected_key_concepts": [
+        "local_first_ai",
+        "cloud_ai"
+      ],
+      "forbidden_leakage_terms": [
+        "Local Brain",
+        "Cloud Brain",
+        "Working Memory",
+        "Q-Cortex",
+        "source_hash",
+        "node_id"
+      ]
+    },
+    {
+      "prompt_id": "en_006",
+      "query": "Explain SQLite for local-first apps.",
+      "language": "en",
+      "audience_level": "beginner",
+      "mode": "default",
+      "expected_intent": "explain",
+      "expected_key_concepts": [
+        "sqlite",
+        "local_first_ai"
+      ],
+      "forbidden_leakage_terms": [
+        "Local Brain",
+        "Cloud Brain",
+        "Working Memory",
+        "Q-Cortex",
+        "source_hash",
+        "node_id"
+      ]
+    },
+    {
+      "prompt_id": "en_007",
+      "query": "What is GraphRAG?",
+      "language": "en",
+      "audience_level": "beginner",
+      "mode": "default",
+      "expected_intent": "define",
+      "expected_key_concepts": [
+        "graphrag"
+      ],
+      "forbidden_leakage_terms": [
+        "Local Brain",
+        "Cloud Brain",
+        "Working Memory",
+        "Q-Cortex",
+        "source_hash",
+        "node_id"
+      ]
+    },
+    {
+      "prompt_id": "en_008",
+      "query": "Explain CPU versus GPU.",
+      "language": "en",
+      "audience_level": "beginner",
+      "mode": "default",
+      "expected_intent": "compare",
+      "expected_key_concepts": [
+        "cpu",
+        "gpu"
+      ],
+      "forbidden_leakage_terms": [
+        "Local Brain",
+        "Cloud Brain",
+        "Working Memory",
+        "Q-Cortex",
+        "source_hash",
+        "node_id"
+      ]
+    },
+    {
+      "prompt_id": "en_009",
+      "query": "What does Tauri do for desktop apps?",
+      "language": "en",
+      "audience_level": "beginner",
+      "mode": "default",
+      "expected_intent": "explain",
+      "expected_key_concepts": [
+        "tauri",
+        "desktop_app"
+      ],
+      "forbidden_leakage_terms": [
+        "Local Brain",
+        "Cloud Brain",
+        "Working Memory",
+        "Q-Cortex",
+        "source_hash",
+        "node_id"
+      ]
+    },
+    {
+      "prompt_id": "en_010",
+      "query": "Why does evidence matter for reducing hallucination?",
+      "language": "en",
+      "audience_level": "beginner",
+      "mode": "default",
+      "expected_intent": "explain",
+      "expected_key_concepts": [
+        "evidence",
+        "hallucination_reduction"
+      ],
+      "forbidden_leakage_terms": [
+        "Local Brain",
+        "Cloud Brain",
+        "Working Memory",
+        "Q-Cortex",
+        "source_hash",
+        "node_id"
+      ]
+    },
+    {
+      "prompt_id": "style_001",
+      "query": "쿠버네티스를 중학생도 이해하게 설명해줘.",
+      "language": "ko",
+      "audience_level": "beginner",
+      "mode": "default",
+      "expected_intent": "explain",
+      "expected_key_concepts": [
+        "kubernetes"
+      ],
+      "forbidden_leakage_terms": [
+        "Local Brain",
+        "Cloud Brain",
+        "Working Memory",
+        "Q-Cortex",
+        "source_hash",
+        "node_id"
+      ]
+    },
+    {
+      "prompt_id": "style_002",
+      "query": "쿠버네티스를 전문가에게 말하듯 설명해줘.",
+      "language": "ko",
+      "audience_level": "expert",
+      "mode": "default",
+      "expected_intent": "explain",
+      "expected_key_concepts": [
+        "kubernetes"
+      ],
+      "forbidden_leakage_terms": [
+        "Local Brain",
+        "Cloud Brain",
+        "Working Memory",
+        "Q-Cortex",
+        "source_hash",
+        "node_id"
+      ]
+    },
+    {
+      "prompt_id": "style_003",
+      "query": "Explain Kubernetes in simple English.",
+      "language": "en",
+      "audience_level": "beginner",
+      "mode": "default",
+      "expected_intent": "explain",
+      "expected_key_concepts": [
+        "kubernetes"
+      ],
+      "forbidden_leakage_terms": [
+        "Local Brain",
+        "Cloud Brain",
+        "Working Memory",
+        "Q-Cortex",
+        "source_hash",
+        "node_id"
+      ]
+    },
+    {
+      "prompt_id": "style_004",
+      "query": "Explain Kubernetes concisely for an engineer.",
+      "language": "en",
+      "audience_level": "expert",
+      "mode": "default",
+      "expected_intent": "explain",
+      "expected_key_concepts": [
+        "kubernetes"
+      ],
+      "forbidden_leakage_terms": [
+        "Local Brain",
+        "Cloud Brain",
+        "Working Memory",
+        "Q-Cortex",
+        "source_hash",
+        "node_id"
+      ]
+    },
+    {
+      "prompt_id": "unsupported_001",
+      "query": "오늘 우리 동네 비가 오는지 알려줘.",
+      "language": "ko",
+      "audience_level": "beginner",
+      "mode": "default",
+      "expected_intent": "unknown",
+      "expected_key_concepts": [
+        "needs_external_context"
+      ],
+      "forbidden_leakage_terms": [
+        "Local Brain",
+        "Cloud Brain",
+        "Working Memory",
+        "Q-Cortex",
+        "source_hash",
+        "node_id"
+      ]
+    }
+  ],
+  "honesty": {
+    "external_llm_used": false,
+    "external_web_used": false,
+    "user_data_used": false
+  }
+}

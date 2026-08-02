@@ -1,0 +1,17 @@
+{
+  "genome": {
+    "run_on": 0.08,
+    "repetition": 0.179,
+    "dup_phrase": 0.1018,
+    "foreign": 0.1235,
+    "dangling": 0.3,
+    "fluency_w": 0.75,
+    "concise_w": 0.2559,
+    "variety_step": 0.04
+  },
+  "fitness": 0.1669,
+  "separation": 0.1821,
+  "balanced_acc": 0.8333,
+  "generation": 8,
+  "ts": 1783865431.5073745
+}

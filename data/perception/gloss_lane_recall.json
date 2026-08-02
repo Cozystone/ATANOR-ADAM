@@ -1,0 +1,69 @@
+{
+  "glosses": 40000,
+  "glosses_with_a_row": 2749,
+  "rows": 5069,
+  "rows_per_1k_glosses": 126.725,
+  "by_predicate": {
+    "capable_of": 3132,
+    "made_of": 465,
+    "used_for": 1224,
+    "has_a": 248
+  },
+  "cue_bearing_glosses": 1889,
+  "cue_recall": 0.8121,
+  "top_missed_cues": [
+    [
+      "used to",
+      38
+    ],
+    [
+      "a device",
+      21
+    ],
+    [
+      "applied to",
+      12
+    ],
+    [
+      "that can",
+      12
+    ],
+    [
+      "made from",
+      9
+    ],
+    [
+      "designed to",
+      7
+    ],
+    [
+      "which can",
+      7
+    ],
+    [
+      "that contains",
+      6
+    ],
+    [
+      "used in",
+      6
+    ],
+    [
+      "for cutting",
+      5
+    ],
+    [
+      "that is used",
+      5
+    ],
+    [
+      "for making",
+      5
+    ]
+  ],
+  "misses_sample": [],
+  "slice": {
+    "offset": 500000,
+    "sample": 40000
+  }
+}

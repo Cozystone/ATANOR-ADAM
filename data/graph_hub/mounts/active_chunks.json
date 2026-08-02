@@ -1,0 +1,12 @@
+{
+  "expert.coffee.ko.v1:cart:expert.coffee.ko.v1:chunk:0000": {
+    "cartridge_id": "expert.coffee.ko.v1",
+    "chunk_id": "cart:expert.coffee.ko.v1:chunk:0000",
+    "cloud_merge": false,
+    "local_write": false,
+    "materialized_edges": 11,
+    "materialized_nodes": 12,
+    "opened_at": "2026-07-26T12:00:57Z",
+    "temporary": true
+  }
+}

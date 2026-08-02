@@ -1,0 +1,1 @@
+{"classes": ["chatter", "command", "compare", "creative", "definition", "false_premise", "greeting", "howto", "identity", "math", "meta_language", "multihop", "purpose", "realtime", "relation", "social", "temporal"], "n_train": 945, "n_holdout": 105}

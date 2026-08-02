@@ -1,0 +1,4 @@
+{"h": "67a12ffe41cd3486", "fragment": "having said that", "act": "contrast", "domains": ["interviewpenguin.com", "lemmy.ml"], "n_domains": 2, "ts": 1785586023}
+{"h": "efca9c852e436a3a", "fragment": "generally speaking", "act": "hedge", "domains": ["interviewpenguin.com", "lemmy.world"], "n_domains": 2, "ts": 1785590168}
+{"h": "ff802e185996e398", "fragment": "i agree with you", "act": "turn-taking", "domains": ["hexbear.net", "lemmy.world"], "n_domains": 2, "ts": 1785591397}
+{"h": "1ed3fd186ac2125b", "fragment": "the problem is that", "act": "contrast", "domains": ["hexbear.net", "lemmy.world"], "n_domains": 2, "ts": 1785591397}

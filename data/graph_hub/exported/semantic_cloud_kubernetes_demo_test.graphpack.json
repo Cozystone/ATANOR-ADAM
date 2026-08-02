@@ -1,0 +1,930 @@
+{
+  "author": {
+    "id": "atanor-semantic-candidate-exporter",
+    "name": "ATANOR semantic candidate exporter",
+    "verified": false
+  },
+  "cartridge_id": "semantic_cloud_kubernetes_demo_test",
+  "category": "general",
+  "contents": {
+    "evaluation_prompts": [],
+    "reasoning_patterns": [
+      {
+        "id": "semantic_candidate_review",
+        "name": "Review semantic candidates before use"
+      }
+    ],
+    "repair_rules": [],
+    "seed_extensions": [],
+    "semantic_graph": {
+      "edges": [],
+      "nodes": [
+        {
+          "aliases": [
+            "AtanorSeedConcept067843",
+            "atanorseedconcept067843"
+          ],
+          "cluster_id": "planet:surface_planning",
+          "concept_id": "scc_004d8ff9eb8884a2",
+          "confidence": 0.66,
+          "id": "scc_004d8ff9eb8884a2",
+          "is_autonomous_growth": false,
+          "is_demo_sample": true,
+          "label": "AtanorSeedConcept067843",
+          "language_labels": {
+            "en": "AtanorSeedConcept067843"
+          },
+          "local_brain_write": false,
+          "metadata": {
+            "cluster_id": "planet:surface_planning",
+            "is_materialization_container": false,
+            "is_semantic_node": true,
+            "onion_layer": "outer",
+            "onion_layer_index": 3,
+            "planetary_domain": "surface_planning",
+            "spherical_layout_version": "spherical_onion_v2",
+            "topology_role": "logical_cloud_node"
+          },
+          "onion_layer": "outer",
+          "planetary_domain": "surface_planning",
+          "proof_store_only": true,
+          "provenance_type": "local_semantic_acceleration_batch",
+          "radius": 6.85,
+          "seen_count": 1,
+          "source_label": "Semantic Cloud proof store",
+          "source_run_id": "semantic-accelerator-067604-405d925771eb",
+          "source_scope": "cloud",
+          "source_text_hash": "99db242e3ff0f625edabc6859186b4cebdc76501bd443bea4aa1f1e97fcbdd22",
+          "spherical_layout_version": "spherical_onion_v2",
+          "trust": 0.56,
+          "x": 2.17958,
+          "y": 6.48495,
+          "z": 0.34251
+        },
+        {
+          "aliases": [
+            "AtanorSeedConcept068531",
+            "atanorseedconcept068531"
+          ],
+          "cluster_id": "planet:surface_planning",
+          "concept_id": "scc_005e2f86b658db27",
+          "confidence": 0.66,
+          "id": "scc_005e2f86b658db27",
+          "is_autonomous_growth": false,
+          "is_demo_sample": true,
+          "label": "AtanorSeedConcept068531",
+          "language_labels": {
+            "en": "AtanorSeedConcept068531"
+          },
+          "local_brain_write": false,
+          "metadata": {
+            "cluster_id": "planet:surface_planning",
+            "is_materialization_container": false,
+            "is_semantic_node": true,
+            "onion_layer": "outer",
+            "onion_layer_index": 3,
+            "planetary_domain": "surface_planning",
+            "spherical_layout_version": "spherical_onion_v2",
+            "topology_role": "logical_cloud_node"
+          },
+          "onion_layer": "outer",
+          "planetary_domain": "surface_planning",
+          "proof_store_only": true,
+          "provenance_type": "local_semantic_acceleration_batch",
+          "radius": 6.85,
+          "seen_count": 1,
+          "source_label": "Semantic Cloud proof store",
+          "source_run_id": "semantic-accelerator-067604-405d925771eb",
+          "source_scope": "cloud",
+          "source_text_hash": "99db242e3ff0f625edabc6859186b4cebdc76501bd443bea4aa1f1e97fcbdd22",
+          "spherical_layout_version": "spherical_onion_v2",
+          "trust": 0.56,
+          "x": -2.75453,
+          "y": 5.8367,
+          "z": 2.2952
+        },
+        {
+          "aliases": [
+            "AtanorSeedConcept067939",
+            "atanorseedconcept067939"
+          ],
+          "cluster_id": "planet:surface_planning",
+          "concept_id": "scc_00f18fbb90991192",
+          "confidence": 0.66,
+          "id": "scc_00f18fbb90991192",
+          "is_autonomous_growth": false,
+          "is_demo_sample": true,
+          "label": "AtanorSeedConcept067939",
+          "language_labels": {
+            "en": "AtanorSeedConcept067939"
+          },
+          "local_brain_write": false,
+          "metadata": {
+            "cluster_id": "planet:surface_planning",
+            "is_materialization_container": false,
+            "is_semantic_node": true,
+            "onion_layer": "surface",
+            "onion_layer_index": 4,
+            "planetary_domain": "surface_planning",
+            "spherical_layout_version": "spherical_onion_v2",
+            "topology_role": "logical_cloud_node"
+          },
+          "onion_layer": "surface",
+          "planetary_domain": "surface_planning",
+          "proof_store_only": true,
+          "provenance_type": "local_semantic_acceleration_batch",
+          "radius": 7.85,
+          "seen_count": 1,
+          "source_label": "Semantic Cloud proof store",
+          "source_run_id": "semantic-accelerator-067604-405d925771eb",
+          "source_scope": "cloud",
+          "source_text_hash": "99db242e3ff0f625edabc6859186b4cebdc76501bd443bea4aa1f1e97fcbdd22",
+          "spherical_layout_version": "spherical_onion_v2",
+          "trust": 0.56,
+          "x": 1.48495,
+          "y": 5.93185,
+          "z": -4.92246
+        },
+        {
+          "aliases": [
+            "resonance validation sector 008536",
+            "resonance validation sector 008536"
+          ],
+          "cluster_id": "planet:resonance_validation",
+          "concept_id": "scc_00f3c2de2eace30c",
+          "confidence": 0.72,
+          "id": "scc_00f3c2de2eace30c",
+          "is_autonomous_growth": false,
+          "is_demo_sample": true,
+          "label": "resonance validation sector 008536",
+          "language_labels": {
+            "en": "resonance validation sector 008536"
+          },
+          "local_brain_write": false,
+          "metadata": {
+            "cluster_id": "planet:resonance_validation",
+            "is_materialization_container": false,
+            "is_semantic_node": true,
+            "onion_layer": "core",
+            "onion_layer_index": 0,
+            "planetary_domain": "resonance_validation",
+            "spherical_layout_version": "spherical_onion_v2",
+            "topology_role": "logical_cloud_node"
+          },
+          "onion_layer": "core",
+          "planetary_domain": "resonance_validation",
+          "proof_store_only": true,
+          "provenance_type": "local_semantic_acceleration_batch",
+          "radius": 3.25,
+          "seen_count": 1,
+          "source_label": "Semantic Cloud proof store",
+          "source_run_id": "semantic-accelerator-067604-405d925771eb",
+          "source_scope": "cloud",
+          "source_text_hash": "99db242e3ff0f625edabc6859186b4cebdc76501bd443bea4aa1f1e97fcbdd22",
+          "spherical_layout_version": "spherical_onion_v2",
+          "trust": 0.56,
+          "x": 1.25315,
+          "y": 2.08982,
+          "z": 2.15053
+        },
+        {
+          "aliases": [
+            "AtanorSeedConcept068600",
+            "atanorseedconcept068600"
+          ],
+          "cluster_id": "planet:graph_accumulation",
+          "concept_id": "scc_00f6e6185c8df787",
+          "confidence": 0.66,
+          "id": "scc_00f6e6185c8df787",
+          "is_autonomous_growth": false,
+          "is_demo_sample": true,
+          "label": "AtanorSeedConcept068600",
+          "language_labels": {
+            "en": "AtanorSeedConcept068600"
+          },
+          "local_brain_write": false,
+          "metadata": {
+            "cluster_id": "planet:graph_accumulation",
+            "is_materialization_container": false,
+            "is_semantic_node": true,
+            "onion_layer": "inner",
+            "onion_layer_index": 1,
+            "planetary_domain": "graph_accumulation",
+            "spherical_layout_version": "spherical_onion_v2",
+            "topology_role": "logical_cloud_node"
+          },
+          "onion_layer": "inner",
+          "planetary_domain": "graph_accumulation",
+          "proof_store_only": true,
+          "provenance_type": "local_semantic_acceleration_batch",
+          "radius": 4.45,
+          "seen_count": 1,
+          "source_label": "Semantic Cloud proof store",
+          "source_run_id": "semantic-accelerator-067604-405d925771eb",
+          "source_scope": "cloud",
+          "source_text_hash": "99db242e3ff0f625edabc6859186b4cebdc76501bd443bea4aa1f1e97fcbdd22",
+          "spherical_layout_version": "spherical_onion_v2",
+          "trust": 0.56,
+          "x": -3.59067,
+          "y": 2.46719,
+          "z": -0.90697
+        },
+        {
+          "aliases": [
+            "AtanorSeedConcept068247",
+            "atanorseedconcept068247"
+          ],
+          "cluster_id": "planet:answer_repair",
+          "concept_id": "scc_01334bcd594d479c",
+          "confidence": 0.66,
+          "id": "scc_01334bcd594d479c",
+          "is_autonomous_growth": false,
+          "is_demo_sample": true,
+          "label": "AtanorSeedConcept068247",
+          "language_labels": {
+            "en": "AtanorSeedConcept068247"
+          },
+          "local_brain_write": false,
+          "metadata": {
+            "cluster_id": "planet:answer_repair",
+            "is_materialization_container": false,
+            "is_semantic_node": true,
+            "onion_layer": "inner",
+            "onion_layer_index": 1,
+            "planetary_domain": "answer_repair",
+            "spherical_layout_version": "spherical_onion_v2",
+            "topology_role": "logical_cloud_node"
+          },
+          "onion_layer": "inner",
+          "planetary_domain": "answer_repair",
+          "proof_store_only": true,
+          "provenance_type": "local_semantic_acceleration_batch",
+          "radius": 4.45,
+          "seen_count": 1,
+          "source_label": "Semantic Cloud proof store",
+          "source_run_id": "semantic-accelerator-067604-405d925771eb",
+          "source_scope": "cloud",
+          "source_text_hash": "99db242e3ff0f625edabc6859186b4cebdc76501bd443bea4aa1f1e97fcbdd22",
+          "spherical_layout_version": "spherical_onion_v2",
+          "trust": 0.56,
+          "x": 3.57419,
+          "y": 1.97603,
+          "z": -1.76719
+        },
+        {
+          "aliases": [
+            "working memory sector 008546",
+            "working memory sector 008546"
+          ],
+          "cluster_id": "planet:working_memory",
+          "concept_id": "scc_017a68116cad657f",
+          "confidence": 0.72,
+          "id": "scc_017a68116cad657f",
+          "is_autonomous_growth": false,
+          "is_demo_sample": true,
+          "label": "working memory sector 008546",
+          "language_labels": {
+            "en": "working memory sector 008546"
+          },
+          "local_brain_write": false,
+          "metadata": {
+            "cluster_id": "planet:working_memory",
+            "is_materialization_container": false,
+            "is_semantic_node": true,
+            "onion_layer": "middle",
+            "onion_layer_index": 2,
+            "planetary_domain": "working_memory",
+            "spherical_layout_version": "spherical_onion_v2",
+            "topology_role": "logical_cloud_node"
+          },
+          "onion_layer": "middle",
+          "planetary_domain": "working_memory",
+          "proof_store_only": true,
+          "provenance_type": "local_semantic_acceleration_batch",
+          "radius": 5.65,
+          "seen_count": 1,
+          "source_label": "Semantic Cloud proof store",
+          "source_run_id": "semantic-accelerator-067604-405d925771eb",
+          "source_scope": "cloud",
+          "source_text_hash": "99db242e3ff0f625edabc6859186b4cebdc76501bd443bea4aa1f1e97fcbdd22",
+          "spherical_layout_version": "spherical_onion_v2",
+          "trust": 0.56,
+          "x": -1.72337,
+          "y": 2.01202,
+          "z": 4.99042
+        },
+        {
+          "aliases": [
+            "working memory sector 008568",
+            "working memory sector 008568"
+          ],
+          "cluster_id": "planet:working_memory",
+          "concept_id": "scc_018cd5a0675dc643",
+          "confidence": 0.72,
+          "id": "scc_018cd5a0675dc643",
+          "is_autonomous_growth": false,
+          "is_demo_sample": true,
+          "label": "working memory sector 008568",
+          "language_labels": {
+            "en": "working memory sector 008568"
+          },
+          "local_brain_write": false,
+          "metadata": {
+            "cluster_id": "planet:working_memory",
+            "is_materialization_container": false,
+            "is_semantic_node": true,
+            "onion_layer": "core",
+            "onion_layer_index": 0,
+            "planetary_domain": "working_memory",
+            "spherical_layout_version": "spherical_onion_v2",
+            "topology_role": "logical_cloud_node"
+          },
+          "onion_layer": "core",
+          "planetary_domain": "working_memory",
+          "proof_store_only": true,
+          "provenance_type": "local_semantic_acceleration_batch",
+          "radius": 3.25,
+          "seen_count": 1,
+          "source_label": "Semantic Cloud proof store",
+          "source_run_id": "semantic-accelerator-067604-405d925771eb",
+          "source_scope": "cloud",
+          "source_text_hash": "99db242e3ff0f625edabc6859186b4cebdc76501bd443bea4aa1f1e97fcbdd22",
+          "spherical_layout_version": "spherical_onion_v2",
+          "trust": 0.56,
+          "x": -1.29255,
+          "y": 0.819,
+          "z": -2.86724
+        },
+        {
+          "aliases": [
+            "AtanorSeedConcept068176",
+            "atanorseedconcept068176"
+          ],
+          "cluster_id": "planet:graph_accumulation",
+          "concept_id": "scc_01a1efdb7d078af2",
+          "confidence": 0.66,
+          "id": "scc_01a1efdb7d078af2",
+          "is_autonomous_growth": false,
+          "is_demo_sample": true,
+          "label": "AtanorSeedConcept068176",
+          "language_labels": {
+            "en": "AtanorSeedConcept068176"
+          },
+          "local_brain_write": false,
+          "metadata": {
+            "cluster_id": "planet:graph_accumulation",
+            "is_materialization_container": false,
+            "is_semantic_node": true,
+            "onion_layer": "surface",
+            "onion_layer_index": 4,
+            "planetary_domain": "graph_accumulation",
+            "spherical_layout_version": "spherical_onion_v2",
+            "topology_role": "logical_cloud_node"
+          },
+          "onion_layer": "surface",
+          "planetary_domain": "graph_accumulation",
+          "proof_store_only": true,
+          "provenance_type": "local_semantic_acceleration_batch",
+          "radius": 7.85,
+          "seen_count": 1,
+          "source_label": "Semantic Cloud proof store",
+          "source_run_id": "semantic-accelerator-067604-405d925771eb",
+          "source_scope": "cloud",
+          "source_text_hash": "99db242e3ff0f625edabc6859186b4cebdc76501bd443bea4aa1f1e97fcbdd22",
+          "spherical_layout_version": "spherical_onion_v2",
+          "trust": 0.56,
+          "x": 6.49614,
+          "y": 1.14878,
+          "z": 4.25475
+        },
+        {
+          "aliases": [
+            "AtanorSeedConcept068041",
+            "atanorseedconcept068041"
+          ],
+          "cluster_id": "planet:semantic_routing",
+          "concept_id": "scc_01befd37390635f1",
+          "confidence": 0.66,
+          "id": "scc_01befd37390635f1",
+          "is_autonomous_growth": false,
+          "is_demo_sample": true,
+          "label": "AtanorSeedConcept068041",
+          "language_labels": {
+            "en": "AtanorSeedConcept068041"
+          },
+          "local_brain_write": false,
+          "metadata": {
+            "cluster_id": "planet:semantic_routing",
+            "is_materialization_container": false,
+            "is_semantic_node": true,
+            "onion_layer": "outer",
+            "onion_layer_index": 3,
+            "planetary_domain": "semantic_routing",
+            "spherical_layout_version": "spherical_onion_v2",
+            "topology_role": "logical_cloud_node"
+          },
+          "onion_layer": "outer",
+          "planetary_domain": "semantic_routing",
+          "proof_store_only": true,
+          "provenance_type": "local_semantic_acceleration_batch",
+          "radius": 6.85,
+          "seen_count": 1,
+          "source_label": "Semantic Cloud proof store",
+          "source_run_id": "semantic-accelerator-067604-405d925771eb",
+          "source_scope": "cloud",
+          "source_text_hash": "99db242e3ff0f625edabc6859186b4cebdc76501bd443bea4aa1f1e97fcbdd22",
+          "spherical_layout_version": "spherical_onion_v2",
+          "trust": 0.56,
+          "x": -6.45512,
+          "y": 0.31019,
+          "z": 2.27106
+        },
+        {
+          "aliases": [
+            "answer repair sector 008495",
+            "answer repair sector 008495"
+          ],
+          "cluster_id": "planet:answer_repair",
+          "concept_id": "scc_01c0a78fb31892f6",
+          "confidence": 0.72,
+          "id": "scc_01c0a78fb31892f6",
+          "is_autonomous_growth": false,
+          "is_demo_sample": true,
+          "label": "answer repair sector 008495",
+          "language_labels": {
+            "en": "answer repair sector 008495"
+          },
+          "local_brain_write": false,
+          "metadata": {
+            "cluster_id": "planet:answer_repair",
+            "is_materialization_container": false,
+            "is_semantic_node": true,
+            "onion_layer": "core",
+            "onion_layer_index": 0,
+            "planetary_domain": "answer_repair",
+            "spherical_layout_version": "spherical_onion_v2",
+            "topology_role": "logical_cloud_node"
+          },
+          "onion_layer": "core",
+          "planetary_domain": "answer_repair",
+          "proof_store_only": true,
+          "provenance_type": "local_semantic_acceleration_batch",
+          "radius": 3.25,
+          "seen_count": 1,
+          "source_label": "Semantic Cloud proof store",
+          "source_run_id": "semantic-accelerator-067604-405d925771eb",
+          "source_scope": "cloud",
+          "source_text_hash": "99db242e3ff0f625edabc6859186b4cebdc76501bd443bea4aa1f1e97fcbdd22",
+          "spherical_layout_version": "spherical_onion_v2",
+          "trust": 0.56,
+          "x": 2.10696,
+          "y": -0.15466,
+          "z": -2.46967
+        },
+        {
+          "aliases": [
+            "evidence grounding sector 008534",
+            "evidence grounding sector 008534"
+          ],
+          "cluster_id": "planet:evidence_grounding",
+          "concept_id": "scc_02d9a48b2b643128",
+          "confidence": 0.72,
+          "id": "scc_02d9a48b2b643128",
+          "is_autonomous_growth": false,
+          "is_demo_sample": true,
+          "label": "evidence grounding sector 008534",
+          "language_labels": {
+            "en": "evidence grounding sector 008534"
+          },
+          "local_brain_write": false,
+          "metadata": {
+            "cluster_id": "planet:evidence_grounding",
+            "is_materialization_container": false,
+            "is_semantic_node": true,
+            "onion_layer": "core",
+            "onion_layer_index": 0,
+            "planetary_domain": "evidence_grounding",
+            "spherical_layout_version": "spherical_onion_v2",
+            "topology_role": "logical_cloud_node"
+          },
+          "onion_layer": "core",
+          "planetary_domain": "evidence_grounding",
+          "proof_store_only": true,
+          "provenance_type": "local_semantic_acceleration_batch",
+          "radius": 3.25,
+          "seen_count": 1,
+          "source_label": "Semantic Cloud proof store",
+          "source_run_id": "semantic-accelerator-067604-405d925771eb",
+          "source_scope": "cloud",
+          "source_text_hash": "99db242e3ff0f625edabc6859186b4cebdc76501bd443bea4aa1f1e97fcbdd22",
+          "spherical_layout_version": "spherical_onion_v2",
+          "trust": 0.56,
+          "x": 0.23674,
+          "y": -0.5046,
+          "z": 3.20185
+        },
+        {
+          "aliases": [
+            "working memory sector 008540",
+            "working memory sector 008540"
+          ],
+          "cluster_id": "planet:working_memory",
+          "concept_id": "scc_03204b0bbc31281f",
+          "confidence": 0.72,
+          "id": "scc_03204b0bbc31281f",
+          "is_autonomous_growth": false,
+          "is_demo_sample": true,
+          "label": "working memory sector 008540",
+          "language_labels": {
+            "en": "working memory sector 008540"
+          },
+          "local_brain_write": false,
+          "metadata": {
+            "cluster_id": "planet:working_memory",
+            "is_materialization_container": false,
+            "is_semantic_node": true,
+            "onion_layer": "outer",
+            "onion_layer_index": 3,
+            "planetary_domain": "working_memory",
+            "spherical_layout_version": "spherical_onion_v2",
+            "topology_role": "logical_cloud_node"
+          },
+          "onion_layer": "outer",
+          "planetary_domain": "working_memory",
+          "proof_store_only": true,
+          "provenance_type": "local_semantic_acceleration_batch",
+          "radius": 6.85,
+          "seen_count": 1,
+          "source_label": "Semantic Cloud proof store",
+          "source_run_id": "semantic-accelerator-067604-405d925771eb",
+          "source_scope": "cloud",
+          "source_text_hash": "99db242e3ff0f625edabc6859186b4cebdc76501bd443bea4aa1f1e97fcbdd22",
+          "spherical_layout_version": "spherical_onion_v2",
+          "trust": 0.56,
+          "x": -5.50962,
+          "y": -1.68291,
+          "z": -3.70599
+        },
+        {
+          "aliases": [
+            "graph accumulation sector 008496",
+            "graph accumulation sector 008496"
+          ],
+          "cluster_id": "planet:graph_accumulation",
+          "concept_id": "scc_0328bc15c1835a87",
+          "confidence": 0.72,
+          "id": "scc_0328bc15c1835a87",
+          "is_autonomous_growth": false,
+          "is_demo_sample": true,
+          "label": "graph accumulation sector 008496",
+          "language_labels": {
+            "en": "graph accumulation sector 008496"
+          },
+          "local_brain_write": false,
+          "metadata": {
+            "cluster_id": "planet:graph_accumulation",
+            "is_materialization_container": false,
+            "is_semantic_node": true,
+            "onion_layer": "outer",
+            "onion_layer_index": 3,
+            "planetary_domain": "graph_accumulation",
+            "spherical_layout_version": "spherical_onion_v2",
+            "topology_role": "logical_cloud_node"
+          },
+          "onion_layer": "outer",
+          "planetary_domain": "graph_accumulation",
+          "proof_store_only": true,
+          "provenance_type": "local_semantic_acceleration_batch",
+          "radius": 6.85,
+          "seen_count": 1,
+          "source_label": "Semantic Cloud proof store",
+          "source_run_id": "semantic-accelerator-067604-405d925771eb",
+          "source_scope": "cloud",
+          "source_text_hash": "99db242e3ff0f625edabc6859186b4cebdc76501bd443bea4aa1f1e97fcbdd22",
+          "spherical_layout_version": "spherical_onion_v2",
+          "trust": 0.56,
+          "x": 6.42437,
+          "y": -2.37678,
+          "z": 0.02987
+        },
+        {
+          "aliases": [
+            "AtanorSeedConcept068567",
+            "atanorseedconcept068567"
+          ],
+          "cluster_id": "planet:answer_repair",
+          "concept_id": "scc_034809a619dbe504",
+          "confidence": 0.66,
+          "id": "scc_034809a619dbe504",
+          "is_autonomous_growth": false,
+          "is_demo_sample": true,
+          "label": "AtanorSeedConcept068567",
+          "language_labels": {
+            "en": "AtanorSeedConcept068567"
+          },
+          "local_brain_write": false,
+          "metadata": {
+            "cluster_id": "planet:answer_repair",
+            "is_materialization_container": false,
+            "is_semantic_node": true,
+            "onion_layer": "inner",
+            "onion_layer_index": 1,
+            "planetary_domain": "answer_repair",
+            "spherical_layout_version": "spherical_onion_v2",
+            "topology_role": "logical_cloud_node"
+          },
+          "onion_layer": "inner",
+          "planetary_domain": "answer_repair",
+          "proof_store_only": true,
+          "provenance_type": "local_semantic_acceleration_batch",
+          "radius": 4.45,
+          "seen_count": 1,
+          "source_label": "Semantic Cloud proof store",
+          "source_run_id": "semantic-accelerator-067604-405d925771eb",
+          "source_scope": "cloud",
+          "source_text_hash": "99db242e3ff0f625edabc6859186b4cebdc76501bd443bea4aa1f1e97fcbdd22",
+          "spherical_layout_version": "spherical_onion_v2",
+          "trust": 0.56,
+          "x": -2.62699,
+          "y": -2.0014,
+          "z": 2.98258
+        },
+        {
+          "aliases": [
+            "working memory sector 008466",
+            "working memory sector 008466"
+          ],
+          "cluster_id": "planet:working_memory",
+          "concept_id": "scc_03540bda9523ddf2",
+          "confidence": 0.72,
+          "id": "scc_03540bda9523ddf2",
+          "is_autonomous_growth": false,
+          "is_demo_sample": true,
+          "label": "working memory sector 008466",
+          "language_labels": {
+            "en": "working memory sector 008466"
+          },
+          "local_brain_write": false,
+          "metadata": {
+            "cluster_id": "planet:working_memory",
+            "is_materialization_container": false,
+            "is_semantic_node": true,
+            "onion_layer": "outer",
+            "onion_layer_index": 3,
+            "planetary_domain": "working_memory",
+            "spherical_layout_version": "spherical_onion_v2",
+            "topology_role": "logical_cloud_node"
+          },
+          "onion_layer": "outer",
+          "planetary_domain": "working_memory",
+          "proof_store_only": true,
+          "provenance_type": "local_semantic_acceleration_batch",
+          "radius": 6.85,
+          "seen_count": 1,
+          "source_label": "Semantic Cloud proof store",
+          "source_run_id": "semantic-accelerator-067604-405d925771eb",
+          "source_scope": "cloud",
+          "source_text_hash": "99db242e3ff0f625edabc6859186b4cebdc76501bd443bea4aa1f1e97fcbdd22",
+          "spherical_layout_version": "spherical_onion_v2",
+          "trust": 0.56,
+          "x": -0.2022,
+          "y": -3.76295,
+          "z": -5.7203
+        },
+        {
+          "aliases": [
+            "AtanorSeedConcept067643",
+            "atanorseedconcept067643"
+          ],
+          "cluster_id": "planet:surface_planning",
+          "concept_id": "scc_03dc8effdb192190",
+          "confidence": 0.66,
+          "id": "scc_03dc8effdb192190",
+          "is_autonomous_growth": false,
+          "is_demo_sample": true,
+          "label": "AtanorSeedConcept067643",
+          "language_labels": {
+            "en": "AtanorSeedConcept067643"
+          },
+          "local_brain_write": false,
+          "metadata": {
+            "cluster_id": "planet:surface_planning",
+            "is_materialization_container": false,
+            "is_semantic_node": true,
+            "onion_layer": "outer",
+            "onion_layer_index": 3,
+            "planetary_domain": "surface_planning",
+            "spherical_layout_version": "spherical_onion_v2",
+            "topology_role": "logical_cloud_node"
+          },
+          "onion_layer": "outer",
+          "planetary_domain": "surface_planning",
+          "proof_store_only": true,
+          "provenance_type": "local_semantic_acceleration_batch",
+          "radius": 6.85,
+          "seen_count": 1,
+          "source_label": "Semantic Cloud proof store",
+          "source_run_id": "semantic-accelerator-067604-405d925771eb",
+          "source_scope": "cloud",
+          "source_text_hash": "99db242e3ff0f625edabc6859186b4cebdc76501bd443bea4aa1f1e97fcbdd22",
+          "spherical_layout_version": "spherical_onion_v2",
+          "trust": 0.56,
+          "x": 3.8593,
+          "y": -4.39532,
+          "z": 3.56504
+        },
+        {
+          "aliases": [
+            "surface planning sector 008515",
+            "surface planning sector 008515"
+          ],
+          "cluster_id": "planet:surface_planning",
+          "concept_id": "scc_03e8690be57577ed",
+          "confidence": 0.72,
+          "id": "scc_03e8690be57577ed",
+          "is_autonomous_growth": false,
+          "is_demo_sample": true,
+          "label": "surface planning sector 008515",
+          "language_labels": {
+            "en": "surface planning sector 008515"
+          },
+          "local_brain_write": false,
+          "metadata": {
+            "cluster_id": "planet:surface_planning",
+            "is_materialization_container": false,
+            "is_semantic_node": true,
+            "onion_layer": "core",
+            "onion_layer_index": 0,
+            "planetary_domain": "surface_planning",
+            "spherical_layout_version": "spherical_onion_v2",
+            "topology_role": "logical_cloud_node"
+          },
+          "onion_layer": "core",
+          "planetary_domain": "surface_planning",
+          "proof_store_only": true,
+          "provenance_type": "local_semantic_acceleration_batch",
+          "radius": 3.25,
+          "seen_count": 1,
+          "source_label": "Semantic Cloud proof store",
+          "source_run_id": "semantic-accelerator-067604-405d925771eb",
+          "source_scope": "cloud",
+          "source_text_hash": "99db242e3ff0f625edabc6859186b4cebdc76501bd443bea4aa1f1e97fcbdd22",
+          "spherical_layout_version": "spherical_onion_v2",
+          "trust": 0.56,
+          "x": -2.15473,
+          "y": -2.43063,
+          "z": -0.10795
+        },
+        {
+          "aliases": [
+            "working memory sector 008514",
+            "working memory sector 008514"
+          ],
+          "cluster_id": "planet:working_memory",
+          "concept_id": "scc_040469fcf6b3d274",
+          "confidence": 0.72,
+          "id": "scc_040469fcf6b3d274",
+          "is_autonomous_growth": false,
+          "is_demo_sample": true,
+          "label": "working memory sector 008514",
+          "language_labels": {
+            "en": "working memory sector 008514"
+          },
+          "local_brain_write": false,
+          "metadata": {
+            "cluster_id": "planet:working_memory",
+            "is_materialization_container": false,
+            "is_semantic_node": true,
+            "onion_layer": "surface",
+            "onion_layer_index": 4,
+            "planetary_domain": "working_memory",
+            "spherical_layout_version": "spherical_onion_v2",
+            "topology_role": "logical_cloud_node"
+          },
+          "onion_layer": "surface",
+          "planetary_domain": "working_memory",
+          "proof_store_only": true,
+          "provenance_type": "local_semantic_acceleration_batch",
+          "radius": 7.85,
+          "seen_count": 1,
+          "source_label": "Semantic Cloud proof store",
+          "source_run_id": "semantic-accelerator-067604-405d925771eb",
+          "source_scope": "cloud",
+          "source_text_hash": "99db242e3ff0f625edabc6859186b4cebdc76501bd443bea4aa1f1e97fcbdd22",
+          "spherical_layout_version": "spherical_onion_v2",
+          "trust": 0.56,
+          "x": 3.65627,
+          "y": -6.67272,
+          "z": -1.93106
+        },
+        {
+          "aliases": [
+            "answer repair sector 008574",
+            "answer repair sector 008574"
+          ],
+          "cluster_id": "planet:answer_repair",
+          "concept_id": "scc_040945641124465e",
+          "confidence": 0.72,
+          "id": "scc_040945641124465e",
+          "is_autonomous_growth": false,
+          "is_demo_sample": true,
+          "label": "answer repair sector 008574",
+          "language_labels": {
+            "en": "answer repair sector 008574"
+          },
+          "local_brain_write": false,
+          "metadata": {
+            "cluster_id": "planet:answer_repair",
+            "is_materialization_container": false,
+            "is_semantic_node": true,
+            "onion_layer": "surface",
+            "onion_layer_index": 4,
+            "planetary_domain": "answer_repair",
+            "spherical_layout_version": "spherical_onion_v2",
+            "topology_role": "logical_cloud_node"
+          },
+          "onion_layer": "surface",
+          "planetary_domain": "answer_repair",
+          "proof_store_only": true,
+          "provenance_type": "local_semantic_acceleration_batch",
+          "radius": 7.85,
+          "seen_count": 1,
+          "source_label": "Semantic Cloud proof store",
+          "source_run_id": "semantic-accelerator-067604-405d925771eb",
+          "source_scope": "cloud",
+          "source_text_hash": "99db242e3ff0f625edabc6859186b4cebdc76501bd443bea4aa1f1e97fcbdd22",
+          "spherical_layout_version": "spherical_onion_v2",
+          "trust": 0.56,
+          "x": -0.4953,
+          "y": -7.4751,
+          "z": 2.34521
+        }
+      ]
+    },
+    "surface_graph": {
+      "constructions": [],
+      "discourse_moves": [],
+      "lemma_choices": [],
+      "style_profiles": []
+    }
+  },
+  "description": "test export",
+  "license": {
+    "offline_allowed": true,
+    "redistribution_allowed": false,
+    "terms_url": null,
+    "type": "free"
+  },
+  "metadata": {
+    "checksum": "915a9fc514c8cf81e151e4b3b65a5ee1678b76c77c350f96c89c0c656670058a",
+    "created_at": "2026-07-26T12:00:56Z",
+    "language": [
+      "ko",
+      "en"
+    ],
+    "size_bytes": 25656,
+    "source": "semantic_candidate_store",
+    "tags": [
+      "semantic-cloud",
+      "candidate-store",
+      "exported"
+    ],
+    "updated_at": "2026-07-26T12:00:56Z"
+  },
+  "name": "Semantic Cloud Kubernetes Demo Test",
+  "permissions": {
+    "attach_to_working_memory": false,
+    "export_allowed": true,
+    "read_local_brain": false,
+    "use_cloud_context": true,
+    "write_local_brain": false
+  },
+  "pricing": {
+    "billing_period": "none",
+    "currency": "none",
+    "model": "free",
+    "price": null,
+    "trial_days": null
+  },
+  "provenance": {
+    "authoritative_for_answer": false,
+    "exported_from_run_id": "scg_cc381250d5c72a44ee",
+    "independent_source_attestation": false,
+    "old_mirror_snapshot_used": false,
+    "proof_store_only": true,
+    "source_paths": [
+      "C:\\0.ASKIM ALL-VIN\\27., ATANOR DEMO\\data\\cloud_brain\\store"
+    ],
+    "source_type": "semantic_candidate_store",
+    "verification_state": "caller_unverified_v0"
+  },
+  "safety": {
+    "default_read_only": true,
+    "pii_safe": true,
+    "requires_user_approval_for_local_write": true,
+    "risk_level": "unknown",
+    "trusted": false
+  },
+  "subtitle": "Exported from the Semantic Cloud candidate store.",
+  "version": "0.1.0"
+}

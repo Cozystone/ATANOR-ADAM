@@ -1,0 +1,26 @@
+{
+  "korean_writing_demo": {
+    "attached_at": "2026-06-16T05:59:08Z",
+    "attachment_id": "gha_bb6b71b6fcac0d8a2d",
+    "cartridge_id": "korean_writing_demo",
+    "local_brain_write": false,
+    "read_only": true,
+    "scope": "session",
+    "status": "expired",
+    "temporary": true,
+    "working_memory_edges": 1,
+    "working_memory_nodes": 2
+  },
+  "semantic_cloud_kubernetes_demo_api": {
+    "attached_at": "2026-07-25T07:42:48Z",
+    "attachment_id": "gha_dc94a7aaebaff23cf1",
+    "cartridge_id": "semantic_cloud_kubernetes_demo_api",
+    "local_brain_write": false,
+    "read_only": true,
+    "scope": "session",
+    "status": "attached",
+    "temporary": true,
+    "working_memory_edges": 1,
+    "working_memory_nodes": 20
+  }
+}

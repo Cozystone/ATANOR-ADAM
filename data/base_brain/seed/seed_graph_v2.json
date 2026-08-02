@@ -1,0 +1,76 @@
+{
+  "seed_graph_id": "seed_graph_v2",
+  "version": "0.2.0",
+  "created_at": "2026-08-02T17:14:51Z",
+  "compatibility": {
+    "replaces_old_seed_graph": false,
+    "keeps_existing_seed_graph": true
+  },
+  "relation_primitives": [
+    "is_a",
+    "part_of",
+    "has_property",
+    "used_for",
+    "causes",
+    "enables",
+    "requires",
+    "contrasts_with",
+    "similar_to",
+    "example_of",
+    "manages",
+    "produces",
+    "located_in",
+    "created_by",
+    "depends_on"
+  ],
+  "reasoning_primitives": [
+    "definition",
+    "comparison",
+    "cause_effect",
+    "process",
+    "pros_cons",
+    "analogy",
+    "example",
+    "summary",
+    "caveat",
+    "uncertainty",
+    "recommendation",
+    "step_by_step"
+  ],
+  "answer_intent_primitives": [
+    "define",
+    "explain",
+    "compare",
+    "summarize",
+    "advise",
+    "translate",
+    "brainstorm",
+    "critique",
+    "plan",
+    "warn",
+    "clarify"
+  ],
+  "discourse_anchors": [
+    "direct_answer",
+    "simple_explanation",
+    "example_bridge",
+    "contrast_frame",
+    "caveat_transition",
+    "concise_summary",
+    "expert_detail",
+    "beginner_analogy"
+  ],
+  "uncertainty_grounding_primitives": [
+    "supported",
+    "weakly_supported",
+    "contradicted",
+    "unknown",
+    "needs_external_context",
+    "evidence_missing"
+  ],
+  "honesty": {
+    "external_llm_used": false,
+    "external_sllm_used": false,
+    "user_data_used": false
+  }
+}

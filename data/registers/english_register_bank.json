@@ -1,0 +1,244 @@
+{
+ "source": "english.stackexchange.com data dump (2024-04-07)",
+ "license": "CC BY-SA 4.0 — https://archive.org/details/stackexchange",
+ "harvested_at": "2026-07-17T09:05:21+00:00",
+ "method": "sentence-initial discourse spans, every token in the discourse lexicon, score>=5, distinct-answer support>=60; no content words, no bodies, no usernames retained",
+ "answers_scanned": 293544,
+ "answers_kept": 53987,
+ "openers": [
+  {
+   "span": "yes,",
+   "posts": 485
+  },
+  {
+   "span": "no,",
+   "posts": 318
+  },
+  {
+   "span": "i would say",
+   "posts": 201
+  },
+  {
+   "span": "it means",
+   "posts": 193
+  },
+  {
+   "span": "you could say",
+   "posts": 140
+  },
+  {
+   "span": "it depends",
+   "posts": 134
+  },
+  {
+   "span": "actually,",
+   "posts": 86
+  },
+  {
+   "span": "first,",
+   "posts": 77
+  }
+ ],
+ "transitions": [
+  {
+   "span": "however,",
+   "posts": 2734
+  },
+  {
+   "span": "for example,",
+   "posts": 1527
+  },
+  {
+   "span": "so,",
+   "posts": 889
+  },
+  {
+   "span": "also,",
+   "posts": 530
+  },
+  {
+   "span": "in fact,",
+   "posts": 371
+  },
+  {
+   "span": "thus,",
+   "posts": 338
+  },
+  {
+   "span": "of course,",
+   "posts": 305
+  },
+  {
+   "span": "in other words,",
+   "posts": 304
+  },
+  {
+   "span": "in this case,",
+   "posts": 292
+  },
+  {
+   "span": "for instance,",
+   "posts": 286
+  },
+  {
+   "span": "similarly,",
+   "posts": 273
+  },
+  {
+   "span": "therefore,",
+   "posts": 254
+  },
+  {
+   "span": "that said,",
+   "posts": 251
+  },
+  {
+   "span": "it means",
+   "posts": 232
+  },
+  {
+   "span": "here,",
+   "posts": 174
+  },
+  {
+   "span": "finally,",
+   "posts": 156
+  },
+  {
+   "span": "first,",
+   "posts": 156
+  },
+  {
+   "span": "indeed,",
+   "posts": 155
+  },
+  {
+   "span": "instead,",
+   "posts": 145
+  },
+  {
+   "span": "this means",
+   "posts": 141
+  },
+  {
+   "span": "again,",
+   "posts": 136
+  },
+  {
+   "span": "i would say",
+   "posts": 129
+  },
+  {
+   "span": "yes,",
+   "posts": 128
+  },
+  {
+   "span": "furthermore,",
+   "posts": 113
+  },
+  {
+   "span": "rather,",
+   "posts": 108
+  },
+  {
+   "span": "you could say",
+   "posts": 106
+  },
+  {
+   "span": "nevertheless,",
+   "posts": 103
+  },
+  {
+   "span": "alternatively,",
+   "posts": 98
+  },
+  {
+   "span": "otherwise,",
+   "posts": 97
+  },
+  {
+   "span": "in short,",
+   "posts": 95
+  },
+  {
+   "span": "that means",
+   "posts": 94
+  },
+  {
+   "span": "hence,",
+   "posts": 93
+  },
+  {
+   "span": "in contrast,",
+   "posts": 93
+  },
+  {
+   "span": "likewise,",
+   "posts": 90
+  },
+  {
+   "span": "moreover,",
+   "posts": 84
+  },
+  {
+   "span": "additionally,",
+   "posts": 78
+  },
+  {
+   "span": "generally,",
+   "posts": 75
+  },
+  {
+   "span": "if you say",
+   "posts": 72
+  },
+  {
+   "span": "you can say",
+   "posts": 71
+  },
+  {
+   "span": "basically,",
+   "posts": 70
+  },
+  {
+   "span": "actually,",
+   "posts": 69
+  },
+  {
+   "span": "in that case,",
+   "posts": 69
+  },
+  {
+   "span": "no,",
+   "posts": 68
+  },
+  {
+   "span": "note,",
+   "posts": 67
+  },
+  {
+   "span": "by the way,",
+   "posts": 65
+  },
+  {
+   "span": "sometimes,",
+   "posts": 64
+  },
+  {
+   "span": "if,",
+   "posts": 63
+  },
+  {
+   "span": "second,",
+   "posts": 61
+  },
+  {
+   "span": "that being said,",
+   "posts": 60
+  },
+  {
+   "span": "incidentally,",
+   "posts": 60
+  }
+ ]
+}

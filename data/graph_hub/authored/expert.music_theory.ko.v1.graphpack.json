@@ -1,0 +1,257 @@
+{
+  "author": {
+    "id": "atanor",
+    "name": "ATANOR",
+    "verified": true
+  },
+  "cartridge_id": "expert.music_theory.ko.v1",
+  "category": "music",
+  "contents": {
+    "evaluation_prompts": [],
+    "reasoning_patterns": [
+      {
+        "id": "domain_specialist_lookup",
+        "name": "music_theory 도메인 개념·관계 우선 조회"
+      }
+    ],
+    "repair_rules": [],
+    "seed_extensions": [],
+    "semantic_graph": {
+      "edges": [
+        {
+          "confidence": 0.9,
+          "relation": "made_of",
+          "source": "scale",
+          "target": "note"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "made_of",
+          "source": "chord",
+          "target": "note"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "is_a",
+          "source": "major",
+          "target": "scale"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "is_a",
+          "source": "minor",
+          "target": "scale"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "is_a",
+          "source": "triad",
+          "target": "chord"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "is_a",
+          "source": "octave",
+          "target": "interval"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "between",
+          "source": "interval",
+          "target": "note"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "uses",
+          "source": "melody",
+          "target": "note"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "uses",
+          "source": "harmony",
+          "target": "chord"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "has",
+          "source": "rhythm",
+          "target": "beat"
+        },
+        {
+          "confidence": 0.9,
+          "relation": "controls",
+          "source": "tempo",
+          "target": "rhythm"
+        }
+      ],
+      "nodes": [
+        {
+          "aliases": [
+            "note"
+          ],
+          "id": "note",
+          "label": "음",
+          "short_description": "음악의 기본 소리 단위."
+        },
+        {
+          "aliases": [
+            "scale"
+          ],
+          "id": "scale",
+          "label": "음계",
+          "short_description": "일정한 규칙으로 배열된 음의 집합."
+        },
+        {
+          "aliases": [
+            "chord"
+          ],
+          "id": "chord",
+          "label": "화음",
+          "short_description": "두 개 이상의 음이 동시에 울리는 것."
+        },
+        {
+          "aliases": [
+            "interval"
+          ],
+          "id": "interval",
+          "label": "음정",
+          "short_description": "두 음 사이의 높낮이 거리."
+        },
+        {
+          "aliases": [
+            "major"
+          ],
+          "id": "major",
+          "label": "장조",
+          "short_description": "밝은 느낌의 음계."
+        },
+        {
+          "aliases": [
+            "minor"
+          ],
+          "id": "minor",
+          "label": "단조",
+          "short_description": "어두운 느낌의 음계."
+        },
+        {
+          "aliases": [
+            "triad"
+          ],
+          "id": "triad",
+          "label": "3화음",
+          "short_description": "세 음으로 이루어진 기본 화음."
+        },
+        {
+          "aliases": [
+            "octave"
+          ],
+          "id": "octave",
+          "label": "옥타브",
+          "short_description": "진동수가 2배 차이 나는 음정."
+        },
+        {
+          "aliases": [
+            "melody"
+          ],
+          "id": "melody",
+          "label": "멜로디",
+          "short_description": "음이 시간에 따라 이어진 선율."
+        },
+        {
+          "aliases": [
+            "harmony"
+          ],
+          "id": "harmony",
+          "label": "하모니",
+          "short_description": "화음의 연결과 조화."
+        },
+        {
+          "aliases": [
+            "rhythm"
+          ],
+          "id": "rhythm",
+          "label": "리듬",
+          "short_description": "소리의 길고 짧음과 강약의 패턴."
+        },
+        {
+          "aliases": [
+            "beat"
+          ],
+          "id": "beat",
+          "label": "박자",
+          "short_description": "리듬의 규칙적인 단위."
+        },
+        {
+          "aliases": [
+            "tempo"
+          ],
+          "id": "tempo",
+          "label": "빠르기",
+          "short_description": "음악이 진행되는 속도."
+        }
+      ]
+    },
+    "surface_graph": {
+      "constructions": [],
+      "discourse_moves": [],
+      "lemma_choices": [],
+      "style_profiles": []
+    }
+  },
+  "description": "음·음계·화음·음정, 장/단조, 3화음·옥타브, 멜로디·하모니·리듬 등 음악 이론 개념과 관계.",
+  "license": {
+    "offline_allowed": true,
+    "redistribution_allowed": false,
+    "terms_url": null,
+    "type": "free"
+  },
+  "metadata": {
+    "checksum": "3a8d36d19efc46e9e8af7e83c523befd0543c7c81a5063bd825f03fe8f7de64c",
+    "created_at": "2026-07-01T10:56:15Z",
+    "language": [
+      "ko",
+      "en"
+    ],
+    "size_bytes": 4187,
+    "source": "authored_expert_graph",
+    "tags": [
+      "music",
+      "theory",
+      "expert",
+      "ko"
+    ],
+    "updated_at": "2026-07-01T10:56:15Z"
+  },
+  "name": "음악 이론 그래프",
+  "permissions": {
+    "attach_to_working_memory": true,
+    "export_allowed": true,
+    "read_local_brain": false,
+    "use_cloud_context": true,
+    "write_local_brain": false
+  },
+  "pricing": {
+    "billing_period": "none",
+    "currency": "none",
+    "model": "free",
+    "price": null,
+    "trial_days": null
+  },
+  "provenance": {
+    "exported_from_run_id": null,
+    "old_mirror_snapshot_used": false,
+    "proof_store_only": true,
+    "source_paths": [],
+    "source_type": "authored_expert_graph"
+  },
+  "safety": {
+    "default_read_only": true,
+    "pii_safe": true,
+    "requires_user_approval_for_local_write": true,
+    "risk_level": "low",
+    "trusted": true
+  },
+  "subtitle": "음계·화음·음정·리듬의 전문 지식 그래프",
+  "version": "0.1.0"
+}

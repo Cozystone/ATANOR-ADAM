@@ -1,0 +1,100 @@
+{
+  "expert.coffee.ko.v1": {
+    "background_warmup_state": "ready",
+    "cartridge_id": "expert.coffee.ko.v1",
+    "chunk_index": [
+      {
+        "cartridge_id": "expert.coffee.ko.v1",
+        "chunk_id": "cart:expert.coffee.ko.v1:chunk:0000",
+        "is_graph_node": false,
+        "namespace": "cart:expert.coffee.ko.v1",
+        "node_end": 12,
+        "node_start": 0,
+        "read_only": true,
+        "relation_end": 11,
+        "relation_start": 0,
+        "routing_terms": [
+          "expert.coffee.ko.v1",
+          "installed_graph_cartridge",
+          "expert.coffee.ko.v1"
+        ]
+      }
+    ],
+    "cloud_merge": false,
+    "full_cartridge_loaded_at_attach": false,
+    "index_state": "portable_index_ready",
+    "loaded_chunks": 0,
+    "local_write": false,
+    "manifest": {
+      "cartridge_id": "expert.coffee.ko.v1",
+      "chunk_count": 1,
+      "created_at": "2026-07-01T10:59:05Z",
+      "domain": "installed_graph_cartridge",
+      "merkle_root": "merkle_dc02b1159222fe01e5",
+      "name": "Expert.Coffee.Ko.V1",
+      "namespace": "cart:expert.coffee.ko.v1",
+      "node_count": 12,
+      "read_only": true,
+      "relation_count": 11,
+      "requires_provider": false,
+      "source": "local_installed",
+      "trust_state": "unverified",
+      "version": "0.1.0"
+    },
+    "materialized_edges": 0,
+    "materialized_nodes": 0,
+    "mount_id": "gcm_f0987e762b5087e78c",
+    "mounted_at": "2026-07-01T10:59:06Z",
+    "read_only": true,
+    "state": "mounted"
+  },
+  "software_architect_demo": {
+    "background_warmup_state": "ready",
+    "cartridge_id": "software_architect_demo",
+    "chunk_index": [
+      {
+        "cartridge_id": "software_architect_demo",
+        "chunk_id": "cart:software_architect_demo:chunk:0000",
+        "is_graph_node": false,
+        "namespace": "cart:software_architect_demo",
+        "node_end": 3,
+        "node_start": 0,
+        "read_only": true,
+        "relation_end": 2,
+        "relation_start": 0,
+        "routing_terms": [
+          "software_architect_demo",
+          "installed_graph_cartridge",
+          "software architect demo"
+        ]
+      }
+    ],
+    "cloud_merge": false,
+    "full_cartridge_loaded_at_attach": false,
+    "index_state": "portable_index_ready",
+    "loaded_chunks": 0,
+    "local_write": false,
+    "manifest": {
+      "cartridge_id": "software_architect_demo",
+      "chunk_count": 1,
+      "created_at": "2026-07-26T12:01:21Z",
+      "domain": "installed_graph_cartridge",
+      "merkle_root": "merkle_b1951934bca6c8ee8b",
+      "name": "Software Architect Demo",
+      "namespace": "cart:software_architect_demo",
+      "node_count": 3,
+      "read_only": true,
+      "relation_count": 2,
+      "requires_provider": false,
+      "source": "local_installed",
+      "trust_state": "unverified",
+      "version": "0.1.0"
+    },
+    "materialized_edges": 0,
+    "materialized_nodes": 0,
+    "mount_id": "gcm_8e3aa8ac6365be6d0a",
+    "mounted_at": "2026-07-26T12:01:21Z",
+    "read_only": true,
+    "state": "mounted"
+  }
+}

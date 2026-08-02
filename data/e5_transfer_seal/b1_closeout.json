@@ -1,0 +1,15 @@
+{
+  "kind": "POST-HOC DIAGNOSTIC, not sealed E5 evidence",
+  "why": "A is already committed and B2's direction is already known, so this cannot be a gate. It closes a question the spent seal left as 'unknown'.",
+  "pages_read": 200001,
+  "subjects": 78992,
+  "rows_old": 7127,
+  "rows_new": 12299,
+  "per_1k_pages_old": 35.6348,
+  "per_1k_pages_new": 61.4947,
+  "relative_change": 0.7257,
+  "rows_old_kept_by_new": 7127,
+  "rows_lost_by_new": 0,
+  "rows_added_by_new": 5172,
+  "elapsed_s": 409.1
+}

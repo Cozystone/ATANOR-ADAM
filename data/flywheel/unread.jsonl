@@ -1,0 +1,4 @@
+{"ts": "2026-08-03T02:12:54", "q": "hello, how are you?", "reason": "no readout marker (not a question this composer can read)", "organ": "scene_model.compose", "detail": ""}
+{"ts": "2026-08-03T02:12:54", "q": "Which atanor organs have no tests?", "reason": "qualifier had nowhere to bind", "organ": "scene_model.compose", "detail": "atanor"}
+{"ts": "2026-08-03T02:15:52", "q": "hello, how are you?", "reason": "no readout marker (not a question this composer can read)", "organ": "scene_model.compose", "detail": ""}
+{"ts": "2026-08-03T02:15:52", "q": "Which atanor organs have no tests?", "reason": "qualifier had nowhere to bind", "organ": "scene_model.compose", "detail": "atanor"}

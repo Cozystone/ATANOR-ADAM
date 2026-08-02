@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+.DS_Store
+
+# every data file here was selected by the carve and is part of the product;
+# personal runtime state never enters this tree in the first place.

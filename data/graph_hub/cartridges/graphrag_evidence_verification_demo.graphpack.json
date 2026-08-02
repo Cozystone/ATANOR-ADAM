@@ -1,0 +1,265 @@
+{
+  "author": {
+    "id": "atanor",
+    "name": "ATANOR",
+    "verified": true
+  },
+  "cartridge_id": "graphrag_evidence_verification_demo",
+  "category": "verification",
+  "contents": {
+    "evaluation_prompts": [],
+    "reasoning_patterns": [
+      {
+        "id": "evidence_before_answer",
+        "name": "Evidence before answer"
+      },
+      {
+        "id": "unsupported_claim_inhibition",
+        "name": "Unsupported claim inhibition"
+      }
+    ],
+    "repair_rules": [],
+    "seed_extensions": [],
+    "semantic_graph": {
+      "edges": [
+        {
+          "id": "rag:query-matches-anchor",
+          "relation": "matches",
+          "source": "rag:query",
+          "target": "rag:seed_anchor",
+          "weight": 0.8
+        },
+        {
+          "id": "rag:anchor-activates-concept",
+          "relation": "activates",
+          "source": "rag:seed_anchor",
+          "target": "rag:concept_node",
+          "weight": 0.76
+        },
+        {
+          "id": "rag:concept-retrieves-evidence",
+          "relation": "retrieves",
+          "source": "rag:concept_node",
+          "target": "rag:evidence_chunk",
+          "weight": 0.82
+        },
+        {
+          "id": "rag:evidence-from-source",
+          "relation": "from_source",
+          "source": "rag:evidence_chunk",
+          "target": "rag:source_document",
+          "weight": 0.84
+        },
+        {
+          "id": "rag:evidence-supports-claim",
+          "relation": "supports",
+          "source": "rag:evidence_chunk",
+          "target": "rag:claim",
+          "weight": 0.82
+        },
+        {
+          "id": "rag:claim-forms-answer",
+          "relation": "constrains",
+          "source": "rag:claim",
+          "target": "rag:answer_candidate",
+          "weight": 0.74
+        },
+        {
+          "id": "rag:verifier-checks-answer",
+          "relation": "checks",
+          "source": "rag:verifier",
+          "target": "rag:answer_candidate",
+          "weight": 0.86
+        },
+        {
+          "id": "rag:citation-backs-answer",
+          "relation": "backs",
+          "source": "rag:citation",
+          "target": "rag:answer_candidate",
+          "weight": 0.78
+        },
+        {
+          "id": "rag:source-provides-citation",
+          "relation": "provides",
+          "source": "rag:source_document",
+          "target": "rag:citation",
+          "weight": 0.78
+        },
+        {
+          "id": "rag:verifier-rejects-unsupported",
+          "relation": "inhibits",
+          "source": "rag:verifier",
+          "target": "rag:unsupported_claim",
+          "weight": 0.88
+        },
+        {
+          "id": "rag:unsupported-conflicts-answer",
+          "relation": "conflicts_with",
+          "source": "rag:unsupported_claim",
+          "target": "rag:answer_candidate",
+          "weight": 0.36
+        }
+      ],
+      "nodes": [
+        {
+          "id": "rag:query",
+          "label": "User Query",
+          "role": "input",
+          "source_scope": "cartridge",
+          "trust": 0.8
+        },
+        {
+          "id": "rag:seed_anchor",
+          "label": "Seed Anchor",
+          "role": "anchor",
+          "source_scope": "cartridge",
+          "trust": 0.84
+        },
+        {
+          "id": "rag:concept_node",
+          "label": "Concept Node",
+          "role": "semantic",
+          "source_scope": "cartridge",
+          "trust": 0.78
+        },
+        {
+          "id": "rag:evidence_chunk",
+          "label": "Evidence Chunk",
+          "role": "evidence",
+          "source_scope": "cartridge",
+          "trust": 0.82
+        },
+        {
+          "id": "rag:source_document",
+          "label": "Source Document",
+          "role": "source",
+          "source_scope": "cartridge",
+          "trust": 0.8
+        },
+        {
+          "id": "rag:claim",
+          "label": "Claim",
+          "role": "claim",
+          "source_scope": "cartridge",
+          "trust": 0.76
+        },
+        {
+          "id": "rag:answer_candidate",
+          "label": "Answer Candidate",
+          "role": "candidate",
+          "source_scope": "cartridge",
+          "trust": 0.74
+        },
+        {
+          "id": "rag:verifier",
+          "label": "Evidence Verifier",
+          "role": "checker",
+          "source_scope": "cartridge",
+          "trust": 0.86
+        },
+        {
+          "id": "rag:citation",
+          "label": "Citation",
+          "role": "support",
+          "source_scope": "cartridge",
+          "trust": 0.8
+        },
+        {
+          "id": "rag:unsupported_claim",
+          "label": "Unsupported Claim",
+          "role": "rejected",
+          "source_scope": "cartridge",
+          "trust": 0.28
+        }
+      ]
+    },
+    "surface_graph": {
+      "constructions": [
+        {
+          "id": "rag:direct_grounded_answer",
+          "language": "ko",
+          "pattern_family": "grounded_direct_answer"
+        },
+        {
+          "id": "rag:compact_evidence_caveat",
+          "language": "en",
+          "pattern_family": "evidence_then_caveat"
+        }
+      ],
+      "discourse_moves": [
+        {
+          "function": "direct_answer",
+          "id": "rag:answer_then_evidence"
+        },
+        {
+          "function": "caveat",
+          "id": "rag:uncertainty_boundary"
+        }
+      ],
+      "lemma_choices": [],
+      "style_profiles": [
+        {
+          "density": "medium",
+          "id": "rag:clear_operator",
+          "tone": "clear"
+        }
+      ]
+    }
+  },
+  "description": "A realistic sample graph fragment that models how retrieved evidence constrains answer candidates without exposing internal routes by default.",
+  "license": {
+    "offline_allowed": true,
+    "redistribution_allowed": false,
+    "terms_url": null,
+    "type": "free"
+  },
+  "metadata": {
+    "checksum": "43a9b238b29eab23943f2e096c74388a9be596e231bbfbea03458c88baa634a9",
+    "created_at": "2026-07-01T04:47:43Z",
+    "language": [
+      "ko",
+      "en"
+    ],
+    "size_bytes": 4918,
+    "source": "curated_sample",
+    "tags": [
+      "graphrag",
+      "evidence",
+      "verification",
+      "claim",
+      "source"
+    ],
+    "updated_at": "2026-07-01T04:47:43Z"
+  },
+  "name": "GraphRAG Evidence Verification",
+  "permissions": {
+    "attach_to_working_memory": true,
+    "export_allowed": false,
+    "read_local_brain": false,
+    "use_cloud_context": true,
+    "write_local_brain": false
+  },
+  "pricing": {
+    "billing_period": "none",
+    "currency": "none",
+    "model": "free",
+    "price": null,
+    "trial_days": null
+  },
+  "provenance": {
+    "exported_from_run_id": null,
+    "old_mirror_snapshot_used": false,
+    "proof_store_only": true,
+    "source_paths": [],
+    "source_type": "curated_sample"
+  },
+  "safety": {
+    "default_read_only": true,
+    "pii_safe": true,
+    "requires_user_approval_for_local_write": true,
+    "risk_level": "low",
+    "trusted": true
+  },
+  "subtitle": "Claim, evidence, citation, and verification flow for grounded answers.",
+  "version": "0.1.0"
+}
